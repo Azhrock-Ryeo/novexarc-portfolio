@@ -1,0 +1,168 @@
+.section {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  min-height: clamp(560px, 56.25vw, 1050px);
+  display: flex;
+  align-items: flex-start;
+  padding: clamp(70px, 10.2vw, 190px) 6.2% 7%;
+  overflow: hidden;
+  background: #06050a;
+  color: white;
+}
+/* Original image bytes are preserved; responsive cover crops to the section. */
+.background {
+  position: absolute;
+  z-index: -4;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  pointer-events: none;
+}
+.backgroundShade {
+  position: absolute;
+  z-index: -3;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(90deg, rgb(6 5 10 / 56%), rgb(6 5 10 / 12%) 65%, rgb(6 5 10 / 18%));
+}
+/* A 1920 x 1048 reference box keeps the planet where the design places it at
+   any viewport width. The globe is a square WebGL canvas inside that box. */
+.earthLayer {
+  position: absolute;
+  z-index: -2;
+  right: 0;
+  top: 50%;
+  width: 100%;
+  aspect-ratio: 1920 / 1048;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+.globe {
+  position: absolute;
+  left: 72.5%;
+  top: 58.7%;
+  width: 58%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+}
+.globe[hidden] { display: none; }
+.earthLayer[data-earth="ready"] .globe { opacity: 1; }
+@media (prefers-reduced-motion: no-preference) {
+  .globe { transition: opacity 900ms ease; }
+}
+/* Still-image fallback when WebGL is unavailable: the original poster, masked to the planet. */
+.fallback {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right center;
+  -webkit-mask-image: radial-gradient(ellipse 28% 51.3% at 76% 60%, #000 88%, transparent 100%);
+  mask-image: radial-gradient(ellipse 28% 51.3% at 76% 60%, #000 88%, transparent 100%);
+  mask-repeat: no-repeat;
+}
+.vignette {
+  position: absolute; inset: 0; z-index: -1; pointer-events: none;
+  background: linear-gradient(180deg, rgb(6 5 10 / 30%), transparent 14%, transparent 88%, rgb(6 5 10 / 50%));
+}
+.copy { width: 47%; max-width: 900px; }
+.copy h2 {
+  margin: 0 0 clamp(28px, 4.2vw, 78px);
+  font-size: clamp(30px, 4.15vw, 80px);
+  line-height: 1.12;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  white-space: nowrap;
+}
+.highlight { color: #cb30e0; }
+.copy p {
+  margin: 0 0 1.15em;
+  font-size: clamp(14px, 1.18vw, 23px);
+  line-height: 1.35;
+  font-weight: 600;
+}
+.dragSurface {
+  position: absolute;
+  inset: 0 0 0 51%;
+  border: 0;
+  background: transparent;
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+}
+.dragSurface[data-dragging="true"] { cursor: grabbing; }
+.dragSurface:focus-visible { outline-offset: -5px; }
+@media (max-width: 767px) {
+  .section { min-height: 0; padding: 56px 6% 0; flex-direction: column; }
+  .copy { width: 100%; max-width: none; }
+  .copy h2 { font-size: clamp(30px, 7vw, 48px); white-space: normal; }
+  .earthLayer { top: auto; bottom: 0; width: 190%; transform: none; }
+  .backgroundShade { background: linear-gradient(180deg, rgb(6 5 10 / 62%), rgb(6 5 10 / 36%) 55%, rgb(6 5 10 / 12%)); }
+  .dragSurface { position: relative; inset: auto; width: 100%; aspect-ratio: 1 / 1; }
+}
+
+/* Interaction hint is quiet and never intercepts a drag. */
+.dragHint {
+  position: absolute; bottom: 24px; left: 50%; transform: translateX(-50%);
+  white-space: nowrap; color: #d0c4e3; font-size: 11px; letter-spacing: .06em;
+  padding: 8px 12px; border-radius: 20px; background: rgb(6 5 10 / 55%);
+  pointer-events: none; opacity: .6;
+}
+.holdHint { display: none; }
+.dragSurface:is(:hover, :focus-visible) .dragHint { opacity: 1; }
+.dragSurface[data-dragging="true"] .restHint { display: none; }
+.dragSurface[data-dragging="true"] .holdHint { display: inline; }
+.dragSurface[data-dragging="true"] .dragHint { color: white; opacity: 1; }
+.dragSurface:disabled { cursor: default; }
+.dragSurface:disabled .dragHint { display: none; }
+.error { position: absolute; right: 5%; bottom: 24px; color: #c5bad7; font-size: 12px; }
+@media (prefers-reduced-motion: no-preference) {
+  :global([data-motion="playing"]) .dragHint { transition: opacity 220ms ease; }
+}
+@media (max-width: 767px) {
+  .dragHint { bottom: 22px; font-size: 10px; padding-inline: 10px; }
+}
+
+/* Scroll-linked fade from black as the section enters (see useScrollCurtain.ts). */
+.curtain {
+  position: absolute;
+  z-index: 3;
+  inset: 0;
+  pointer-events: none;
+  background: #000;
+  opacity: var(--curtain, 0);
+}
+
+/* ---- Pinned slide (wide screens, while motion is playing) ----
+   Same idea as the "Built on Earth" slide: the scene is taller than the
+   screen, the stage is pinned, and the slide's opacity (--o) comes from
+   useSlideFade.ts. The section is fitted to exactly one screen. */
+.scene { --screen-height: 100vh; --hold: 75vh; }
+@supports (height: 100dvh) { .scene { --screen-height: 100dvh; } }
+.stage { --o: 1; }
+.scene[data-mode="pinned"] { height: calc(var(--screen-height) + var(--hold)); }
+.scene[data-mode="pinned"] .stage {
+  position: sticky;
+  top: 0;
+  height: var(--screen-height);
+  overflow: hidden;
+}
+/* Before it is pinned it rides up over the previous slide unseen and untouchable. */
+.scene[data-mode="pinned"]:not([data-pinned]) { pointer-events: none; }
+.scene[data-mode="pinned"][data-pinned] .stage { background: #000; }
+.scene[data-mode="pinned"] .slide { height: 100%; opacity: var(--o); will-change: opacity; }
+.scene[data-mode="pinned"]:not([data-visible]) .slide { visibility: hidden; }
+.scene[data-mode="pinned"] .section {
+  height: 100%;
+  min-height: 0;
+  padding-block: 0;
+  align-items: center;
+}
+/* Keep the whole planet on screen: its reference box never grows taller than the screen. */
+.scene[data-mode="pinned"] .earthLayer { width: min(100%, calc(var(--screen-height) * 1920 / 1048)); }
+.scene[data-mode="pinned"] .globe { top: 54%; }

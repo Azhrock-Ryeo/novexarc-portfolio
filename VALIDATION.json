@@ -1,0 +1,773 @@
+{
+  "scope": "Isolated Chromium HTML harness. Hero uses the shipped CSS; header utility CSS is mirrored, not compiled by Tailwind. Not a full React/Vite app test.",
+  "typeScript": "SiteHeader.tsx transpileModule: pass (not full typechecking)",
+  "fullBuild": "Not run: npm registry DNS resolution failed",
+  "assets": "Existing step-01 images unchanged; no assets in this patch.",
+  "viewports": [
+    {
+      "viewport": {
+        "width": 1920,
+        "height": 960
+      },
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 88,
+        "bottom": 88,
+        "right": 1920
+      },
+      "hero": {
+        "x": 0,
+        "y": 88,
+        "width": 1920,
+        "height": 793.765625,
+        "bottom": 881.765625,
+        "right": 1920
+      },
+      "wordmark": {
+        "x": 19.203125,
+        "y": 176.59375,
+        "width": 1881.59375,
+        "height": 365.375,
+        "bottom": 541.96875,
+        "right": 1900.796875
+      },
+      "astronaut": {
+        "x": 515.4921875,
+        "y": 215.015625,
+        "width": 889.015625,
+        "height": 666.75,
+        "bottom": 881.765625,
+        "right": 1404.5078125
+      },
+      "ribbon": {
+        "x": 0,
+        "y": 881.765625,
+        "width": 1920,
+        "height": 78.21875,
+        "bottom": 959.984375,
+        "right": 1920
+      },
+      "horizontalOverflow": false,
+      "wordmarkContained": true,
+      "astronautContained": true
+    },
+    {
+      "viewport": {
+        "width": 1920,
+        "height": 1080
+      },
+      "scrollWidth": 1920,
+      "clientWidth": 1920,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1920,
+        "height": 88,
+        "bottom": 88,
+        "right": 1920
+      },
+      "hero": {
+        "x": 0,
+        "y": 88,
+        "width": 1920,
+        "height": 913.765625,
+        "bottom": 1001.765625,
+        "right": 1920
+      },
+      "wordmark": {
+        "x": 19.203125,
+        "y": 195.796875,
+        "width": 1881.59375,
+        "height": 365.375,
+        "bottom": 561.171875,
+        "right": 1900.796875
+      },
+      "astronaut": {
+        "x": 448.296875,
+        "y": 234.21875,
+        "width": 1023.40625,
+        "height": 767.546875,
+        "bottom": 1001.765625,
+        "right": 1471.703125
+      },
+      "ribbon": {
+        "x": 0,
+        "y": 1001.765625,
+        "width": 1920,
+        "height": 78.21875,
+        "bottom": 1079.984375,
+        "right": 1920
+      },
+      "horizontalOverflow": false,
+      "wordmarkContained": true,
+      "astronautContained": true
+    },
+    {
+      "viewport": {
+        "width": 1536,
+        "height": 864
+      },
+      "scrollWidth": 1536,
+      "clientWidth": 1536,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1536,
+        "height": 88,
+        "bottom": 88,
+        "right": 1536
+      },
+      "hero": {
+        "x": 0,
+        "y": 88,
+        "width": 1536,
+        "height": 713.40625,
+        "bottom": 801.40625,
+        "right": 1536
+      },
+      "wordmark": {
+        "x": 15.3671875,
+        "y": 171.421875,
+        "width": 1505.265625,
+        "height": 292.296875,
+        "bottom": 463.71875,
+        "right": 1520.6328125
+      },
+      "astronaut": {
+        "x": 368.4921875,
+        "y": 202.15625,
+        "width": 799.015625,
+        "height": 599.25,
+        "bottom": 801.40625,
+        "right": 1167.5078125
+      },
+      "ribbon": {
+        "x": 0,
+        "y": 801.40625,
+        "width": 1536,
+        "height": 62.578125,
+        "bottom": 863.984375,
+        "right": 1536
+      },
+      "horizontalOverflow": false,
+      "wordmarkContained": true,
+      "astronautContained": true
+    },
+    {
+      "viewport": {
+        "width": 1446,
+        "height": 1057
+      },
+      "scrollWidth": 1446,
+      "clientWidth": 1446,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1446,
+        "height": 88,
+        "bottom": 88,
+        "right": 1446
+      },
+      "hero": {
+        "x": 0,
+        "y": 88,
+        "width": 1446,
+        "height": 910.078125,
+        "bottom": 998.078125,
+        "right": 1446
+      },
+      "wordmark": {
+        "x": 14.4609375,
+        "y": 340.140625,
+        "width": 1417.078125,
+        "height": 275.171875,
+        "bottom": 615.3125,
+        "right": 1431.5390625
+      },
+      "astronaut": {
+        "x": 303.6640625,
+        "y": 369.078125,
+        "width": 838.671875,
+        "height": 629,
+        "bottom": 998.078125,
+        "right": 1142.3359375
+      },
+      "ribbon": {
+        "x": 0,
+        "y": 998.078125,
+        "width": 1446,
+        "height": 58.90625,
+        "bottom": 1056.984375,
+        "right": 1446
+      },
+      "horizontalOverflow": false,
+      "wordmarkContained": true,
+      "astronautContained": true
+    },
+    {
+      "viewport": {
+        "width": 1366,
+        "height": 768
+      },
+      "scrollWidth": 1366,
+      "clientWidth": 1366,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1366,
+        "height": 88,
+        "bottom": 88,
+        "right": 1366
+      },
+      "hero": {
+        "x": 0,
+        "y": 88,
+        "width": 1366,
+        "height": 624.328125,
+        "bottom": 712.328125,
+        "right": 1366
+      },
+      "wordmark": {
+        "x": 13.6640625,
+        "y": 160.5625,
+        "width": 1338.671875,
+        "height": 259.953125,
+        "bottom": 420.515625,
+        "right": 1352.3359375
+      },
+      "astronaut": {
+        "x": 333.375,
+        "y": 187.890625,
+        "width": 699.25,
+        "height": 524.4375,
+        "bottom": 712.328125,
+        "right": 1032.625
+      },
+      "ribbon": {
+        "x": 0,
+        "y": 712.328125,
+        "width": 1366,
+        "height": 55.65625,
+        "bottom": 767.984375,
+        "right": 1366
+      },
+      "horizontalOverflow": false,
+      "wordmarkContained": true,
+      "astronautContained": true
+    },
+    {
+      "viewport": {
+        "width": 1280,
+        "height": 720
+      },
+      "scrollWidth": 1280,
+      "clientWidth": 1280,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1280,
+        "height": 88,
+        "bottom": 88,
+        "right": 1280
+      },
+      "hero": {
+        "x": 0,
+        "y": 88,
+        "width": 1280,
+        "height": 579.84375,
+        "bottom": 667.84375,
+        "right": 1280
+      },
+      "wordmark": {
+        "x": 12.8046875,
+        "y": 155.171875,
+        "width": 1254.390625,
+        "height": 243.578125,
+        "bottom": 398.75,
+        "right": 1267.1953125
+      },
+      "astronaut": {
+        "x": 315.2890625,
+        "y": 180.78125,
+        "width": 649.421875,
+        "height": 487.0625,
+        "bottom": 667.84375,
+        "right": 964.7109375
+      },
+      "ribbon": {
+        "x": 0,
+        "y": 667.84375,
+        "width": 1280,
+        "height": 52.140625,
+        "bottom": 719.984375,
+        "right": 1280
+      },
+      "horizontalOverflow": false,
+      "wordmarkContained": true,
+      "astronautContained": true
+    },
+    {
+      "viewport": {
+        "width": 1024,
+        "height": 768
+      },
+      "scrollWidth": 1024,
+      "clientWidth": 1024,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 1024,
+        "height": 88,
+        "bottom": 88,
+        "right": 1024
+      },
+      "hero": {
+        "x": 0,
+        "y": 88,
+        "width": 1024,
+        "height": 638.265625,
+        "bottom": 726.265625,
+        "right": 1024
+      },
+      "wordmark": {
+        "x": 10.2421875,
+        "y": 260.34375,
+        "width": 1003.515625,
+        "height": 194.859375,
+        "bottom": 455.203125,
+        "right": 1013.7578125
+      },
+      "astronaut": {
+        "x": 215.046875,
+        "y": 280.84375,
+        "width": 593.90625,
+        "height": 445.421875,
+        "bottom": 726.265625,
+        "right": 808.953125
+      },
+      "ribbon": {
+        "x": 0,
+        "y": 726.265625,
+        "width": 1024,
+        "height": 41.71875,
+        "bottom": 767.984375,
+        "right": 1024
+      },
+      "horizontalOverflow": false,
+      "wordmarkContained": true,
+      "astronautContained": true
+    },
+    {
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "scrollWidth": 768,
+      "clientWidth": 768,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 768,
+        "height": 88,
+        "bottom": 88,
+        "right": 768
+      },
+      "hero": {
+        "x": 0,
+        "y": 88,
+        "width": 768,
+        "height": 904.703125,
+        "bottom": 992.703125,
+        "right": 768
+      },
+      "wordmark": {
+        "x": 7.6875,
+        "y": 643.265625,
+        "width": 752.625,
+        "height": 146.140625,
+        "bottom": 789.40625,
+        "right": 760.3125
+      },
+      "astronaut": {
+        "x": 161.28125,
+        "y": 658.625,
+        "width": 445.4375,
+        "height": 334.078125,
+        "bottom": 992.703125,
+        "right": 606.71875
+      },
+      "ribbon": {
+        "x": 0,
+        "y": 992.703125,
+        "width": 768,
+        "height": 31.28125,
+        "bottom": 1023.984375,
+        "right": 768
+      },
+      "horizontalOverflow": false,
+      "wordmarkContained": true,
+      "astronautContained": true
+    },
+    {
+      "viewport": {
+        "width": 640,
+        "height": 800
+      },
+      "scrollWidth": 640,
+      "clientWidth": 640,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 640,
+        "height": 112,
+        "bottom": 112,
+        "right": 640
+      },
+      "hero": {
+        "x": 0,
+        "y": 112,
+        "width": 640,
+        "height": 657.03125,
+        "bottom": 769.03125,
+        "right": 640
+      },
+      "wordmark": {
+        "x": 6.40625,
+        "y": 477.828125,
+        "width": 627.1875,
+        "height": 121.78125,
+        "bottom": 599.609375,
+        "right": 633.59375
+      },
+      "astronaut": {
+        "x": 134.40625,
+        "y": 490.640625,
+        "width": 371.1875,
+        "height": 278.390625,
+        "bottom": 769.03125,
+        "right": 505.59375
+      },
+      "ribbon": {
+        "x": 0,
+        "y": 769.03125,
+        "width": 640,
+        "height": 30.953125,
+        "bottom": 799.984375,
+        "right": 640
+      },
+      "horizontalOverflow": false,
+      "wordmarkContained": true,
+      "astronautContained": true
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "scrollWidth": 390,
+      "clientWidth": 390,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 112,
+        "bottom": 112,
+        "right": 390
+      },
+      "hero": {
+        "x": 0,
+        "y": 112,
+        "width": 390,
+        "height": 487.5,
+        "bottom": 599.5,
+        "right": 390
+      },
+      "wordmark": {
+        "x": 7.8046875,
+        "y": 219.25,
+        "width": 374.390625,
+        "height": 72.6875,
+        "bottom": 291.9375,
+        "right": 382.1953125
+      },
+      "astronaut": {
+        "x": -27.296875,
+        "y": 266.0625,
+        "width": 444.59375,
+        "height": 333.4375,
+        "bottom": 599.5,
+        "right": 417.296875
+      },
+      "ribbon": {
+        "x": 0,
+        "y": 599.5,
+        "width": 390,
+        "height": 30.953125,
+        "bottom": 630.453125,
+        "right": 390
+      },
+      "horizontalOverflow": false,
+      "wordmarkContained": true,
+      "astronautContained": "Portrait: deliberate sideways shoulder crop, unchanged from step 01"
+    },
+    {
+      "viewport": {
+        "width": 320,
+        "height": 568
+      },
+      "scrollWidth": 320,
+      "clientWidth": 320,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 320,
+        "height": 112,
+        "bottom": 112,
+        "right": 320
+      },
+      "hero": {
+        "x": 0,
+        "y": 112,
+        "width": 320,
+        "height": 400,
+        "bottom": 512,
+        "right": 320
+      },
+      "wordmark": {
+        "x": 6.40625,
+        "y": 200,
+        "width": 307.1875,
+        "height": 59.640625,
+        "bottom": 259.640625,
+        "right": 313.59375
+      },
+      "astronaut": {
+        "x": -22.3984375,
+        "y": 238.40625,
+        "width": 364.796875,
+        "height": 273.59375,
+        "bottom": 512,
+        "right": 342.3984375
+      },
+      "ribbon": {
+        "x": 0,
+        "y": 512,
+        "width": 320,
+        "height": 30.953125,
+        "bottom": 542.953125,
+        "right": 320
+      },
+      "horizontalOverflow": false,
+      "wordmarkContained": true,
+      "astronautContained": "Portrait: deliberate sideways shoulder crop, unchanged from step 01"
+    },
+    {
+      "viewport": {
+        "width": 844,
+        "height": 390
+      },
+      "scrollWidth": 844,
+      "clientWidth": 844,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 844,
+        "height": 88,
+        "bottom": 88,
+        "right": 844
+      },
+      "hero": {
+        "x": 0,
+        "y": 88,
+        "width": 844,
+        "height": 320,
+        "bottom": 408,
+        "right": 844
+      },
+      "wordmark": {
+        "x": 8.4453125,
+        "y": 122.3125,
+        "width": 827.109375,
+        "height": 160.609375,
+        "bottom": 282.921875,
+        "right": 835.5546875
+      },
+      "astronaut": {
+        "x": 242.8046875,
+        "y": 139.21875,
+        "width": 358.390625,
+        "height": 268.78125,
+        "bottom": 408,
+        "right": 601.1953125
+      },
+      "ribbon": {
+        "x": 0,
+        "y": 408,
+        "width": 844,
+        "height": 34.375,
+        "bottom": 442.375,
+        "right": 844
+      },
+      "horizontalOverflow": false,
+      "wordmarkContained": true,
+      "astronautContained": true
+    },
+    {
+      "viewport": {
+        "width": 2560,
+        "height": 1080
+      },
+      "scrollWidth": 2560,
+      "clientWidth": 2560,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 2560,
+        "height": 88,
+        "bottom": 88,
+        "right": 2560
+      },
+      "hero": {
+        "x": 0,
+        "y": 88,
+        "width": 2560,
+        "height": 887.6875,
+        "bottom": 975.6875,
+        "right": 2560
+      },
+      "wordmark": {
+        "x": 25.6015625,
+        "y": 178.828125,
+        "width": 2508.796875,
+        "height": 487.171875,
+        "bottom": 666,
+        "right": 2534.3984375
+      },
+      "astronaut": {
+        "x": 782.8984375,
+        "y": 230.046875,
+        "width": 994.203125,
+        "height": 745.640625,
+        "bottom": 975.6875,
+        "right": 1777.1015625
+      },
+      "ribbon": {
+        "x": 0,
+        "y": 975.6875,
+        "width": 2560,
+        "height": 104.296875,
+        "bottom": 1079.984375,
+        "right": 2560
+      },
+      "horizontalOverflow": false,
+      "wordmarkContained": true,
+      "astronautContained": true
+    },
+    {
+      "viewport": {
+        "width": 3440,
+        "height": 1440
+      },
+      "scrollWidth": 3440,
+      "clientWidth": 3440,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 3440,
+        "height": 88,
+        "bottom": 88,
+        "right": 3440
+      },
+      "hero": {
+        "x": 0,
+        "y": 88,
+        "width": 3440,
+        "height": 1211.828125,
+        "bottom": 1299.828125,
+        "right": 3440
+      },
+      "wordmark": {
+        "x": 34.40625,
+        "y": 213.078125,
+        "width": 3371.1875,
+        "height": 654.640625,
+        "bottom": 867.71875,
+        "right": 3405.59375
+      },
+      "astronaut": {
+        "x": 1041.375,
+        "y": 281.890625,
+        "width": 1357.25,
+        "height": 1017.9375,
+        "bottom": 1299.828125,
+        "right": 2398.625
+      },
+      "ribbon": {
+        "x": 0,
+        "y": 1299.828125,
+        "width": 3440,
+        "height": 140.15625,
+        "bottom": 1439.984375,
+        "right": 3440
+      },
+      "horizontalOverflow": false,
+      "wordmarkContained": true,
+      "astronautContained": true
+    },
+    {
+      "viewport": {
+        "width": 3440,
+        "height": 700
+      },
+      "scrollWidth": 3440,
+      "clientWidth": 3440,
+      "header": {
+        "x": 0,
+        "y": 0,
+        "width": 3440,
+        "height": 88,
+        "bottom": 88,
+        "right": 3440
+      },
+      "hero": {
+        "x": 0,
+        "y": 88,
+        "width": 3440,
+        "height": 471.828125,
+        "bottom": 559.828125,
+        "right": 3440
+      },
+      "wordmark": {
+        "x": 658.375,
+        "y": 100,
+        "width": 2123.25,
+        "height": 412.296875,
+        "bottom": 512.296875,
+        "right": 2781.625
+      },
+      "astronaut": {
+        "x": 1455.7734375,
+        "y": 163.5,
+        "width": 528.453125,
+        "height": 396.328125,
+        "bottom": 559.828125,
+        "right": 1984.2265625
+      },
+      "ribbon": {
+        "x": 0,
+        "y": 559.828125,
+        "width": 3440,
+        "height": 140.15625,
+        "bottom": 699.984375,
+        "right": 3440
+      },
+      "horizontalOverflow": false,
+      "wordmarkContained": true,
+      "astronautContained": true
+    }
+  ]
+}

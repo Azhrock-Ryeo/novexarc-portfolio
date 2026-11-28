@@ -1,0 +1,218 @@
+[
+  {
+    "label": "React",
+    "library": "Devicon",
+    "sourcePath": "icons/react/react-original.svg",
+    "primaryUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg",
+    "fallbackUrl": "https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg",
+    "sourceBasis": "Original project logo mapping"
+  },
+  {
+    "label": "Next.js",
+    "library": "Devicon",
+    "sourcePath": "icons/nextjs/nextjs-original.svg",
+    "primaryUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg",
+    "fallbackUrl": "https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg",
+    "sourceBasis": "Original project logo mapping"
+  },
+  {
+    "label": "Vue.js",
+    "library": "Devicon",
+    "sourcePath": "icons/vuejs/vuejs-original.svg",
+    "primaryUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg",
+    "fallbackUrl": "https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original.svg",
+    "sourceBasis": "Original project logo mapping"
+  },
+  {
+    "label": "Svelte",
+    "library": "Devicon",
+    "sourcePath": "icons/svelte/svelte-original.svg",
+    "primaryUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/svelte/svelte-original.svg",
+    "fallbackUrl": "https://raw.githubusercontent.com/devicons/devicon/master/icons/svelte/svelte-original.svg",
+    "sourceBasis": "Original project logo mapping"
+  },
+  {
+    "label": "TypeScript",
+    "library": "Devicon",
+    "sourcePath": "icons/typescript/typescript-original.svg",
+    "primaryUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg",
+    "fallbackUrl": "https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg",
+    "sourceBasis": "Original project logo mapping"
+  },
+  {
+    "label": "Flutter",
+    "library": "Devicon",
+    "sourcePath": "icons/flutter/flutter-original.svg",
+    "primaryUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg",
+    "fallbackUrl": "https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg",
+    "sourceBasis": "Original project logo mapping"
+  },
+  {
+    "label": "Node.js",
+    "library": "Devicon",
+    "sourcePath": "icons/nodejs/nodejs-original.svg",
+    "primaryUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg",
+    "fallbackUrl": "https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg",
+    "sourceBasis": "Original project logo mapping"
+  },
+  {
+    "label": "Python",
+    "library": "Devicon",
+    "sourcePath": "icons/python/python-original.svg",
+    "primaryUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg",
+    "fallbackUrl": "https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg",
+    "sourceBasis": "Original project logo mapping"
+  },
+  {
+    "label": "Java",
+    "library": "Devicon",
+    "sourcePath": "icons/java/java-original.svg",
+    "primaryUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg",
+    "fallbackUrl": "https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg",
+    "sourceBasis": "Original project logo mapping"
+  },
+  {
+    "label": "PHP",
+    "library": "Devicon",
+    "sourcePath": "icons/php/php-original.svg",
+    "primaryUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg",
+    "fallbackUrl": "https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg",
+    "sourceBasis": "Original project logo mapping"
+  },
+  {
+    "label": "Laravel",
+    "library": "Devicon",
+    "sourcePath": "icons/laravel/laravel-original.svg",
+    "primaryUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg",
+    "fallbackUrl": "https://raw.githubusercontent.com/devicons/devicon/master/icons/laravel/laravel-original.svg",
+    "sourceBasis": "Original project logo mapping"
+  },
+  {
+    "label": "Go",
+    "library": "Devicon",
+    "sourcePath": "icons/go/go-original.svg",
+    "primaryUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg",
+    "fallbackUrl": "https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg",
+    "sourceBasis": "Original project logo mapping"
+  },
+  {
+    "label": "PostgreSQL",
+    "library": "Devicon",
+    "sourcePath": "icons/postgresql/postgresql-original.svg",
+    "primaryUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg",
+    "fallbackUrl": "https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg",
+    "sourceBasis": "Original project logo mapping"
+  },
+  {
+    "label": "MySQL",
+    "library": "Devicon",
+    "sourcePath": "icons/mysql/mysql-original.svg",
+    "primaryUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg",
+    "fallbackUrl": "https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg",
+    "sourceBasis": "Original project logo mapping"
+  },
+  {
+    "label": "MongoDB",
+    "library": "Devicon",
+    "sourcePath": "icons/mongodb/mongodb-original.svg",
+    "primaryUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg",
+    "fallbackUrl": "https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg",
+    "sourceBasis": "Original project logo mapping"
+  },
+  {
+    "label": "Docker",
+    "library": "Devicon",
+    "sourcePath": "icons/docker/docker-original.svg",
+    "primaryUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg",
+    "fallbackUrl": "https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg",
+    "sourceBasis": "Original project logo mapping"
+  },
+  {
+    "label": "Kubernetes",
+    "library": "Devicon",
+    "sourcePath": "icons/kubernetes/kubernetes-plain.svg",
+    "primaryUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg",
+    "fallbackUrl": "https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg",
+    "sourceBasis": "Original project logo mapping"
+  },
+  {
+    "label": "Git",
+    "library": "Devicon",
+    "sourcePath": "icons/git/git-original.svg",
+    "primaryUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg",
+    "fallbackUrl": "https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg",
+    "sourceBasis": "Original project logo mapping"
+  },
+  {
+    "label": "GitHub",
+    "library": "Devicon",
+    "sourcePath": "icons/github/github-original.svg",
+    "primaryUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg",
+    "fallbackUrl": "https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg",
+    "sourceBasis": "Original project logo mapping"
+  },
+  {
+    "label": "Linux",
+    "library": "Devicon",
+    "sourcePath": "icons/linux/linux-original.svg",
+    "primaryUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg",
+    "fallbackUrl": "https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg",
+    "sourceBasis": "Original project logo mapping"
+  },
+  {
+    "label": "npm",
+    "library": "Devicon",
+    "sourcePath": "icons/npm/npm-original-wordmark.svg",
+    "primaryUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg",
+    "fallbackUrl": "https://raw.githubusercontent.com/devicons/devicon/master/icons/npm/npm-original-wordmark.svg",
+    "sourceBasis": "Original project logo mapping"
+  },
+  {
+    "label": "Figma",
+    "library": "Devicon",
+    "sourcePath": "icons/figma/figma-original.svg",
+    "primaryUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg",
+    "fallbackUrl": "https://raw.githubusercontent.com/devicons/devicon/master/icons/figma/figma-original.svg",
+    "sourceBasis": "Original project logo mapping"
+  },
+  {
+    "label": "VS Code",
+    "library": "Devicon",
+    "sourcePath": "icons/vscode/vscode-original.svg",
+    "primaryUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg",
+    "fallbackUrl": "https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg",
+    "sourceBasis": "Original project logo mapping"
+  },
+  {
+    "label": "Android Studio",
+    "library": "Devicon",
+    "sourcePath": "icons/androidstudio/androidstudio-original.svg",
+    "primaryUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg",
+    "fallbackUrl": "https://raw.githubusercontent.com/devicons/devicon/master/icons/androidstudio/androidstudio-original.svg",
+    "sourceBasis": "Original project logo mapping"
+  },
+  {
+    "label": "Unity",
+    "library": "Devicon",
+    "sourcePath": "icons/unity/unity-original.svg",
+    "primaryUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/unity/unity-original.svg",
+    "fallbackUrl": "https://raw.githubusercontent.com/devicons/devicon/master/icons/unity/unity-original.svg",
+    "sourceBasis": "Original project logo mapping"
+  },
+  {
+    "label": "Godot",
+    "library": "Devicon",
+    "sourcePath": "icons/godot/godot-original.svg",
+    "primaryUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/godot/godot-original.svg",
+    "fallbackUrl": "https://raw.githubusercontent.com/devicons/devicon/master/icons/godot/godot-original.svg",
+    "sourceBasis": "Original project logo mapping"
+  },
+  {
+    "label": "Photoshop",
+    "library": "Devicon",
+    "sourcePath": "icons/photoshop/photoshop-original.svg",
+    "primaryUrl": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/photoshop/photoshop-original.svg",
+    "fallbackUrl": "https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-original.svg",
+    "sourceBasis": "Devicon Photoshop source inspected via GitHub"
+  }
+]

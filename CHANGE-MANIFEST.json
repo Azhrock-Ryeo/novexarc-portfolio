@@ -1,0 +1,34 @@
+{
+  "base": "Previously supplied patches through novexarc-home-artwork-update.zip; not a live copy of the user computer.",
+  "replaced": [
+    "src/pages/home/HomePage.tsx"
+  ],
+  "added": [
+    "README-FIRST.md",
+    "changes.diff",
+    "docs/CONTACT-BROWSER-CHECKS.json",
+    "docs/CONTACT-INTEGRATION-CHECKS.json",
+    "docs/CONTACT-SECTION.md",
+    "docs/CONTACT-SOURCE-CHECKS.json",
+    "docs/CONTACT-UNIT-TESTS.txt",
+    "src/data/contact.ts",
+    "src/pages/home/sections/ContactSection.module.css",
+    "src/pages/home/sections/ContactSection.tsx",
+    "src/pages/home/sections/contactInquiry.ts",
+    "tests/contact-inquiry.test.mjs"
+  ],
+  "unchanged": [
+    "package.json",
+    "public",
+    "src/data/site.ts",
+    "src/components/ContactCTA.tsx",
+    "src/components/layout/SiteFooter.tsx"
+  ],
+  "sourceSha256": {
+    "src/data/contact.ts": "ddd538275dd0742bf84565d19d469c45e5955d730d3d2a43a9dd125762e71b8b",
+    "src/pages/home/HomePage.tsx": "ec3c3d484e15098d8ddbe2ecbf1fe0159692ee35e32cb680d7bc71887bf17ee8",
+    "src/pages/home/sections/ContactSection.tsx": "77451e71be9b0e92790438066b2ed84342f9e0e5d0782e93c6f919100cc92343",
+    "src/pages/home/sections/ContactSection.module.css": "1430221fd24e567951eab38b1907993bb902d99db8279baecc383fdd6b08da08",
+    "src/pages/home/sections/contactInquiry.ts": "f8cb798f042fe2ca3f57b40a07d90790556564cef0cfb0cb13d005ae117b5db7"
+  }
+}

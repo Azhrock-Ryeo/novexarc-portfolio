@@ -1,0 +1,11 @@
+{
+  "jsxFiles": [
+    "src/pages/home/sections/ContactSection.tsx",
+    "src/pages/home/sections/contactInquiry.ts",
+    "src/data/contact.ts",
+    "src/data/site.ts",
+    "src/components/ui/Container.tsx"
+  ],
+  "diagnostics": [],
+  "css": "parsed"
+}

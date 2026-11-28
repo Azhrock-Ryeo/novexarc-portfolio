@@ -1,0 +1,99 @@
+/* Small, scoped finishing touches. No wheel interception or layout-size animations. */
+[data-space-home] { --space-ease: cubic-bezier(.22, 1, .36, 1); }
+[data-space-home] [data-space-card] { position: relative; }
+[data-space-home] [data-space-card]::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  pointer-events: none;
+  border: 1px solid rgb(187 127 246 / 50%);
+  box-shadow: 0 0 28px rgb(123 44 191 / 10%);
+  opacity: 0;
+}
+[data-space-home] [data-space-card]:is(:hover, :focus-within)::after { opacity: 1; }
+@media (prefers-reduced-motion: no-preference) {
+  [data-space-home][data-motion="playing"] [data-space-card]::after { transition: opacity 260ms ease; }
+  [data-space-home][data-motion="playing"] a { transition: color 180ms ease, opacity 180ms ease; }
+}
+/* A block that animates in as a whole stays hidden until it scrolls into view,
+   so it is never seen sitting in place before its entrance. ("group" blocks
+   hide their letters and items instead; "manual" ones belong to a pinned slide.) */
+[data-space-home][data-motion="playing"][data-reveals="ready"] [data-reveal]:not([data-reveal="group"]):not([data-reveal="manual"]):not([data-revealed="true"]) { opacity: 0; }
+/* A card whose picture and text animate in turn ("group") also arrives itself:
+   the frame fades up first, and its contents follow inside it. Without this
+   the empty frame would already be sitting there while only its contents moved.
+   `backwards` (not `both`) hands the card back to its normal styles afterwards,
+   so hover effects are unaffected. */
+[data-space-home][data-motion="playing"][data-reveals="ready"] [data-space-card][data-reveal="group"]:not([data-revealed="true"]) { opacity: 0; }
+[data-space-home][data-motion="playing"] [data-space-card][data-reveal="group"][data-revealed="true"] {
+  animation: space-card 760ms var(--space-ease) backwards;
+}
+@keyframes space-card {
+  from { opacity: 0; transform: translateY(26px) scale(0.985); }
+  to { opacity: 1; transform: none; }
+}
+/* Pause always reveals content immediately, including an in-flight reveal. */
+[data-space-home][data-motion="paused"] [data-reveal] { opacity: 1; }
+/* Everything after the hero paints above its pinned stage, so the next
+   section can slide up and cover the zoomed visor. */
+[data-space-home] > #hero ~ * { position: relative; z-index: 1; }
+
+/* ------------------------------------------------------------------------
+   Shared section motion. Three building blocks, all started when the nearest
+   [data-reveal] ancestor scrolls into view (see useScrollReveals.ts):
+     data-letter   one letter of a heading (SplitText.tsx); --i is its order
+     data-stagger  an item that rises in turn; --s is its order
+     data-wipe     a picture frame that opens from the top
+   Paused motion and reduced-motion visitors see everything immediately.
+   ------------------------------------------------------------------------ */
+[data-word] { display: inline-block; white-space: nowrap; }
+[data-letter] { display: inline-block; }
+
+[data-space-home][data-motion="playing"] [data-reveal]:not([data-revealed="true"]) :is([data-letter], [data-stagger]) { opacity: 0; }
+[data-space-home][data-motion="playing"] [data-reveal]:not([data-revealed="true"]) [data-wipe] { clip-path: inset(0 0 100% 0 round 14px); }
+
+[data-space-home][data-motion="playing"] [data-revealed="true"] [data-letter] {
+  animation: space-letter 720ms var(--space-ease) both;
+  animation-delay: calc(var(--i, 0) * 30ms + 80ms);
+}
+[data-space-home][data-motion="playing"] [data-revealed="true"] [data-stagger] {
+  animation: space-rise 800ms var(--space-ease) both;
+  animation-delay: calc(var(--s, 0) * 85ms + 140ms);
+}
+[data-space-home][data-motion="playing"] [data-revealed="true"] [data-wipe] {
+  animation: space-wipe 1100ms cubic-bezier(.2, .8, .2, 1) both;
+}
+[data-space-home][data-motion="playing"] [data-revealed="true"] [data-wipe] img {
+  animation: space-settle 1500ms var(--space-ease) both;
+}
+@keyframes space-letter {
+  from { opacity: 0; transform: translateY(0.55em) rotate(7deg); filter: blur(6px); }
+  to { opacity: 1; transform: none; filter: none; }
+}
+@keyframes space-rise {
+  from { opacity: 0; transform: translateY(22px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes space-wipe {
+  from { clip-path: inset(0 0 100% 0 round 14px); }
+  to { clip-path: inset(0 0 0 0 round 14px); }
+}
+@keyframes space-settle { from { transform: scale(1.08); } to { transform: none; } }
+
+/* A soft light that follows the pointer across a card (--sx/--sy are set in HomePage.tsx). */
+[data-space-home] [data-space-card]::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(520px circle at var(--sx, 50%) var(--sy, 0%), rgb(168 96 255 / 14%), transparent 62%);
+}
+@media (hover: hover) {
+  [data-space-home] [data-space-card]:hover::before { opacity: 1; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  [data-space-home][data-motion="playing"] [data-space-card]::before { transition: opacity 320ms ease; }
+}

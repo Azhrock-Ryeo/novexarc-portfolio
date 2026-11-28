@@ -1,0 +1,158 @@
+{
+  "environment": "Chromium 144, source-derived JSX/CSS + native media/DOM effect harness; NOT React/Vite integration",
+  "viewports": [
+    {
+      "width": 320,
+      "height": 720,
+      "scrollWidth": 320,
+      "ribbonTop": 720,
+      "header": 112
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scrollWidth": 390,
+      "ribbonTop": 844,
+      "header": 112
+    },
+    {
+      "width": 430,
+      "height": 932,
+      "scrollWidth": 430,
+      "ribbonTop": 932,
+      "header": 112
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "scrollWidth": 768,
+      "ribbonTop": 1024,
+      "header": 88
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "scrollWidth": 1024,
+      "ribbonTop": 768,
+      "header": 88
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "scrollWidth": 1366,
+      "ribbonTop": 768,
+      "header": 88
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "scrollWidth": 1440,
+      "ribbonTop": 900,
+      "header": 88
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "scrollWidth": 1920,
+      "ribbonTop": 1080,
+      "header": 88
+    },
+    {
+      "width": 2560,
+      "height": 1440,
+      "scrollWidth": 2560,
+      "ribbonTop": 1440,
+      "header": 88
+    }
+  ],
+  "interactions": {
+    "normalPlayback": [
+      {
+        "time": 2.297205,
+        "paused": false,
+        "rate": 1,
+        "seeking": false,
+        "ready": 4
+      },
+      {
+        "time": 2.656634,
+        "paused": false,
+        "rate": 1,
+        "seeking": false,
+        "ready": 4
+      }
+    ],
+    "holdPauses": true,
+    "rightFlickNative": {
+      "fast": {
+        "time": 13.063216,
+        "paused": false,
+        "rate": 9.621016189203193,
+        "seeking": false,
+        "ready": 4
+      },
+      "slower": {
+        "time": 18.529105,
+        "paused": false,
+        "rate": 2.8507437410508407,
+        "seeking": false,
+        "ready": 4
+      },
+      "settled": {
+        "time": 22.923003,
+        "paused": false,
+        "rate": 1,
+        "seeking": false,
+        "ready": 4
+      }
+    },
+    "leftFlick": {
+      "start": {
+        "time": 19.861567,
+        "paused": true,
+        "rate": 1,
+        "seeking": true,
+        "ready": 1
+      },
+      "later": {
+        "time": 17.076772,
+        "paused": true,
+        "rate": 1,
+        "seeking": true,
+        "ready": 1
+      },
+      "recovered": {
+        "time": 16.526162,
+        "paused": false,
+        "rate": 1,
+        "seeking": false,
+        "ready": 4
+      }
+    },
+    "heldReleaseNoStaleFlick": {
+      "time": 25.307731,
+      "paused": false,
+      "rate": 0.664919546196808,
+      "seeking": false,
+      "ready": 4
+    },
+    "keyboardStep": 2.1269790000000057,
+    "earthOffscreenPaused": true,
+    "atmosphereVisibility": [
+      "true",
+      "false"
+    ],
+    "reducedMotion": {
+      "motion": "paused",
+      "videos": [
+        true,
+        true
+      ],
+      "sky": [
+        "false",
+        "false"
+      ]
+    }
+  },
+  "errors": []
+}

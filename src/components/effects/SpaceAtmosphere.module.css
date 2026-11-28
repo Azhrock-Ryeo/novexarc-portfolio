@@ -1,0 +1,29 @@
+.atmosphere {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  contain: layout paint;
+}
+.stars { position: absolute; inset: 0; width: 100%; height: 100%; }
+.haze {
+  position: absolute;
+  inset: -4%;
+  opacity: 0.65;
+  background:
+    radial-gradient(ellipse at 57% 73%, rgb(91 39 149 / 24%), transparent 46%),
+    radial-gradient(ellipse at 29% 81%, rgb(0 124 151 / 9%), transparent 35%);
+}
+.nebula .haze {
+  background:
+    radial-gradient(ellipse at 64% 50%, rgb(95 34 158 / 36%), transparent 54%),
+    radial-gradient(ellipse at 90% 30%, rgb(203 48 224 / 10%), transparent 45%),
+    radial-gradient(ellipse at 12% 90%, rgb(0 195 208 / 9%), transparent 45%);
+}
+/* Only the background opacity breathes; the approved artwork does not move. */
+@media (prefers-reduced-motion: no-preference) {
+  .haze { animation: space-breathe 18s ease-in-out infinite alternate; animation-play-state: paused; }
+  .atmosphere[data-active="true"] .haze { animation-play-state: running; }
+}
+@keyframes space-breathe { from { opacity: 0.55; } to { opacity: 0.9; } }

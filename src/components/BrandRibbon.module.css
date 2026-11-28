@@ -1,0 +1,26 @@
+.ribbon {
+  --ribbon-duration: 90s;
+  position: relative;
+  container-type: inline-size;
+  width: 100%;
+  overflow: hidden;
+  background: #000;
+}
+.track {
+  display: flex;
+  width: max-content;
+  animation: ribbon-right var(--ribbon-duration) linear infinite;
+}
+.tile {
+  display: block;
+  flex: 0 0 auto;
+  width: max(100cqw, 760px);
+  max-width: none;
+  height: auto;
+}
+/* Negative to zero is rightward. Two identical tiles prevent an empty gap/reset. */
+@keyframes ribbon-right {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}
+.ribbon[data-motion="paused"] .track { animation-play-state: paused; }

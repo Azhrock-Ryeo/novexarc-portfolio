@@ -10,7 +10,7 @@
   --color-magenta: #cb30e0;
   --color-cyan: #00c3d0;
   --color-lavender: #b9b0d5;
-  --font-sans: "Space Grotesk", Arial, Helvetica, sans-serif;
+  --font-sans: "Space Grotesk Variable", "Space Grotesk", Arial, Helvetica, sans-serif;
 }
 
 @layer base {
@@ -40,5 +40,5 @@
   }
 }
 
-/* Space Grotesk is not bundled. The preview uses a system fallback until
-   an approved webfont source is connected. No animation CSS is included. */
+/* Space Grotesk is bundled locally through @fontsource-variable/space-grotesk
+   (imported in main.tsx), so no request leaves the site for fonts. */

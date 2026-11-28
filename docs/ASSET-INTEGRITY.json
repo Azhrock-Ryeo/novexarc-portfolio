@@ -1,0 +1,44 @@
+[
+  {
+    "upload": "Vivid Central Milky Way Column.png",
+    "installedPath": "public/images/portfolio/milky-way-column.png",
+    "sha256": "746d588e2763c590206c1441a22a7aae6fcd8c350486829f2ed68deff851845c",
+    "byteIdentical": true
+  },
+  {
+    "upload": "pexels-renato-calsavara-51671778-8148893.jpg",
+    "installedPath": "public/images/home/purpose-galaxy.jpg",
+    "sha256": "ed929eb7d4e6e41b30d8a14bc7ad7928b07ca0c9e6c8a3e9b878d1c47446002d",
+    "byteIdentical": true
+  },
+  {
+    "upload": "SEOULFORM_Website (1)(1).png",
+    "installedPath": "public/images/portfolio/seoulform-desktop.png",
+    "sha256": "b6e09a3c3c1862c75d702693c9bbc49a6260b0950dfab6567b3cebdbbed75119",
+    "byteIdentical": true
+  },
+  {
+    "upload": "SEOULFORM_MOBILE(1).png",
+    "installedPath": "public/images/portfolio/seoulform-mobile.png",
+    "sha256": "b44d55dbd028f96b298c8ca569aed367c3d92c8c05f39d345140ab9457a266bf",
+    "byteIdentical": true
+  },
+  {
+    "upload": "agora-reports.png",
+    "installedPath": "public/images/portfolio/agora-reports.png",
+    "sha256": "b4a6d9fe9e30797632d6f8e30d194c6e456a5bf9d2b954f092a3f67567645bf5",
+    "byteIdentical": true
+  },
+  {
+    "upload": "Premium-Coffee-Experience.png",
+    "installedPath": "public/images/portfolio/premium-coffee.png",
+    "sha256": "b6cd9dc4b475baf3cd33afe99ca3e782b7611b6ff36daa986abf491e89b9f8c4",
+    "byteIdentical": true
+  },
+  {
+    "upload": "stockkernel-POS.png",
+    "installedPath": "public/images/portfolio/stockkernel-pos.png",
+    "sha256": "46d256e792b12659760bd223a2a1a84b11ebc82a75505e9ab7b1353301c05d61",
+    "byteIdentical": true
+  }
+]

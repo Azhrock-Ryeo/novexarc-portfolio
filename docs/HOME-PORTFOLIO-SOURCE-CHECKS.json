@@ -1,0 +1,26 @@
+{
+  "typescriptVersion": "5.8.3",
+  "syntaxFiles": [
+    "src/pages/home/HomePage.tsx",
+    "src/pages/home/sections/PortfolioSection.tsx",
+    "src/data/homePortfolioMedia.ts",
+    "src/data/projects.ts",
+    "src/data/designs.ts",
+    "src/components/ui/Container.tsx"
+  ],
+  "syntaxErrors": [],
+  "cssParsing": "passed",
+  "cssClassReferences": "passed",
+  "articleCount": 3,
+  "missingArtworkSlots": 4,
+  "brokenImageRequestsInDefaultState": 0,
+  "links": [
+    "/creation",
+    "/architecture"
+  ],
+  "homeOrder": "Services -> existing ribbon -> PortfolioSection -> existing ribbon -> Contact -> Brand origin",
+  "preservation": "Existing Home content above/below Selected Work is byte-for-byte unchanged apart from imports.",
+  "imageConfigurationAndErrorState": "Isolated JSX-adapter checks passed; not a React runtime test.",
+  "renderingMethod": "Actual TSX components transpiled to a static HTML fixture using a minimal JSX adapter; React/Router runtime not installed.",
+  "fullBuild": "Not run: project dependencies unavailable; registry.npmjs.org DNS resolution failed."
+}

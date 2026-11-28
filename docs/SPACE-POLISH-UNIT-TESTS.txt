@@ -1,0 +1,60 @@
+TAP version 13
+# (node:1396) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: time wraps in both directions
+ok 1 - time wraps in both directions
+  ---
+  duration_ms: 0.950472
+  type: 'test'
+  ...
+# Subtest: a fast rightward flick is capped
+ok 2 - a fast rightward flick is capped
+  ---
+  duration_ms: 0.275856
+  type: 'test'
+  ...
+# Subtest: a fast leftward flick remains negative
+ok 3 - a fast leftward flick remains negative
+  ---
+  duration_ms: 0.15242
+  type: 'test'
+  ...
+# Subtest: holding still does not reuse an earlier flick
+ok 4 - holding still does not reuse an earlier flick
+  ---
+  duration_ms: 0.152019
+  type: 'test'
+  ...
+# Subtest: slow input is not turned into full speed
+ok 5 - slow input is not turned into full speed
+  ---
+  duration_ms: 0.230487
+  type: 'test'
+  ...
+# Subtest: insufficient samples are safe
+ok 6 - insufficient samples are safe
+  ---
+  duration_ms: 0.258199
+  type: 'test'
+  ...
+# Subtest: coast converges to normal forward playback from either direction
+ok 7 - coast converges to normal forward playback from either direction
+  ---
+  duration_ms: 0.223696
+  type: 'test'
+  ...
+# Subtest: integration gives the same result at 30, 60 and 144 Hz
+ok 8 - integration gives the same result at 30, 60 and 144 Hz
+  ---
+  duration_ms: 2.24434
+  type: 'test'
+  ...
+1..8
+# tests 8
+# suites 0
+# pass 8
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 188.009626

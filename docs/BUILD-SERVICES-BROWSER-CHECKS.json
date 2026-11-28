@@ -1,0 +1,1455 @@
+{
+  "test": "Isolated actual section components in Chromium, using local React 16 test runtime. Not the full React 19/Vite app.",
+  "viewports": [
+    {
+      "viewport": 320,
+      "documentWidth": 320,
+      "cards": [
+        {
+          "x": 20,
+          "y": 237.40625,
+          "width": 280,
+          "height": 289.65625,
+          "right": 300,
+          "bottom": 527.0625
+        },
+        {
+          "x": 20,
+          "y": 543.0625,
+          "width": 280,
+          "height": 289.65625,
+          "right": 300,
+          "bottom": 832.71875
+        },
+        {
+          "x": 20,
+          "y": 848.71875,
+          "width": 280,
+          "height": 289.65625,
+          "right": 300,
+          "bottom": 1138.375
+        },
+        {
+          "x": 20,
+          "y": 1154.375,
+          "width": 280,
+          "height": 289.65625,
+          "right": 300,
+          "bottom": 1444.03125
+        },
+        {
+          "x": 20,
+          "y": 1460.03125,
+          "width": 280,
+          "height": 310.609375,
+          "right": 300,
+          "bottom": 1770.640625
+        }
+      ],
+      "services": [
+        {
+          "x": 20,
+          "y": 1982.390625,
+          "width": 280,
+          "height": 249.71875,
+          "right": 300,
+          "bottom": 2232.109375
+        },
+        {
+          "x": 20,
+          "y": 2252.109375,
+          "width": 280,
+          "height": 280.078125,
+          "right": 300,
+          "bottom": 2532.1875
+        },
+        {
+          "x": 20,
+          "y": 2552.1875,
+          "width": 280,
+          "height": 249.71875,
+          "right": 300,
+          "bottom": 2801.90625
+        }
+      ],
+      "textOverflow": [],
+      "offscreen": [],
+      "technologyCount": 27,
+      "duplicateIds": [],
+      "allArticlesLabelled": true,
+      "servicesAfterBuild": true,
+      "columnCount": 1,
+      "featuredColor": "rgb(36, 22, 61)",
+      "otherColor": "rgb(18, 13, 32)",
+      "animationCount": 0,
+      "toolNames": [
+        "React",
+        "Next.js",
+        "Vue.js",
+        "Svelte",
+        "TypeScript",
+        "Flutter",
+        "Node.js",
+        "Python",
+        "Java",
+        "PHP",
+        "Laravel",
+        "Go",
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Docker",
+        "Kubernetes",
+        "Git",
+        "GitHub",
+        "Linux",
+        "npm",
+        "Figma",
+        "VS Code",
+        "Android Studio",
+        "Unity",
+        "Godot",
+        "Photoshop"
+      ]
+    },
+    {
+      "viewport": 360,
+      "documentWidth": 360,
+      "cards": [
+        {
+          "x": 21.875,
+          "y": 237.40625,
+          "width": 316.25,
+          "height": 266.078125,
+          "right": 338.125,
+          "bottom": 503.484375
+        },
+        {
+          "x": 21.875,
+          "y": 519.484375,
+          "width": 316.25,
+          "height": 266.078125,
+          "right": 338.125,
+          "bottom": 785.5625
+        },
+        {
+          "x": 21.875,
+          "y": 801.5625,
+          "width": 316.25,
+          "height": 266.078125,
+          "right": 338.125,
+          "bottom": 1067.640625
+        },
+        {
+          "x": 21.875,
+          "y": 1083.640625,
+          "width": 316.25,
+          "height": 289.65625,
+          "right": 338.125,
+          "bottom": 1373.296875
+        },
+        {
+          "x": 21.875,
+          "y": 1389.296875,
+          "width": 316.25,
+          "height": 310.609375,
+          "right": 338.125,
+          "bottom": 1699.90625
+        }
+      ],
+      "services": [
+        {
+          "x": 21.875,
+          "y": 1911.65625,
+          "width": 316.25,
+          "height": 249.71875,
+          "right": 338.125,
+          "bottom": 2161.375
+        },
+        {
+          "x": 21.875,
+          "y": 2181.375,
+          "width": 316.25,
+          "height": 224.21875,
+          "right": 338.125,
+          "bottom": 2405.59375
+        },
+        {
+          "x": 21.875,
+          "y": 2425.59375,
+          "width": 316.25,
+          "height": 249.71875,
+          "right": 338.125,
+          "bottom": 2675.3125
+        }
+      ],
+      "textOverflow": [],
+      "offscreen": [],
+      "technologyCount": 27,
+      "duplicateIds": [],
+      "allArticlesLabelled": true,
+      "servicesAfterBuild": true,
+      "columnCount": 1,
+      "featuredColor": "rgb(36, 22, 61)",
+      "otherColor": "rgb(18, 13, 32)",
+      "animationCount": 0,
+      "toolNames": [
+        "React",
+        "Next.js",
+        "Vue.js",
+        "Svelte",
+        "TypeScript",
+        "Flutter",
+        "Node.js",
+        "Python",
+        "Java",
+        "PHP",
+        "Laravel",
+        "Go",
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Docker",
+        "Kubernetes",
+        "Git",
+        "GitHub",
+        "Linux",
+        "npm",
+        "Figma",
+        "VS Code",
+        "Android Studio",
+        "Unity",
+        "Godot",
+        "Photoshop"
+      ]
+    },
+    {
+      "viewport": 390,
+      "documentWidth": 390,
+      "cards": [
+        {
+          "x": 23.703125,
+          "y": 212.671875,
+          "width": 342.59375,
+          "height": 266.078125,
+          "right": 366.296875,
+          "bottom": 478.75
+        },
+        {
+          "x": 23.703125,
+          "y": 494.75,
+          "width": 342.59375,
+          "height": 266.078125,
+          "right": 366.296875,
+          "bottom": 760.828125
+        },
+        {
+          "x": 23.703125,
+          "y": 776.828125,
+          "width": 342.59375,
+          "height": 221.546875,
+          "right": 366.296875,
+          "bottom": 998.375
+        },
+        {
+          "x": 23.703125,
+          "y": 1014.375,
+          "width": 342.59375,
+          "height": 266.078125,
+          "right": 366.296875,
+          "bottom": 1280.453125
+        },
+        {
+          "x": 23.703125,
+          "y": 1296.453125,
+          "width": 342.59375,
+          "height": 266.078125,
+          "right": 366.296875,
+          "bottom": 1562.53125
+        }
+      ],
+      "services": [
+        {
+          "x": 23.703125,
+          "y": 1774.28125,
+          "width": 342.59375,
+          "height": 224.21875,
+          "right": 366.296875,
+          "bottom": 1998.5
+        },
+        {
+          "x": 23.703125,
+          "y": 2018.5,
+          "width": 342.59375,
+          "height": 224.21875,
+          "right": 366.296875,
+          "bottom": 2242.71875
+        },
+        {
+          "x": 23.703125,
+          "y": 2262.71875,
+          "width": 342.59375,
+          "height": 249.71875,
+          "right": 366.296875,
+          "bottom": 2512.4375
+        }
+      ],
+      "textOverflow": [],
+      "offscreen": [],
+      "technologyCount": 27,
+      "duplicateIds": [],
+      "allArticlesLabelled": true,
+      "servicesAfterBuild": true,
+      "columnCount": 1,
+      "featuredColor": "rgb(36, 22, 61)",
+      "otherColor": "rgb(18, 13, 32)",
+      "animationCount": 0,
+      "toolNames": [
+        "React",
+        "Next.js",
+        "Vue.js",
+        "Svelte",
+        "TypeScript",
+        "Flutter",
+        "Node.js",
+        "Python",
+        "Java",
+        "PHP",
+        "Laravel",
+        "Go",
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Docker",
+        "Kubernetes",
+        "Git",
+        "GitHub",
+        "Linux",
+        "npm",
+        "Figma",
+        "VS Code",
+        "Android Studio",
+        "Unity",
+        "Godot",
+        "Photoshop"
+      ]
+    },
+    {
+      "viewport": 430,
+      "documentWidth": 430,
+      "cards": [
+        {
+          "x": 26.140625,
+          "y": 212.671875,
+          "width": 377.71875,
+          "height": 266.078125,
+          "right": 403.859375,
+          "bottom": 478.75
+        },
+        {
+          "x": 26.140625,
+          "y": 494.75,
+          "width": 377.71875,
+          "height": 266.078125,
+          "right": 403.859375,
+          "bottom": 760.828125
+        },
+        {
+          "x": 26.140625,
+          "y": 776.828125,
+          "width": 377.71875,
+          "height": 221.546875,
+          "right": 403.859375,
+          "bottom": 998.375
+        },
+        {
+          "x": 26.140625,
+          "y": 1014.375,
+          "width": 377.71875,
+          "height": 266.078125,
+          "right": 403.859375,
+          "bottom": 1280.453125
+        },
+        {
+          "x": 26.140625,
+          "y": 1296.453125,
+          "width": 377.71875,
+          "height": 266.078125,
+          "right": 403.859375,
+          "bottom": 1562.53125
+        }
+      ],
+      "services": [
+        {
+          "x": 26.140625,
+          "y": 1774.28125,
+          "width": 377.71875,
+          "height": 195.484375,
+          "right": 403.859375,
+          "bottom": 1969.765625
+        },
+        {
+          "x": 26.140625,
+          "y": 1989.765625,
+          "width": 377.71875,
+          "height": 195.484375,
+          "right": 403.859375,
+          "bottom": 2185.25
+        },
+        {
+          "x": 26.140625,
+          "y": 2205.25,
+          "width": 377.71875,
+          "height": 224.21875,
+          "right": 403.859375,
+          "bottom": 2429.46875
+        }
+      ],
+      "textOverflow": [],
+      "offscreen": [],
+      "technologyCount": 27,
+      "duplicateIds": [],
+      "allArticlesLabelled": true,
+      "servicesAfterBuild": true,
+      "columnCount": 1,
+      "featuredColor": "rgb(36, 22, 61)",
+      "otherColor": "rgb(18, 13, 32)",
+      "animationCount": 0,
+      "toolNames": [
+        "React",
+        "Next.js",
+        "Vue.js",
+        "Svelte",
+        "TypeScript",
+        "Flutter",
+        "Node.js",
+        "Python",
+        "Java",
+        "PHP",
+        "Laravel",
+        "Go",
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Docker",
+        "Kubernetes",
+        "Git",
+        "GitHub",
+        "Linux",
+        "npm",
+        "Figma",
+        "VS Code",
+        "Android Studio",
+        "Unity",
+        "Godot",
+        "Photoshop"
+      ]
+    },
+    {
+      "viewport": 600,
+      "documentWidth": 600,
+      "cards": [
+        {
+          "x": 36.46875,
+          "y": 187.9375,
+          "width": 527.0625,
+          "height": 249.4375,
+          "right": 563.53125,
+          "bottom": 437.375
+        },
+        {
+          "x": 36.46875,
+          "y": 461.375,
+          "width": 527.0625,
+          "height": 201.4375,
+          "right": 563.53125,
+          "bottom": 662.8125
+        },
+        {
+          "x": 36.46875,
+          "y": 686.8125,
+          "width": 527.0625,
+          "height": 201.4375,
+          "right": 563.53125,
+          "bottom": 888.25
+        },
+        {
+          "x": 36.46875,
+          "y": 912.25,
+          "width": 527.0625,
+          "height": 201.4375,
+          "right": 563.53125,
+          "bottom": 1113.6875
+        },
+        {
+          "x": 36.46875,
+          "y": 1137.6875,
+          "width": 527.0625,
+          "height": 249.4375,
+          "right": 563.53125,
+          "bottom": 1387.125
+        }
+      ],
+      "services": [
+        {
+          "x": 36.46875,
+          "y": 1598.875,
+          "width": 527.0625,
+          "height": 148.984375,
+          "right": 563.53125,
+          "bottom": 1747.859375
+        },
+        {
+          "x": 36.46875,
+          "y": 1767.859375,
+          "width": 527.0625,
+          "height": 148.984375,
+          "right": 563.53125,
+          "bottom": 1916.84375
+        },
+        {
+          "x": 36.46875,
+          "y": 1936.84375,
+          "width": 527.0625,
+          "height": 148.984375,
+          "right": 563.53125,
+          "bottom": 2085.828125
+        }
+      ],
+      "textOverflow": [],
+      "offscreen": [],
+      "technologyCount": 27,
+      "duplicateIds": [],
+      "allArticlesLabelled": true,
+      "servicesAfterBuild": true,
+      "columnCount": 1,
+      "featuredColor": "rgb(36, 22, 61)",
+      "otherColor": "rgb(18, 13, 32)",
+      "animationCount": 0,
+      "toolNames": [
+        "React",
+        "Next.js",
+        "Vue.js",
+        "Svelte",
+        "TypeScript",
+        "Flutter",
+        "Node.js",
+        "Python",
+        "Java",
+        "PHP",
+        "Laravel",
+        "Go",
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Docker",
+        "Kubernetes",
+        "Git",
+        "GitHub",
+        "Linux",
+        "npm",
+        "Figma",
+        "VS Code",
+        "Android Studio",
+        "Unity",
+        "Godot",
+        "Photoshop"
+      ]
+    },
+    {
+      "viewport": 768,
+      "documentWidth": 768,
+      "cards": [
+        {
+          "x": 46.6875,
+          "y": 187.9375,
+          "width": 674.625,
+          "height": 201.4375,
+          "right": 721.3125,
+          "bottom": 389.375
+        },
+        {
+          "x": 46.6875,
+          "y": 413.375,
+          "width": 674.625,
+          "height": 201.4375,
+          "right": 721.3125,
+          "bottom": 614.8125
+        },
+        {
+          "x": 46.6875,
+          "y": 638.8125,
+          "width": 674.625,
+          "height": 201.4375,
+          "right": 721.3125,
+          "bottom": 840.25
+        },
+        {
+          "x": 46.6875,
+          "y": 864.25,
+          "width": 674.625,
+          "height": 201.4375,
+          "right": 721.3125,
+          "bottom": 1065.6875
+        },
+        {
+          "x": 46.6875,
+          "y": 1089.6875,
+          "width": 674.625,
+          "height": 201.4375,
+          "right": 721.3125,
+          "bottom": 1291.125
+        }
+      ],
+      "services": [
+        {
+          "x": 46.6875,
+          "y": 1502.875,
+          "width": 674.625,
+          "height": 148.984375,
+          "right": 721.3125,
+          "bottom": 1651.859375
+        },
+        {
+          "x": 46.6875,
+          "y": 1671.859375,
+          "width": 674.625,
+          "height": 148.984375,
+          "right": 721.3125,
+          "bottom": 1820.84375
+        },
+        {
+          "x": 46.6875,
+          "y": 1840.84375,
+          "width": 674.625,
+          "height": 148.984375,
+          "right": 721.3125,
+          "bottom": 1989.828125
+        }
+      ],
+      "textOverflow": [],
+      "offscreen": [],
+      "technologyCount": 27,
+      "duplicateIds": [],
+      "allArticlesLabelled": true,
+      "servicesAfterBuild": true,
+      "columnCount": 1,
+      "featuredColor": "rgb(36, 22, 61)",
+      "otherColor": "rgb(18, 13, 32)",
+      "animationCount": 0,
+      "toolNames": [
+        "React",
+        "Next.js",
+        "Vue.js",
+        "Svelte",
+        "TypeScript",
+        "Flutter",
+        "Node.js",
+        "Python",
+        "Java",
+        "PHP",
+        "Laravel",
+        "Go",
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Docker",
+        "Kubernetes",
+        "Git",
+        "GitHub",
+        "Linux",
+        "npm",
+        "Figma",
+        "VS Code",
+        "Android Studio",
+        "Unity",
+        "Godot",
+        "Photoshop"
+      ]
+    },
+    {
+      "viewport": 959,
+      "documentWidth": 959,
+      "cards": [
+        {
+          "x": 58.296875,
+          "y": 195.703125,
+          "width": 842.40625,
+          "height": 177.859375,
+          "right": 900.703125,
+          "bottom": 373.5625
+        },
+        {
+          "x": 58.296875,
+          "y": 397.5625,
+          "width": 842.40625,
+          "height": 177.859375,
+          "right": 900.703125,
+          "bottom": 575.421875
+        },
+        {
+          "x": 58.296875,
+          "y": 599.421875,
+          "width": 842.40625,
+          "height": 177.859375,
+          "right": 900.703125,
+          "bottom": 777.28125
+        },
+        {
+          "x": 58.296875,
+          "y": 801.28125,
+          "width": 842.40625,
+          "height": 177.859375,
+          "right": 900.703125,
+          "bottom": 979.140625
+        },
+        {
+          "x": 58.296875,
+          "y": 1003.140625,
+          "width": 842.40625,
+          "height": 177.859375,
+          "right": 900.703125,
+          "bottom": 1181
+        }
+      ],
+      "services": [
+        {
+          "x": 58.296875,
+          "y": 1408.359375,
+          "width": 842.40625,
+          "height": 148.984375,
+          "right": 900.703125,
+          "bottom": 1557.34375
+        },
+        {
+          "x": 58.296875,
+          "y": 1577.34375,
+          "width": 842.40625,
+          "height": 123.484375,
+          "right": 900.703125,
+          "bottom": 1700.828125
+        },
+        {
+          "x": 58.296875,
+          "y": 1720.828125,
+          "width": 842.40625,
+          "height": 148.984375,
+          "right": 900.703125,
+          "bottom": 1869.8125
+        }
+      ],
+      "textOverflow": [],
+      "offscreen": [],
+      "technologyCount": 27,
+      "duplicateIds": [],
+      "allArticlesLabelled": true,
+      "servicesAfterBuild": true,
+      "columnCount": 1,
+      "featuredColor": "rgb(36, 22, 61)",
+      "otherColor": "rgb(18, 13, 32)",
+      "animationCount": 0,
+      "toolNames": [
+        "React",
+        "Next.js",
+        "Vue.js",
+        "Svelte",
+        "TypeScript",
+        "Flutter",
+        "Node.js",
+        "Python",
+        "Java",
+        "PHP",
+        "Laravel",
+        "Go",
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Docker",
+        "Kubernetes",
+        "Git",
+        "GitHub",
+        "Linux",
+        "npm",
+        "Figma",
+        "VS Code",
+        "Android Studio",
+        "Unity",
+        "Godot",
+        "Photoshop"
+      ]
+    },
+    {
+      "viewport": 960,
+      "documentWidth": 960,
+      "cards": [
+        {
+          "x": 58.359375,
+          "y": 195.765625,
+          "width": 409.640625,
+          "height": 264,
+          "right": 468,
+          "bottom": 459.765625
+        },
+        {
+          "x": 492,
+          "y": 195.765625,
+          "width": 409.640625,
+          "height": 264,
+          "right": 901.640625,
+          "bottom": 459.765625
+        },
+        {
+          "x": 58.359375,
+          "y": 483.765625,
+          "width": 409.640625,
+          "height": 273.015625,
+          "right": 468,
+          "bottom": 756.78125
+        },
+        {
+          "x": 492,
+          "y": 483.765625,
+          "width": 409.640625,
+          "height": 273.015625,
+          "right": 901.640625,
+          "bottom": 756.78125
+        },
+        {
+          "x": 58.359375,
+          "y": 780.78125,
+          "width": 843.28125,
+          "height": 220,
+          "right": 901.640625,
+          "bottom": 1000.78125
+        }
+      ],
+      "services": [
+        {
+          "x": 58.359375,
+          "y": 1228.28125,
+          "width": 843.28125,
+          "height": 176,
+          "right": 901.640625,
+          "bottom": 1404.28125
+        },
+        {
+          "x": 58.359375,
+          "y": 1424.28125,
+          "width": 843.28125,
+          "height": 176,
+          "right": 901.640625,
+          "bottom": 1600.28125
+        },
+        {
+          "x": 58.359375,
+          "y": 1620.28125,
+          "width": 843.28125,
+          "height": 176,
+          "right": 901.640625,
+          "bottom": 1796.28125
+        }
+      ],
+      "textOverflow": [],
+      "offscreen": [],
+      "technologyCount": 27,
+      "duplicateIds": [],
+      "allArticlesLabelled": true,
+      "servicesAfterBuild": true,
+      "columnCount": 2,
+      "featuredColor": "rgb(36, 22, 61)",
+      "otherColor": "rgb(18, 13, 32)",
+      "animationCount": 0,
+      "toolNames": [
+        "React",
+        "Next.js",
+        "Vue.js",
+        "Svelte",
+        "TypeScript",
+        "Flutter",
+        "Node.js",
+        "Python",
+        "Java",
+        "PHP",
+        "Laravel",
+        "Go",
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Docker",
+        "Kubernetes",
+        "Git",
+        "GitHub",
+        "Linux",
+        "npm",
+        "Figma",
+        "VS Code",
+        "Android Studio",
+        "Unity",
+        "Godot",
+        "Photoshop"
+      ]
+    },
+    {
+      "viewport": 1024,
+      "documentWidth": 1024,
+      "cards": [
+        {
+          "x": 62.25,
+          "y": 199.234375,
+          "width": 437.75,
+          "height": 264,
+          "right": 500,
+          "bottom": 463.234375
+        },
+        {
+          "x": 524,
+          "y": 199.234375,
+          "width": 437.75,
+          "height": 264,
+          "right": 961.75,
+          "bottom": 463.234375
+        },
+        {
+          "x": 62.25,
+          "y": 487.234375,
+          "width": 437.75,
+          "height": 273.015625,
+          "right": 500,
+          "bottom": 760.25
+        },
+        {
+          "x": 524,
+          "y": 487.234375,
+          "width": 437.75,
+          "height": 273.015625,
+          "right": 961.75,
+          "bottom": 760.25
+        },
+        {
+          "x": 62.25,
+          "y": 784.25,
+          "width": 899.5,
+          "height": 220,
+          "right": 961.75,
+          "bottom": 1004.25
+        }
+      ],
+      "services": [
+        {
+          "x": 62.25,
+          "y": 1242.78125,
+          "width": 899.5,
+          "height": 176,
+          "right": 961.75,
+          "bottom": 1418.78125
+        },
+        {
+          "x": 62.25,
+          "y": 1438.78125,
+          "width": 899.5,
+          "height": 176,
+          "right": 961.75,
+          "bottom": 1614.78125
+        },
+        {
+          "x": 62.25,
+          "y": 1634.78125,
+          "width": 899.5,
+          "height": 176,
+          "right": 961.75,
+          "bottom": 1810.78125
+        }
+      ],
+      "textOverflow": [],
+      "offscreen": [],
+      "technologyCount": 27,
+      "duplicateIds": [],
+      "allArticlesLabelled": true,
+      "servicesAfterBuild": true,
+      "columnCount": 2,
+      "featuredColor": "rgb(36, 22, 61)",
+      "otherColor": "rgb(18, 13, 32)",
+      "animationCount": 0,
+      "toolNames": [
+        "React",
+        "Next.js",
+        "Vue.js",
+        "Svelte",
+        "TypeScript",
+        "Flutter",
+        "Node.js",
+        "Python",
+        "Java",
+        "PHP",
+        "Laravel",
+        "Go",
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Docker",
+        "Kubernetes",
+        "Git",
+        "GitHub",
+        "Linux",
+        "npm",
+        "Figma",
+        "VS Code",
+        "Android Studio",
+        "Unity",
+        "Godot",
+        "Photoshop"
+      ]
+    },
+    {
+      "viewport": 1280,
+      "documentWidth": 1280,
+      "cards": [
+        {
+          "x": 77.8125,
+          "y": 235.625,
+          "width": 550.1875,
+          "height": 264,
+          "right": 628,
+          "bottom": 499.625
+        },
+        {
+          "x": 652,
+          "y": 235.625,
+          "width": 550.1875,
+          "height": 264,
+          "right": 1202.1875,
+          "bottom": 499.625
+        },
+        {
+          "x": 77.8125,
+          "y": 523.625,
+          "width": 550.1875,
+          "height": 264,
+          "right": 628,
+          "bottom": 787.625
+        },
+        {
+          "x": 652,
+          "y": 523.625,
+          "width": 550.1875,
+          "height": 264,
+          "right": 1202.1875,
+          "bottom": 787.625
+        },
+        {
+          "x": 77.8125,
+          "y": 811.625,
+          "width": 1124.375,
+          "height": 220,
+          "right": 1202.1875,
+          "bottom": 1031.625
+        }
+      ],
+      "services": [
+        {
+          "x": 77.8125,
+          "y": 1329.5625,
+          "width": 1124.375,
+          "height": 176,
+          "right": 1202.1875,
+          "bottom": 1505.5625
+        },
+        {
+          "x": 77.8125,
+          "y": 1525.5625,
+          "width": 1124.375,
+          "height": 176,
+          "right": 1202.1875,
+          "bottom": 1701.5625
+        },
+        {
+          "x": 77.8125,
+          "y": 1721.5625,
+          "width": 1124.375,
+          "height": 176,
+          "right": 1202.1875,
+          "bottom": 1897.5625
+        }
+      ],
+      "textOverflow": [],
+      "offscreen": [],
+      "technologyCount": 27,
+      "duplicateIds": [],
+      "allArticlesLabelled": true,
+      "servicesAfterBuild": true,
+      "columnCount": 2,
+      "featuredColor": "rgb(36, 22, 61)",
+      "otherColor": "rgb(18, 13, 32)",
+      "animationCount": 0,
+      "toolNames": [
+        "React",
+        "Next.js",
+        "Vue.js",
+        "Svelte",
+        "TypeScript",
+        "Flutter",
+        "Node.js",
+        "Python",
+        "Java",
+        "PHP",
+        "Laravel",
+        "Go",
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Docker",
+        "Kubernetes",
+        "Git",
+        "GitHub",
+        "Linux",
+        "npm",
+        "Figma",
+        "VS Code",
+        "Android Studio",
+        "Unity",
+        "Godot",
+        "Photoshop"
+      ]
+    },
+    {
+      "viewport": 1446,
+      "documentWidth": 1446,
+      "cards": [
+        {
+          "x": 87.90625,
+          "y": 263.703125,
+          "width": 623.09375,
+          "height": 264,
+          "right": 711,
+          "bottom": 527.703125
+        },
+        {
+          "x": 735,
+          "y": 263.703125,
+          "width": 623.09375,
+          "height": 264,
+          "right": 1358.09375,
+          "bottom": 527.703125
+        },
+        {
+          "x": 87.90625,
+          "y": 551.703125,
+          "width": 623.09375,
+          "height": 264,
+          "right": 711,
+          "bottom": 815.703125
+        },
+        {
+          "x": 735,
+          "y": 551.703125,
+          "width": 623.09375,
+          "height": 264,
+          "right": 1358.09375,
+          "bottom": 815.703125
+        },
+        {
+          "x": 87.90625,
+          "y": 839.703125,
+          "width": 1270.1875,
+          "height": 220,
+          "right": 1358.09375,
+          "bottom": 1059.703125
+        }
+      ],
+      "services": [
+        {
+          "x": 87.90625,
+          "y": 1395.640625,
+          "width": 1270.1875,
+          "height": 176,
+          "right": 1358.09375,
+          "bottom": 1571.640625
+        },
+        {
+          "x": 87.90625,
+          "y": 1591.640625,
+          "width": 1270.1875,
+          "height": 176,
+          "right": 1358.09375,
+          "bottom": 1767.640625
+        },
+        {
+          "x": 87.90625,
+          "y": 1787.640625,
+          "width": 1270.1875,
+          "height": 176,
+          "right": 1358.09375,
+          "bottom": 1963.640625
+        }
+      ],
+      "textOverflow": [],
+      "offscreen": [],
+      "technologyCount": 27,
+      "duplicateIds": [],
+      "allArticlesLabelled": true,
+      "servicesAfterBuild": true,
+      "columnCount": 2,
+      "featuredColor": "rgb(36, 22, 61)",
+      "otherColor": "rgb(18, 13, 32)",
+      "animationCount": 0,
+      "toolNames": [
+        "React",
+        "Next.js",
+        "Vue.js",
+        "Svelte",
+        "TypeScript",
+        "Flutter",
+        "Node.js",
+        "Python",
+        "Java",
+        "PHP",
+        "Laravel",
+        "Go",
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Docker",
+        "Kubernetes",
+        "Git",
+        "GitHub",
+        "Linux",
+        "npm",
+        "Figma",
+        "VS Code",
+        "Android Studio",
+        "Unity",
+        "Godot",
+        "Photoshop"
+      ]
+    },
+    {
+      "viewport": 1920,
+      "documentWidth": 1920,
+      "cards": [
+        {
+          "x": 325,
+          "y": -899.25,
+          "width": 623,
+          "height": 264,
+          "right": 948,
+          "bottom": -635.25
+        },
+        {
+          "x": 972,
+          "y": -899.25,
+          "width": 623,
+          "height": 264,
+          "right": 1595,
+          "bottom": -635.25
+        },
+        {
+          "x": 325,
+          "y": -611.25,
+          "width": 623,
+          "height": 264,
+          "right": 948,
+          "bottom": -347.25
+        },
+        {
+          "x": 972,
+          "y": -611.25,
+          "width": 623,
+          "height": 264,
+          "right": 1595,
+          "bottom": -347.25
+        },
+        {
+          "x": 325,
+          "y": -323.25,
+          "width": 1270,
+          "height": 220,
+          "right": 1595,
+          "bottom": -103.25
+        }
+      ],
+      "services": [
+        {
+          "x": 325,
+          "y": 232.75,
+          "width": 1270,
+          "height": 176,
+          "right": 1595,
+          "bottom": 408.75
+        },
+        {
+          "x": 325,
+          "y": 428.75,
+          "width": 1270,
+          "height": 176,
+          "right": 1595,
+          "bottom": 604.75
+        },
+        {
+          "x": 325,
+          "y": 624.75,
+          "width": 1270,
+          "height": 176,
+          "right": 1595,
+          "bottom": 800.75
+        }
+      ],
+      "textOverflow": [],
+      "offscreen": [],
+      "technologyCount": 27,
+      "duplicateIds": [],
+      "allArticlesLabelled": true,
+      "servicesAfterBuild": true,
+      "columnCount": 2,
+      "featuredColor": "rgb(36, 22, 61)",
+      "otherColor": "rgb(18, 13, 32)",
+      "animationCount": 0,
+      "toolNames": [
+        "React",
+        "Next.js",
+        "Vue.js",
+        "Svelte",
+        "TypeScript",
+        "Flutter",
+        "Node.js",
+        "Python",
+        "Java",
+        "PHP",
+        "Laravel",
+        "Go",
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Docker",
+        "Kubernetes",
+        "Git",
+        "GitHub",
+        "Linux",
+        "npm",
+        "Figma",
+        "VS Code",
+        "Android Studio",
+        "Unity",
+        "Godot",
+        "Photoshop"
+      ]
+    },
+    {
+      "viewport": 2560,
+      "documentWidth": 2560,
+      "cards": [
+        {
+          "x": 645,
+          "y": -899.25,
+          "width": 623,
+          "height": 264,
+          "right": 1268,
+          "bottom": -635.25
+        },
+        {
+          "x": 1292,
+          "y": -899.25,
+          "width": 623,
+          "height": 264,
+          "right": 1915,
+          "bottom": -635.25
+        },
+        {
+          "x": 645,
+          "y": -611.25,
+          "width": 623,
+          "height": 264,
+          "right": 1268,
+          "bottom": -347.25
+        },
+        {
+          "x": 1292,
+          "y": -611.25,
+          "width": 623,
+          "height": 264,
+          "right": 1915,
+          "bottom": -347.25
+        },
+        {
+          "x": 645,
+          "y": -323.25,
+          "width": 1270,
+          "height": 220,
+          "right": 1915,
+          "bottom": -103.25
+        }
+      ],
+      "services": [
+        {
+          "x": 645,
+          "y": 232.75,
+          "width": 1270,
+          "height": 176,
+          "right": 1915,
+          "bottom": 408.75
+        },
+        {
+          "x": 645,
+          "y": 428.75,
+          "width": 1270,
+          "height": 176,
+          "right": 1915,
+          "bottom": 604.75
+        },
+        {
+          "x": 645,
+          "y": 624.75,
+          "width": 1270,
+          "height": 176,
+          "right": 1915,
+          "bottom": 800.75
+        }
+      ],
+      "textOverflow": [],
+      "offscreen": [],
+      "technologyCount": 27,
+      "duplicateIds": [],
+      "allArticlesLabelled": true,
+      "servicesAfterBuild": true,
+      "columnCount": 2,
+      "featuredColor": "rgb(36, 22, 61)",
+      "otherColor": "rgb(18, 13, 32)",
+      "animationCount": 0,
+      "toolNames": [
+        "React",
+        "Next.js",
+        "Vue.js",
+        "Svelte",
+        "TypeScript",
+        "Flutter",
+        "Node.js",
+        "Python",
+        "Java",
+        "PHP",
+        "Laravel",
+        "Go",
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Docker",
+        "Kubernetes",
+        "Git",
+        "GitHub",
+        "Linux",
+        "npm",
+        "Figma",
+        "VS Code",
+        "Android Studio",
+        "Unity",
+        "Godot",
+        "Photoshop"
+      ]
+    }
+  ],
+  "large_text": {
+    "viewport": 390,
+    "documentWidth": 390,
+    "clipped": []
+  },
+  "browser_errors": [],
+  "passed": true
+}

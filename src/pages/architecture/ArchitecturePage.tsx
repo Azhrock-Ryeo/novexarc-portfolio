@@ -1,31 +1,84 @@
-import { Container } from "../../components/ui/Container";
-import { SectionPlaceholder } from "../../components/ui/SectionPlaceholder";
-import { ContactCTA } from "../../components/ContactCTA";
+import type { CSSProperties } from "react";
+import { Link } from "react-router-dom";
+import { MotionPage } from "../../components/motion/MotionPage";
+import { SplitText, stagger } from "../../components/motion/SplitText";
+import { PageHero } from "../../components/page/PageHero";
+import { PageQuestion } from "../../components/page/PageQuestion";
+import { PageCTA } from "../../components/page/PageCTA";
+import { architecturePage } from "../../data/pages";
 import { designs } from "../../data/designs";
+import { architecturePreviews } from "../../data/homePortfolioMedia";
+import styles from "./ArchitecturePage.module.css";
+import { mediaBase } from "../../lib/media";
 
+const assetUrl = (src: string) => `${mediaBase}${src.replace(/^\/+/, "")}`;
+
+/**
+ * The UI/UX portfolio. Every design in designs.ts becomes one full-width row:
+ * its desktop screen with the phone screen overlapping, beside a text panel.
+ * Rows alternate sides, and each takes its colours from that design's own
+ * `theme`, so adding a design to designs.ts is all it takes to add a row.
+ */
 export function ArchitecturePage() {
   return (
-    <>
-      <Container className="py-16">
-        <p className="text-sm uppercase tracking-widest text-muted">Architecture / UI and UX portfolio</p>
-        <h1 tabIndex={-1} className="mt-4 break-words text-4xl font-bold sm:text-6xl">ARCHITECTURE</h1>
-        <p className="mt-5 max-w-2xl text-muted">The art behind the interface. This is the design portfolio, not the code architecture.</p>
-      </Container>
-      <SectionPlaceholder id="architecture-hero" title="Architecture hero" note="Connect the approved galaxy artwork. Screenshots show parts of the code, but not a complete runnable export." />
-      <section aria-labelledby="designs-heading" className="py-12">
-        <Container>
-          <h2 id="designs-heading" className="text-sm uppercase tracking-widest text-muted">Selected architecture</h2>
-          {designs.map((design) => (
-            <article key={design.slug} className="mt-6 rounded-xl border border-line bg-surface p-6 sm:p-8">
-              <h3 className="text-3xl font-bold">{design.title}</h3>
-              <p className="mt-3 text-muted">{design.summary}</p>
-              <p className="mt-4 text-sm text-muted">Desktop, mobile, and alternate showcase compositions are pending exact assets and complete source.</p>
-            </article>
-          ))}
-        </Container>
+    <MotionPage>
+      <PageHero copy={architecturePage.hero} headingId="architecture-heading" listId="designs" />
+
+      <section id="designs" className={styles.section} aria-labelledby="designs-heading">
+        <header className={styles.header}>
+          <h2 id="designs-heading" className={styles.heading} data-reveal="group">
+            <SplitText parts={[{ text: architecturePage.hero.listLabel }]} />
+          </h2>
+          <p className={styles.count} data-reveal data-reveal-delay="400">
+            {String(designs.length).padStart(2, "0")} {designs.length === 1 ? "design" : "designs"}
+          </p>
+        </header>
+
+        <div className={styles.list}>
+          {designs.map((design, index) => {
+            const images = architecturePreviews[design.slug];
+            const theme = { "--surface": design.theme.surface, "--ink": design.theme.ink, "--soft": design.theme.soft } as CSSProperties;
+            return (
+              <article key={design.slug} className={styles.row} style={theme} data-flip={index % 2 === 1 ? "true" : undefined}
+                data-reveal="group" aria-labelledby={`design-${design.slug}`}>
+                <div className={styles.media}>
+                  {images?.desktop && (
+                    <div className={styles.desktop} data-stagger style={stagger(0)}>
+                      <img src={assetUrl(images.desktop.src)} alt={images.desktop.alt}
+                        width={images.desktop.width} height={images.desktop.height} loading="lazy" decoding="async" />
+                    </div>
+                  )}
+                  {images?.mobile && (
+                    <div className={styles.phone} data-stagger style={stagger(3)}>
+                      <img src={assetUrl(images.mobile.src)} alt={images.mobile.alt}
+                        width={images.mobile.width} height={images.mobile.height} loading="lazy" decoding="async" />
+                    </div>
+                  )}
+                </div>
+                <div className={styles.text}>
+                  <p className={styles.index} data-stagger style={stagger(2)}>
+                    {String(index + 1).padStart(2, "0")} / Interface exploration
+                  </p>
+                  <h3 id={`design-${design.slug}`} className={styles.title} data-stagger style={stagger(3)}>{design.title}</h3>
+                  <p className={styles.tagline} data-stagger style={stagger(4)}>{design.tagline}</p>
+                  <p className={styles.summary} data-stagger style={stagger(5)}>{design.summary}</p>
+                  <ul className={styles.tags} aria-label={`${design.title} design disciplines`} data-stagger style={stagger(6)}>
+                    {design.disciplines.map((discipline) => <li key={discipline}>{discipline}</li>)}
+                  </ul>
+                  {design.study && (
+                    <Link to={`/architecture/${design.slug}`} className={styles.explore} data-stagger style={stagger(7)}>
+                      Explore the design <span aria-hidden="true">↗</span>
+                    </Link>
+                  )}
+                </div>
+              </article>
+            );
+          })}
+        </div>
       </section>
-      <SectionPlaceholder id="architecture-origin" title="Why is this page called Architecture?" note="No invented brand explanation. Add the approved FAQ answer here." />
-      <ContactCTA />
-    </>
+
+      <PageQuestion copy={architecturePage.question} id="architecture-question" />
+      <PageCTA copy={architecturePage.cta} />
+    </MotionPage>
   );
 }

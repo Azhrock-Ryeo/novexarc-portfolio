@@ -12,3 +12,7 @@ Thumbs.db
 .vscode/
 *.zip
 # package-lock.json SHOULD be committed after npm install.
+.vercel
+*.zip
+
+.vercel

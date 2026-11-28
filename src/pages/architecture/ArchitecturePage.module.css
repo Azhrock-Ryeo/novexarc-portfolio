@@ -1,0 +1,135 @@
+/* The design rows on the Architecture page. Each row is full width and takes
+   its colours from the design it shows (--surface, --ink, --soft are set per
+   row from designs.ts). Rows alternate sides via data-flip. */
+.section { background: #000; color: #f7f4ff; padding-top: clamp(3rem, 5vw, 5rem); }
+.header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  margin-inline: 6.1%;
+  padding-bottom: clamp(1.5rem, 2.2vw, 2rem);
+}
+.heading {
+  margin: 0;
+  font-size: clamp(1.75rem, 3.6vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+.count {
+  margin: 0;
+  color: #b9acca;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.row {
+  --overlap: 5.5vw; /* How far the phone reaches across into the text panel. */
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  background: var(--surface, #d9d4cb);
+  color: var(--ink, #191816);
+}
+.media { position: relative; min-width: 0; aspect-ratio: 16 / 10; }
+.desktop { position: absolute; inset: 0; overflow: hidden; }
+.desktop img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: left top;
+}
+.phone {
+  position: absolute;
+  z-index: 2;
+  top: 12%;
+  right: 5%;
+  height: 76%;
+  aspect-ratio: 571 / 1157;
+  overflow: hidden;
+  border-radius: clamp(10px, 1.3vw, 24px);
+  box-shadow: 0 24px 60px -18px rgb(0 0 0 / 55%), 0 0 0 1px rgb(0 0 0 / 12%);
+}
+.phone img { width: 100%; height: 100%; object-fit: cover; }
+
+.text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+  padding: clamp(2rem, 6vw, 3rem) 6.1%;
+}
+.index {
+  margin: 0 0 1rem;
+  color: var(--soft, #55504a);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.title {
+  margin: 0;
+  font-size: clamp(1.75rem, 3.2vw, 3.25rem);
+  font-weight: 500;
+  line-height: 1.05;
+  letter-spacing: 0.01em;
+  overflow-wrap: anywhere;
+}
+.tagline {
+  max-width: 14ch;
+  margin: clamp(0.9rem, 1.4vw, 1.5rem) 0 0;
+  font-size: clamp(1.25rem, 1.9vw, 2rem);
+  font-weight: 600;
+  line-height: 1.2;
+}
+.summary {
+  max-width: 44ch;
+  margin: clamp(0.9rem, 1.2vw, 1.25rem) 0 0;
+  color: var(--soft, #55504a);
+  font-size: clamp(0.9375rem, 1.05vw, 1.0625rem);
+  line-height: 1.6;
+}
+.tags { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1.5rem 0 0; padding: 0; list-style: none; }
+.tags li {
+  padding: 0.35rem 0.8rem;
+  border: 1px solid color-mix(in srgb, var(--ink, #191816) 28%, transparent);
+  border-radius: 999px;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+/* Side by side from tablet width up; the phone straddles the join. */
+@media (min-width: 52rem) {
+  .row { grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); min-height: clamp(360px, 40vw, 680px); }
+  .media { aspect-ratio: auto; }
+  .phone { top: 11%; right: calc(-1 * var(--overlap)); height: 78%; }
+  .text { padding: clamp(2rem, 4vw, 4rem) 6.1% clamp(2rem, 4vw, 4rem) calc(var(--overlap) + clamp(2rem, 4vw, 4.5rem)); }
+
+  .row[data-flip] { grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr); }
+  .row[data-flip] .media { order: 2; }
+  .row[data-flip] .desktop img { object-position: right top; }
+  .row[data-flip] .phone { right: auto; left: calc(-1 * var(--overlap)); }
+  .row[data-flip] .text { padding: clamp(2rem, 4vw, 4rem) calc(var(--overlap) + clamp(2rem, 4vw, 4.5rem)) clamp(2rem, 4vw, 4rem) 6.1%; }
+}
+
+/* "Explore the design": a solid button in the row's own text colour. */
+.explore {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 46px;
+  margin-top: clamp(1.25rem, 2vw, 2rem);
+  padding: 0.6rem 1.25rem;
+  background: var(--ink);
+  color: var(--surface);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+.explore:hover { opacity: 0.85; }

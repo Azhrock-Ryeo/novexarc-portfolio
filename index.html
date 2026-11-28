@@ -1,15 +1,146 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-loading="true">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!-- Remove noindex only after the redesign and content have been reviewed. -->
-    <meta name="robots" content="noindex, nofollow" />
-    <meta name="description" content="NOVEXARC portfolio rebuild — structure preview." />
-    <title>NOVEXARC — Structure Preview</title>
+    <!-- Search and sharing details. The app updates title, description and
+         addresses for each page (src/lib/seo.ts); these are the homepage's. -->
+    <link rel="preconnect" href="https://assets.novexarc.com" crossorigin />
+    <link rel="canonical" href="https://www.novexarc.com/" />
+    <link rel="icon" href="%BASE_URL%favicon.svg" type="image/svg+xml" />
+    <meta name="theme-color" content="#000000" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="NOVEXARC" />
+    <meta property="og:title" content="NOVEXARC — Built on Earth. Designed to stand out." />
+    <meta property="og:description" content="NOVEXARC designs and builds digital products: websites, web apps, and the interfaces people use them through." />
+    <meta property="og:url" content="https://www.novexarc.com/" />
+    <meta property="og:image" content="https://www.novexarc.com/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="NOVEXARC — Built on Earth. Designed to stand out." />
+    <meta name="twitter:description" content="NOVEXARC designs and builds digital products: websites, web apps, and the interfaces people use them through." />
+    <meta name="twitter:image" content="https://www.novexarc.com/og-image.jpg" />
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"Organization","name":"NOVEXARC","url":"https://www.novexarc.com/","logo":"https://www.novexarc.com/favicon.svg","email":"novexarc@gmail.com"}
+    </script>
+    <meta name="description" content="NOVEXARC designs and builds digital products: websites, web apps, and the interfaces people use them through." />
+    <!-- On the homepage only, start fetching the hero pictures before the app
+         has loaded. (Other pages do not use them, so they are not fetched there.) -->
+    <script>
+      if (location.pathname === "%BASE_URL%" || location.pathname + "/" === "%BASE_URL%") {
+        // The two hero pictures stay on the site's own address (not the media
+        // bucket): the browser is already connected to it, so they arrive sooner.
+        // Phones fetch one light astronaut file; larger screens choose by size.
+        // HeroSection.tsx and the script after #root use the same files.
+        var base = "%BASE_URL%images/home/";
+        var phone = matchMedia("(max-width: 639px)").matches;
+        var preload = function (href, srcset, sizes) {
+          var link = document.createElement("link");
+          link.rel = "preload"; link.as = "image"; link.type = "image/webp";
+          link.setAttribute("fetchpriority", "high");
+          link.href = href;
+          if (srcset) { link.setAttribute("imagesrcset", srcset); link.setAttribute("imagesizes", sizes); }
+          document.head.appendChild(link);
+        };
+        if (phone) preload(base + "astronaut-poster-phone.webp");
+        else preload(base + "astronaut-poster-1440.webp",
+          [720, 1080, 1440].map(function (w) { return base + "astronaut-poster-" + w + ".webp " + w + "w"; }).join(", "),
+          "(max-width: 639px) 120vw, 58vw");
+        preload(base + "novexarc-wordmark-1756.webp",
+          [878, 1756].map(function (w) { return base + "novexarc-wordmark-" + w + ".webp " + w + "w"; }).join(", "), "110vw");
+      }
+    </script>
+    <!-- Loading screen. It is plain HTML and CSS here (not part of the app) so
+         it appears instantly, before any JavaScript has loaded.
+         src/lib/pageLoader.ts lifts it when the page is ready. -->
+    <style>
+      #page-loader {
+        --progress: 0.04;
+        position: fixed;
+        z-index: 1000;
+        inset: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 22px;
+        background: #000 radial-gradient(ellipse 60% 45% at 50% 45%, rgb(96 40 170 / 30%), transparent 70%);
+        color: #f7f4ff;
+        font-family: "Space Grotesk Variable", "Space Grotesk", Arial, Helvetica, sans-serif;
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        /* Lifting is a fade; appearing is instant, so a new page is never glimpsed half-built. */
+        transition: opacity 550ms ease, visibility 0s linear 550ms;
+      }
+      html[data-loading="true"] #page-loader { opacity: 1; visibility: visible; pointer-events: auto; transition: none; }
+      /* A small planet with a moon in orbit. */
+      #page-loader .pl-orbit { position: relative; width: 84px; height: 84px; border: 1px solid rgb(168 120 232 / 35%); border-radius: 50%; }
+      #page-loader .pl-orbit::before {
+        content: ""; position: absolute; inset: 27px; border-radius: 50%;
+        background: radial-gradient(circle at 32% 30%, #d9b8ff, #7b2cbf 55%, #2a0f4d);
+        box-shadow: 0 0 28px rgb(203 48 224 / 55%);
+      }
+      #page-loader .pl-orbit span { position: absolute; inset: -1px; border-radius: 50%; animation: pl-spin 1.7s linear infinite; }
+      #page-loader .pl-orbit span::after {
+        content: ""; position: absolute; top: -4px; left: 50%; width: 8px; height: 8px; margin-left: -4px;
+        border-radius: 50%; background: #00c3d0; box-shadow: 0 0 12px #00c3d0;
+      }
+      #page-loader .pl-name { margin: 6px 0 0; font-size: 15px; font-weight: 700; letter-spacing: 0.42em; text-indent: 0.42em; }
+      #page-loader .pl-bar { width: 180px; height: 2px; overflow: hidden; border-radius: 2px; background: rgb(255 255 255 / 12%); }
+      #page-loader .pl-bar i {
+        display: block; height: 100%; background: linear-gradient(90deg, #7b2cbf, #cb30e0);
+        transform: scaleX(var(--progress)); transform-origin: left; transition: transform 320ms ease;
+      }
+      #page-loader .pl-text { margin: 0; color: #b9acca; font-size: 11px; letter-spacing: 0.28em; text-indent: 0.28em; text-transform: uppercase; }
+      @keyframes pl-spin { to { transform: rotate(360deg); } }
+      @media (prefers-reduced-motion: reduce) {
+        #page-loader .pl-orbit span { animation: none; }
+        #page-loader, #page-loader .pl-bar i { transition: none; }
+      }
+      /* Hold the page's entrance animations until the loading screen lifts. */
+      html[data-loading="true"] #root *,
+      html[data-loading="true"] #root *::before,
+      html[data-loading="true"] #root *::after { animation-play-state: paused !important; }
+    </style>
+    <noscript><style>#page-loader { display: none; }</style></noscript>
+    <title>NOVEXARC — Built on Earth. Designed to stand out.</title>
   </head>
   <body>
+    <div id="page-loader" role="status" aria-live="polite">
+      <div class="pl-orbit" aria-hidden="true"><span></span></div>
+      <p class="pl-name" aria-hidden="true">NOVEXARC</p>
+      <div class="pl-bar" aria-hidden="true"><i></i></div>
+      <p class="pl-text">Loading <span id="page-loader-percent">4%</span></p>
+    </div>
+    <!-- Safety net: if the app never starts, do not leave the visitor on the loading screen. -->
+    <script>setTimeout(function () { if (!window.__novexarcStarted) document.documentElement.removeAttribute("data-loading"); }, 12000);</script>
     <div id="root"></div>
+    <!-- Homepage only: put the hero picture on the page straight away, in the
+         place the app will draw it, so it does not wait for the app's code.
+         It sits behind the loading screen and is replaced when the app starts.
+         Sizes mirror HeroSection (same srcset and sizes, so one download). -->
+    <script>
+      if (location.pathname === "%BASE_URL%" || location.pathname + "/" === "%BASE_URL%") {
+        (function () {
+          var base = "%BASE_URL%images/home/";
+          var phone = matchMedia("(max-width: 639px)").matches;
+          var img = new Image();
+          img.alt = "";
+          img.setAttribute("fetchpriority", "high");
+          if (phone) img.src = base + "astronaut-poster-phone.webp";
+          else {
+            img.sizes = "(max-width: 639px) 120vw, 58vw";
+            img.srcset = [720, 1080, 1440].map(function (w) { return base + "astronaut-poster-" + w + ".webp " + w + "w"; }).join(", ");
+            img.src = base + "astronaut-poster-1440.webp";
+          }
+          img.style.cssText = "position:fixed;left:50%;bottom:0;max-width:none;transform:translateX(-50%);aspect-ratio:4/3;height:auto;width:" +
+            (phone ? "min(176vw, calc((100svh - 90px) * 0.96))" : "min(60vw, calc((100svh - 70px) * 0.95))");
+          document.getElementById("root").appendChild(img);
+        })();
+      }
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

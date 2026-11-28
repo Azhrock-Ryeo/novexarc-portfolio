@@ -1,0 +1,23 @@
+{
+  "changed_existing": [
+    "src/data/capabilities.ts",
+    "src/pages/home/sections/BuildProcessSection.tsx",
+    "src/pages/home/sections/ServicesSection.tsx"
+  ],
+  "new": [
+    "src/pages/home/sections/BuildProcessSection.module.css",
+    "src/pages/home/sections/ServicesSection.module.css"
+  ],
+  "protected_unchanged_files": 46,
+  "section_order": "PurposeSection -> BuildProcessSection -> ServicesSection",
+  "source_archives": [
+    "novexarc-clean-starter.zip",
+    "novexarc-hero-step-01.zip",
+    "novexarc-hero-fullscreen-fix.zip",
+    "novexarc-hero-motion-update.zip",
+    "novexarc-hero-overlap-fix.zip",
+    "novexarc-purpose-update.zip",
+    "novexarc-space-polish.zip",
+    "novexarc-company-content-update.zip"
+  ]
+}

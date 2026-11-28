@@ -1,0 +1,396 @@
+{
+  "runtime": "Isolated ContactSection, React/ReactDOM 18.2.0 from installed JupyterLab; not the full React 19/Vite site",
+  "layouts": [
+    {
+      "width": 320,
+      "largeText": false,
+      "passed": true,
+      "viewport": 320,
+      "scrollWidth": 320,
+      "padding": 19.5156,
+      "expected": 19.52,
+      "invalid": [],
+      "columns": "280.969px",
+      "formWidth": 279
+    },
+    {
+      "width": 320,
+      "largeText": true,
+      "passed": true,
+      "viewport": 320,
+      "scrollWidth": 320,
+      "padding": 19.5156,
+      "expected": 19.52,
+      "invalid": [],
+      "columns": "280.969px",
+      "formWidth": 279
+    },
+    {
+      "width": 360,
+      "largeText": false,
+      "passed": true,
+      "viewport": 360,
+      "scrollWidth": 360,
+      "padding": 21.9531,
+      "expected": 21.96,
+      "invalid": [],
+      "columns": "316.094px",
+      "formWidth": 314
+    },
+    {
+      "width": 360,
+      "largeText": true,
+      "passed": true,
+      "viewport": 360,
+      "scrollWidth": 360,
+      "padding": 21.9531,
+      "expected": 21.96,
+      "invalid": [],
+      "columns": "316.094px",
+      "formWidth": 314
+    },
+    {
+      "width": 375,
+      "largeText": false,
+      "passed": true,
+      "viewport": 375,
+      "scrollWidth": 375,
+      "padding": 22.875,
+      "expected": 22.875,
+      "invalid": [],
+      "columns": "329.25px",
+      "formWidth": 327
+    },
+    {
+      "width": 375,
+      "largeText": true,
+      "passed": true,
+      "viewport": 375,
+      "scrollWidth": 375,
+      "padding": 22.875,
+      "expected": 22.875,
+      "invalid": [],
+      "columns": "329.25px",
+      "formWidth": 327
+    },
+    {
+      "width": 390,
+      "largeText": false,
+      "passed": true,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "padding": 23.7812,
+      "expected": 23.79,
+      "invalid": [],
+      "columns": "342.438px",
+      "formWidth": 340
+    },
+    {
+      "width": 390,
+      "largeText": true,
+      "passed": true,
+      "viewport": 390,
+      "scrollWidth": 390,
+      "padding": 23.7812,
+      "expected": 23.79,
+      "invalid": [],
+      "columns": "342.438px",
+      "formWidth": 340
+    },
+    {
+      "width": 480,
+      "largeText": false,
+      "passed": true,
+      "viewport": 480,
+      "scrollWidth": 480,
+      "padding": 29.2656,
+      "expected": 29.28,
+      "invalid": [],
+      "columns": "421.469px",
+      "formWidth": 419
+    },
+    {
+      "width": 480,
+      "largeText": true,
+      "passed": true,
+      "viewport": 480,
+      "scrollWidth": 480,
+      "padding": 29.2656,
+      "expected": 29.28,
+      "invalid": [],
+      "columns": "421.469px",
+      "formWidth": 419
+    },
+    {
+      "width": 640,
+      "largeText": false,
+      "passed": true,
+      "viewport": 640,
+      "scrollWidth": 640,
+      "padding": 39.0312,
+      "expected": 39.04,
+      "invalid": [],
+      "columns": "561.938px",
+      "formWidth": 560
+    },
+    {
+      "width": 640,
+      "largeText": true,
+      "passed": true,
+      "viewport": 640,
+      "scrollWidth": 640,
+      "padding": 39.0312,
+      "expected": 39.04,
+      "invalid": [],
+      "columns": "561.938px",
+      "formWidth": 560
+    },
+    {
+      "width": 768,
+      "largeText": false,
+      "passed": true,
+      "viewport": 768,
+      "scrollWidth": 768,
+      "padding": 46.8438,
+      "expected": 46.848,
+      "invalid": [],
+      "columns": "674.312px",
+      "formWidth": 672
+    },
+    {
+      "width": 768,
+      "largeText": true,
+      "passed": true,
+      "viewport": 768,
+      "scrollWidth": 768,
+      "padding": 46.8438,
+      "expected": 46.848,
+      "invalid": [],
+      "columns": "674.312px",
+      "formWidth": 672
+    },
+    {
+      "width": 960,
+      "largeText": false,
+      "passed": true,
+      "viewport": 960,
+      "scrollWidth": 960,
+      "padding": 58.5469,
+      "expected": 58.56,
+      "invalid": [],
+      "columns": "842.906px",
+      "formWidth": 841
+    },
+    {
+      "width": 960,
+      "largeText": true,
+      "passed": true,
+      "viewport": 960,
+      "scrollWidth": 960,
+      "padding": 58.5469,
+      "expected": 58.56,
+      "invalid": [],
+      "columns": "842.906px",
+      "formWidth": 841
+    },
+    {
+      "width": 1024,
+      "largeText": false,
+      "passed": true,
+      "viewport": 1024,
+      "scrollWidth": 1024,
+      "padding": 62.4531,
+      "expected": 62.464,
+      "invalid": [],
+      "columns": "358.078px 459.109px",
+      "formWidth": 457
+    },
+    {
+      "width": 1024,
+      "largeText": true,
+      "passed": true,
+      "viewport": 1024,
+      "scrollWidth": 1024,
+      "padding": 62.4531,
+      "expected": 62.464,
+      "invalid": [],
+      "columns": "351.906px 451.188px",
+      "formWidth": 449
+    },
+    {
+      "width": 1280,
+      "largeText": false,
+      "passed": true,
+      "viewport": 1280,
+      "scrollWidth": 1280,
+      "padding": 78.0781,
+      "expected": 78.08,
+      "invalid": [],
+      "columns": "447.594px 573.859px",
+      "formWidth": 572
+    },
+    {
+      "width": 1280,
+      "largeText": true,
+      "passed": true,
+      "viewport": 1280,
+      "scrollWidth": 1280,
+      "padding": 78.0781,
+      "expected": 78.08,
+      "invalid": [],
+      "columns": "447.594px 573.859px",
+      "formWidth": 572
+    },
+    {
+      "width": 1446,
+      "largeText": false,
+      "passed": true,
+      "viewport": 1446,
+      "scrollWidth": 1446,
+      "padding": 88.2031,
+      "expected": 88.206,
+      "invalid": [],
+      "columns": "505.641px 648.281px",
+      "formWidth": 646
+    },
+    {
+      "width": 1446,
+      "largeText": true,
+      "passed": true,
+      "viewport": 1446,
+      "scrollWidth": 1446,
+      "padding": 88.2031,
+      "expected": 88.206,
+      "invalid": [],
+      "columns": "505.641px 648.281px",
+      "formWidth": 646
+    },
+    {
+      "width": 1920,
+      "largeText": false,
+      "passed": true,
+      "viewport": 1920,
+      "scrollWidth": 1920,
+      "padding": 117.109,
+      "expected": 117.12,
+      "invalid": [],
+      "columns": "687.875px 881.906px",
+      "formWidth": 880
+    },
+    {
+      "width": 1920,
+      "largeText": true,
+      "passed": true,
+      "viewport": 1920,
+      "scrollWidth": 1920,
+      "padding": 117.109,
+      "expected": 117.12,
+      "invalid": [],
+      "columns": "671.406px 860.766px",
+      "formWidth": 859
+    },
+    {
+      "width": 2560,
+      "largeText": false,
+      "passed": true,
+      "viewport": 2560,
+      "scrollWidth": 2560,
+      "padding": 156.156,
+      "expected": 156.16,
+      "invalid": [],
+      "columns": "934.109px 1197.58px",
+      "formWidth": 1196
+    },
+    {
+      "width": 2560,
+      "largeText": true,
+      "passed": true,
+      "viewport": 2560,
+      "scrollWidth": 2560,
+      "padding": 156.156,
+      "expected": 156.16,
+      "invalid": [],
+      "columns": "895.188px 1147.7px",
+      "formWidth": 1146
+    },
+    {
+      "width": 3440,
+      "largeText": false,
+      "passed": true,
+      "viewport": 3440,
+      "scrollWidth": 3440,
+      "padding": 209.828,
+      "expected": 209.84,
+      "invalid": [],
+      "columns": "1272.69px 1631.66px",
+      "formWidth": 1630
+    },
+    {
+      "width": 3440,
+      "largeText": true,
+      "passed": true,
+      "viewport": 3440,
+      "scrollWidth": 3440,
+      "padding": 209.828,
+      "expected": 209.84,
+      "invalid": [],
+      "columns": "1221.84px 1566.48px",
+      "formWidth": 1564
+    }
+  ],
+  "functional": [
+    {
+      "test": "Empty submit: four inline errors, focus name, no email handoff",
+      "passed": true
+    },
+    {
+      "test": "Whitespace-only values and invalid email rejected",
+      "passed": true
+    },
+    {
+      "test": "Native service checkboxes toggle with keyboard and pointer; multiple selections",
+      "passed": true
+    },
+    {
+      "test": "Valid submit creates the correct mailto draft, preserves values, no sent claim",
+      "passed": true
+    },
+    {
+      "test": "Draft preview opens and closes with expanded state",
+      "passed": true
+    },
+    {
+      "test": "Clipboard success copies formatted recipient, subject, and body",
+      "passed": true
+    },
+    {
+      "test": "Clipboard denial reveals and selects a copyable draft",
+      "passed": true
+    },
+    {
+      "test": "Download action produces complete text draft and expected filename (intercepted, not OS-level)",
+      "passed": true
+    },
+    {
+      "test": "Editing fields clears outdated handoff/draft feedback",
+      "passed": true
+    },
+    {
+      "test": "Long Unicode brief uses complete copy/download draft instead of a long URL",
+      "passed": true
+    },
+    {
+      "test": "Expanded draft state does not overflow at 7 viewport widths",
+      "passed": true
+    },
+    {
+      "test": "Unique IDs and valid label/description relationships",
+      "passed": true
+    },
+    {
+      "test": "Form remains operable with reduced motion enabled",
+      "passed": true
+    }
+  ],
+  "errors": []
+}

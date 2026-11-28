@@ -1,0 +1,530 @@
+{
+  "method": "TypeScript transpile + PostCSS + static source-rendered fixtures. React hooks/router stubbed for layout only.",
+  "checks": [
+    {
+      "name": "TS syntax src/data/designs.ts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "TS syntax src/data/homePortfolioMedia.ts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "TS syntax src/data/projects.ts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS syntax BrandIntroductionSection.module.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "TS syntax src/pages/home/sections/BrandIntroductionSection.tsx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Import ./BrandIntroductionSection.module.css in BrandIntroductionSection.tsx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class BrandIntroductionSection.tsx.section",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class BrandIntroductionSection.tsx.background",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class BrandIntroductionSection.tsx.content",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class BrandIntroductionSection.tsx.heading",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class BrandIntroductionSection.tsx.earth",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class BrandIntroductionSection.tsx.designed",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class BrandIntroductionSection.tsx.description",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS syntax PortfolioSection.module.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "TS syntax src/pages/home/sections/PortfolioSection.tsx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Import ../../../components/ui/Container in PortfolioSection.tsx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Import ../../../data/projects in PortfolioSection.tsx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Import ../../../data/designs in PortfolioSection.tsx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Import ../../../data/homePortfolioMedia in PortfolioSection.tsx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Import ../../../data/homePortfolioMedia in PortfolioSection.tsx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Import ./PortfolioSection.module.css in PortfolioSection.tsx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.artwork",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.image",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.assetNote",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.assetLabel",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.assetStatus",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.portfolio",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.background",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.backgroundShade",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.section",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.container",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.header",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.headingGroup",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.eyebrow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.heading",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.sectionLink",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.projectList",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.project",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.featuredProject",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.projectArtwork",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.projectCopy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.projectTitle",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.tagline",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.summary",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.disciplines",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.projectLink",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.section",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.architectureSection",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.container",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.header",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.headingGroup",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.eyebrow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.heading",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.subtitle",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.sectionLink",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.designList",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.project",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.designProject",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.designPreviews",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.desktopArtwork",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.mobileArtwork",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.projectCopy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.eyebrow",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.projectTitle",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.summary",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.disciplines",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PortfolioSection.tsx.projectLink",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS syntax PurposeSection.module.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "TS syntax src/pages/home/sections/PurposeSection.tsx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Import ../../../data/company in PurposeSection.tsx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Import ../../../components/MotionButton in PurposeSection.tsx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Import ./useEarthRotation in PurposeSection.tsx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Import ./PurposeSection.module.css in PurposeSection.tsx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PurposeSection.tsx.section",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PurposeSection.tsx.background",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PurposeSection.tsx.backgroundShade",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PurposeSection.tsx.earthLayer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PurposeSection.tsx.video",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PurposeSection.tsx.video",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PurposeSection.tsx.vignette",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PurposeSection.tsx.copy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PurposeSection.tsx.dragSurface",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PurposeSection.tsx.dragHint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PurposeSection.tsx.restHint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PurposeSection.tsx.holdHint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PurposeSection.tsx.error",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS class PurposeSection.tsx.motionButton",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Three featured unique projects",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "No missing artwork message",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "CSS module class names rendered",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Earth layer CSS rendered",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Three project articles plus one design",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "All project links go to existing route patterns",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Unchanged src/pages/home/HomePage.tsx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Unchanged src/pages/home/sections/useEarthRotation.ts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Unchanged src/pages/home/sections/earthMotion.ts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Unchanged src/pages/home/sections/HeroSection.tsx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Unchanged src/pages/home/sections/HeroSection.module.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Unchanged src/components/BrandRibbon.tsx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Unchanged src/data/company.ts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Unchanged src/pages/home/sections/BuildProcessSection.tsx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Unchanged src/pages/home/sections/BuildProcessSection.module.css",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Unchanged src/pages/home/sections/ServicesSection.tsx",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Unchanged src/data/technologyIcons.ts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "Unchanged src/components/layout/SiteHeader.tsx",
+      "passed": true,
+      "detail": ""
+    }
+  ]
+}

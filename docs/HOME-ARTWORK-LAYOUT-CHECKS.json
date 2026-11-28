@@ -1,0 +1,7082 @@
+[
+  {
+    "styled": true,
+    "alignment": [
+      true,
+      true
+    ],
+    "viewport": 320,
+    "scrollWidth": 320,
+    "images": [
+      {
+        "src": "/images/portfolio/milky-way-column.png",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 320,
+          "h": 3163.046875,
+          "right": 320,
+          "bottom": 3163.046875
+        },
+        "natural": [
+          922,
+          1706
+        ]
+      },
+      {
+        "src": "/images/portfolio/agora-reports.png",
+        "loaded": true,
+        "box": {
+          "x": 20.515625,
+          "y": 237.40625,
+          "w": 278.96875,
+          "h": 156.90625,
+          "right": 299.484375,
+          "bottom": 394.3125
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/premium-coffee.png",
+        "loaded": true,
+        "box": {
+          "x": 20.515625,
+          "y": 898.171875,
+          "w": 278.96875,
+          "h": 156.90625,
+          "right": 299.484375,
+          "bottom": 1055.078125
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/stockkernel-pos.png",
+        "loaded": true,
+        "box": {
+          "x": 20.515625,
+          "y": 1588.046875,
+          "w": 278.96875,
+          "h": 156.90625,
+          "right": 299.484375,
+          "bottom": 1744.953125
+        },
+        "natural": [
+          1916,
+          997
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-desktop.png",
+        "loaded": true,
+        "box": {
+          "x": 32.515625,
+          "y": 2514.703125,
+          "w": 176.40625,
+          "h": 106.421875,
+          "right": 208.921875,
+          "bottom": 2621.125
+        },
+        "natural": [
+          1399,
+          844
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-mobile.png",
+        "loaded": true,
+        "box": {
+          "x": 216.921875,
+          "y": 2496.4375,
+          "w": 70.5625,
+          "h": 142.96875,
+          "right": 287.484375,
+          "bottom": 2639.40625
+        },
+        "natural": [
+          571,
+          1157
+        ]
+      }
+    ],
+    "containers": [
+      {
+        "x": 0,
+        "y": 48,
+        "w": 320,
+        "h": 2182.21875,
+        "right": 320,
+        "bottom": 2230.21875
+      },
+      {
+        "x": 0,
+        "y": 2278.21875,
+        "w": 320,
+        "h": 836.828125,
+        "right": 320,
+        "bottom": 3115.046875
+      }
+    ],
+    "texts": [],
+    "articles": [
+      {
+        "x": 19.515625,
+        "y": 236.40625,
+        "w": 280.96875,
+        "h": 644.765625,
+        "right": 300.484375,
+        "bottom": 881.171875
+      },
+      {
+        "x": 19.515625,
+        "y": 897.171875,
+        "w": 280.96875,
+        "h": 673.875,
+        "right": 300.484375,
+        "bottom": 1571.046875
+      },
+      {
+        "x": 19.515625,
+        "y": 1587.046875,
+        "w": 280.96875,
+        "h": 643.171875,
+        "right": 300.484375,
+        "bottom": 2230.21875
+      },
+      {
+        "x": 19.515625,
+        "y": 2483.4375,
+        "w": 280.96875,
+        "h": 631.609375,
+        "right": 300.484375,
+        "bottom": 3115.046875
+      }
+    ],
+    "fixture": "portfolio",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [
+      true,
+      true
+    ],
+    "viewport": 320,
+    "scrollWidth": 320,
+    "images": [
+      {
+        "src": "/images/portfolio/milky-way-column.png",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 320,
+          "h": 4376.5,
+          "right": 320,
+          "bottom": 4376.5
+        },
+        "natural": [
+          922,
+          1706
+        ]
+      },
+      {
+        "src": "/images/portfolio/agora-reports.png",
+        "loaded": true,
+        "box": {
+          "x": 20.515625,
+          "y": 285.296875,
+          "w": 278.96875,
+          "h": 156.90625,
+          "right": 299.484375,
+          "bottom": 442.203125
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/premium-coffee.png",
+        "loaded": true,
+        "box": {
+          "x": 20.515625,
+          "y": 1235.09375,
+          "w": 278.96875,
+          "h": 156.90625,
+          "right": 299.484375,
+          "bottom": 1392
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/stockkernel-pos.png",
+        "loaded": true,
+        "box": {
+          "x": 20.515625,
+          "y": 2257.671875,
+          "w": 278.96875,
+          "h": 156.90625,
+          "right": 299.484375,
+          "bottom": 2414.578125
+        },
+        "natural": [
+          1916,
+          997
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-desktop.png",
+        "loaded": true,
+        "box": {
+          "x": 35.515625,
+          "y": 3467.953125,
+          "w": 170.6875,
+          "h": 102.96875,
+          "right": 206.203125,
+          "bottom": 3570.921875
+        },
+        "natural": [
+          1399,
+          844
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-mobile.png",
+        "loaded": true,
+        "box": {
+          "x": 216.203125,
+          "y": 3450.265625,
+          "w": 68.28125,
+          "h": 138.34375,
+          "right": 284.484375,
+          "bottom": 3588.609375
+        },
+        "natural": [
+          571,
+          1157
+        ]
+      }
+    ],
+    "containers": [
+      {
+        "x": 0,
+        "y": 60,
+        "w": 320,
+        "h": 3044.96875,
+        "right": 320,
+        "bottom": 3104.96875
+      },
+      {
+        "x": 0,
+        "y": 3164.96875,
+        "w": 320,
+        "h": 1151.53125,
+        "right": 320,
+        "bottom": 4316.5
+      }
+    ],
+    "texts": [],
+    "articles": [
+      {
+        "x": 19.515625,
+        "y": 284.296875,
+        "w": 280.96875,
+        "h": 929.796875,
+        "right": 300.484375,
+        "bottom": 1214.09375
+      },
+      {
+        "x": 19.515625,
+        "y": 1234.09375,
+        "w": 280.96875,
+        "h": 1002.578125,
+        "right": 300.484375,
+        "bottom": 2236.671875
+      },
+      {
+        "x": 19.515625,
+        "y": 2256.671875,
+        "w": 280.96875,
+        "h": 848.296875,
+        "right": 300.484375,
+        "bottom": 3104.96875
+      },
+      {
+        "x": 19.515625,
+        "y": 3434.265625,
+        "w": 280.96875,
+        "h": 882.234375,
+        "right": 300.484375,
+        "bottom": 4316.5
+      }
+    ],
+    "fixture": "portfolio",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [
+      true,
+      true
+    ],
+    "viewport": 360,
+    "scrollWidth": 360,
+    "images": [
+      {
+        "src": "/images/portfolio/milky-way-column.png",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 360,
+          "h": 3082.703125,
+          "right": 360,
+          "bottom": 3082.703125
+        },
+        "natural": [
+          922,
+          1706
+        ]
+      },
+      {
+        "src": "/images/portfolio/agora-reports.png",
+        "loaded": true,
+        "box": {
+          "x": 22.953125,
+          "y": 218.21875,
+          "w": 314.09375,
+          "h": 176.671875,
+          "right": 337.046875,
+          "bottom": 394.890625
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/premium-coffee.png",
+        "loaded": true,
+        "box": {
+          "x": 22.953125,
+          "y": 873.15625,
+          "w": 314.09375,
+          "h": 176.671875,
+          "right": 337.046875,
+          "bottom": 1049.828125
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/stockkernel-pos.png",
+        "loaded": true,
+        "box": {
+          "x": 22.953125,
+          "y": 1557.203125,
+          "w": 314.09375,
+          "h": 176.671875,
+          "right": 337.046875,
+          "bottom": 1733.875
+        },
+        "natural": [
+          1916,
+          997
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-desktop.png",
+        "loaded": true,
+        "box": {
+          "x": 34.953125,
+          "y": 2416.640625,
+          "w": 201.484375,
+          "h": 121.546875,
+          "right": 236.4375,
+          "bottom": 2538.1875
+        },
+        "natural": [
+          1399,
+          844
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-mobile.png",
+        "loaded": true,
+        "box": {
+          "x": 244.4375,
+          "y": 2395.765625,
+          "w": 80.59375,
+          "h": 163.296875,
+          "right": 325.03125,
+          "bottom": 2559.0625
+        },
+        "natural": [
+          571,
+          1157
+        ]
+      }
+    ],
+    "containers": [
+      {
+        "x": 0,
+        "y": 48,
+        "w": 360,
+        "h": 2081.546875,
+        "right": 360,
+        "bottom": 2129.546875
+      },
+      {
+        "x": 0,
+        "y": 2177.546875,
+        "w": 360,
+        "h": 857.15625,
+        "right": 360,
+        "bottom": 3034.703125
+      }
+    ],
+    "texts": [],
+    "articles": [
+      {
+        "x": 21.953125,
+        "y": 217.21875,
+        "w": 316.09375,
+        "h": 638.9375,
+        "right": 338.046875,
+        "bottom": 856.15625
+      },
+      {
+        "x": 21.953125,
+        "y": 872.15625,
+        "w": 316.09375,
+        "h": 668.046875,
+        "right": 338.046875,
+        "bottom": 1540.203125
+      },
+      {
+        "x": 21.953125,
+        "y": 1556.203125,
+        "w": 316.09375,
+        "h": 573.34375,
+        "right": 338.046875,
+        "bottom": 2129.546875
+      },
+      {
+        "x": 21.953125,
+        "y": 2382.765625,
+        "w": 316.09375,
+        "h": 651.9375,
+        "right": 338.046875,
+        "bottom": 3034.703125
+      }
+    ],
+    "fixture": "portfolio",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [
+      true,
+      true
+    ],
+    "viewport": 360,
+    "scrollWidth": 360,
+    "images": [
+      {
+        "src": "/images/portfolio/milky-way-column.png",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 360,
+          "h": 4027.234375,
+          "right": 360,
+          "bottom": 4027.234375
+        },
+        "natural": [
+          922,
+          1706
+        ]
+      },
+      {
+        "src": "/images/portfolio/agora-reports.png",
+        "loaded": true,
+        "box": {
+          "x": 22.953125,
+          "y": 285.296875,
+          "w": 314.09375,
+          "h": 176.671875,
+          "right": 337.046875,
+          "bottom": 461.96875
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/premium-coffee.png",
+        "loaded": true,
+        "box": {
+          "x": 22.953125,
+          "y": 1143.359375,
+          "w": 314.09375,
+          "h": 176.671875,
+          "right": 337.046875,
+          "bottom": 1320.03125
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/stockkernel-pos.png",
+        "loaded": true,
+        "box": {
+          "x": 22.953125,
+          "y": 2005.8125,
+          "w": 314.09375,
+          "h": 176.671875,
+          "right": 337.046875,
+          "bottom": 2182.484375
+        },
+        "natural": [
+          1916,
+          997
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-desktop.png",
+        "loaded": true,
+        "box": {
+          "x": 37.953125,
+          "y": 3182.453125,
+          "w": 195.78125,
+          "h": 118.109375,
+          "right": 233.734375,
+          "bottom": 3300.5625
+        },
+        "natural": [
+          1399,
+          844
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-mobile.png",
+        "loaded": true,
+        "box": {
+          "x": 243.734375,
+          "y": 3162.171875,
+          "w": 78.3125,
+          "h": 158.671875,
+          "right": 322.046875,
+          "bottom": 3320.84375
+        },
+        "natural": [
+          571,
+          1157
+        ]
+      }
+    ],
+    "containers": [
+      {
+        "x": 0,
+        "y": 60,
+        "w": 360,
+        "h": 2780.875,
+        "right": 360,
+        "bottom": 2840.875
+      },
+      {
+        "x": 0,
+        "y": 2900.875,
+        "w": 360,
+        "h": 1066.359375,
+        "right": 360,
+        "bottom": 3967.234375
+      }
+    ],
+    "texts": [],
+    "articles": [
+      {
+        "x": 21.953125,
+        "y": 284.296875,
+        "w": 316.09375,
+        "h": 838.0625,
+        "right": 338.046875,
+        "bottom": 1122.359375
+      },
+      {
+        "x": 21.953125,
+        "y": 1142.359375,
+        "w": 316.09375,
+        "h": 842.453125,
+        "right": 338.046875,
+        "bottom": 1984.8125
+      },
+      {
+        "x": 21.953125,
+        "y": 2004.8125,
+        "w": 316.09375,
+        "h": 836.0625,
+        "right": 338.046875,
+        "bottom": 2840.875
+      },
+      {
+        "x": 21.953125,
+        "y": 3146.171875,
+        "w": 316.09375,
+        "h": 821.0625,
+        "right": 338.046875,
+        "bottom": 3967.234375
+      }
+    ],
+    "fixture": "portfolio",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [
+      true,
+      true
+    ],
+    "viewport": 390,
+    "scrollWidth": 390,
+    "images": [
+      {
+        "src": "/images/portfolio/milky-way-column.png",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 3097.625,
+          "right": 390,
+          "bottom": 3097.625
+        },
+        "natural": [
+          922,
+          1706
+        ]
+      },
+      {
+        "src": "/images/portfolio/agora-reports.png",
+        "loaded": true,
+        "box": {
+          "x": 24.78125,
+          "y": 218.21875,
+          "w": 340.4375,
+          "h": 191.484375,
+          "right": 365.21875,
+          "bottom": 409.703125
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/premium-coffee.png",
+        "loaded": true,
+        "box": {
+          "x": 24.78125,
+          "y": 862.375,
+          "w": 340.4375,
+          "h": 191.484375,
+          "right": 365.21875,
+          "bottom": 1053.859375
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/stockkernel-pos.png",
+        "loaded": true,
+        "box": {
+          "x": 24.78125,
+          "y": 1561.234375,
+          "w": 340.4375,
+          "h": 191.484375,
+          "right": 365.21875,
+          "bottom": 1752.71875
+        },
+        "natural": [
+          1916,
+          997
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-desktop.png",
+        "loaded": true,
+        "box": {
+          "x": 36.78125,
+          "y": 2437.4375,
+          "w": 220.3125,
+          "h": 132.90625,
+          "right": 257.09375,
+          "bottom": 2570.34375
+        },
+        "natural": [
+          1399,
+          844
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-mobile.png",
+        "loaded": true,
+        "box": {
+          "x": 265.09375,
+          "y": 2414.609375,
+          "w": 88.125,
+          "h": 178.5625,
+          "right": 353.21875,
+          "bottom": 2593.171875
+        },
+        "natural": [
+          571,
+          1157
+        ]
+      }
+    ],
+    "containers": [
+      {
+        "x": 0,
+        "y": 48,
+        "w": 390,
+        "h": 2100.390625,
+        "right": 390,
+        "bottom": 2148.390625
+      },
+      {
+        "x": 0,
+        "y": 2196.390625,
+        "w": 390,
+        "h": 853.234375,
+        "right": 390,
+        "bottom": 3049.625
+      }
+    ],
+    "texts": [],
+    "articles": [
+      {
+        "x": 23.78125,
+        "y": 217.21875,
+        "w": 342.4375,
+        "h": 628.15625,
+        "right": 366.21875,
+        "bottom": 845.375
+      },
+      {
+        "x": 23.78125,
+        "y": 861.375,
+        "w": 342.4375,
+        "h": 682.859375,
+        "right": 366.21875,
+        "bottom": 1544.234375
+      },
+      {
+        "x": 23.78125,
+        "y": 1560.234375,
+        "w": 342.4375,
+        "h": 588.15625,
+        "right": 366.21875,
+        "bottom": 2148.390625
+      },
+      {
+        "x": 23.78125,
+        "y": 2401.609375,
+        "w": 342.4375,
+        "h": 648.015625,
+        "right": 366.21875,
+        "bottom": 3049.625
+      }
+    ],
+    "fixture": "portfolio",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [
+      true,
+      true
+    ],
+    "viewport": 390,
+    "scrollWidth": 390,
+    "images": [
+      {
+        "src": "/images/portfolio/milky-way-column.png",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 3926.9375,
+          "right": 390,
+          "bottom": 3926.9375
+        },
+        "natural": [
+          922,
+          1706
+        ]
+      },
+      {
+        "src": "/images/portfolio/agora-reports.png",
+        "loaded": true,
+        "box": {
+          "x": 24.78125,
+          "y": 285.296875,
+          "w": 340.4375,
+          "h": 191.484375,
+          "right": 365.21875,
+          "bottom": 476.78125
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/premium-coffee.png",
+        "loaded": true,
+        "box": {
+          "x": 24.78125,
+          "y": 1094.171875,
+          "w": 340.4375,
+          "h": 191.484375,
+          "right": 365.21875,
+          "bottom": 1285.65625
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/stockkernel-pos.png",
+        "loaded": true,
+        "box": {
+          "x": 24.78125,
+          "y": 1971.4375,
+          "w": 340.4375,
+          "h": 191.484375,
+          "right": 365.21875,
+          "bottom": 2162.921875
+        },
+        "natural": [
+          1916,
+          997
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-desktop.png",
+        "loaded": true,
+        "box": {
+          "x": 39.78125,
+          "y": 3100.84375,
+          "w": 214.59375,
+          "h": 129.453125,
+          "right": 254.375,
+          "bottom": 3230.296875
+        },
+        "natural": [
+          1399,
+          844
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-mobile.png",
+        "loaded": true,
+        "box": {
+          "x": 264.375,
+          "y": 3078.609375,
+          "w": 85.84375,
+          "h": 173.9375,
+          "right": 350.21875,
+          "bottom": 3252.546875
+        },
+        "natural": [
+          571,
+          1157
+        ]
+      }
+    ],
+    "containers": [
+      {
+        "x": 0,
+        "y": 60,
+        "w": 390,
+        "h": 2697.3125,
+        "right": 390,
+        "bottom": 2757.3125
+      },
+      {
+        "x": 0,
+        "y": 2817.3125,
+        "w": 390,
+        "h": 1049.625,
+        "right": 390,
+        "bottom": 3866.9375
+      }
+    ],
+    "texts": [],
+    "articles": [
+      {
+        "x": 23.78125,
+        "y": 284.296875,
+        "w": 342.4375,
+        "h": 788.875,
+        "right": 366.21875,
+        "bottom": 1073.171875
+      },
+      {
+        "x": 23.78125,
+        "y": 1093.171875,
+        "w": 342.4375,
+        "h": 857.265625,
+        "right": 366.21875,
+        "bottom": 1950.4375
+      },
+      {
+        "x": 23.78125,
+        "y": 1970.4375,
+        "w": 342.4375,
+        "h": 786.875,
+        "right": 366.21875,
+        "bottom": 2757.3125
+      },
+      {
+        "x": 23.78125,
+        "y": 3062.609375,
+        "w": 342.4375,
+        "h": 804.328125,
+        "right": 366.21875,
+        "bottom": 3866.9375
+      }
+    ],
+    "fixture": "portfolio",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [
+      true,
+      true
+    ],
+    "viewport": 540,
+    "scrollWidth": 540,
+    "images": [
+      {
+        "src": "/images/portfolio/milky-way-column.png",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 540,
+          "h": 2953.375,
+          "right": 540,
+          "bottom": 2953.375
+        },
+        "natural": [
+          922,
+          1706
+        ]
+      },
+      {
+        "src": "/images/portfolio/agora-reports.png",
+        "loaded": true,
+        "box": {
+          "x": 33.9375,
+          "y": 158.21875,
+          "w": 472.125,
+          "h": 265.5625,
+          "right": 506.0625,
+          "bottom": 423.78125
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/premium-coffee.png",
+        "loaded": true,
+        "box": {
+          "x": 33.9375,
+          "y": 826.859375,
+          "w": 472.125,
+          "h": 265.5625,
+          "right": 506.0625,
+          "bottom": 1092.421875
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/stockkernel-pos.png",
+        "loaded": true,
+        "box": {
+          "x": 33.9375,
+          "y": 1495.5,
+          "w": 472.125,
+          "h": 265.5625,
+          "right": 506.0625,
+          "bottom": 1761.0625
+        },
+        "natural": [
+          1916,
+          997
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-desktop.png",
+        "loaded": true,
+        "box": {
+          "x": 45.9375,
+          "y": 2324.78125,
+          "w": 335.328125,
+          "h": 202.296875,
+          "right": 381.265625,
+          "bottom": 2527.078125
+        },
+        "natural": [
+          1399,
+          844
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-mobile.png",
+        "loaded": true,
+        "box": {
+          "x": 389.265625,
+          "y": 2319.765625,
+          "w": 104.796875,
+          "h": 212.34375,
+          "right": 494.0625,
+          "bottom": 2532.109375
+        },
+        "natural": [
+          571,
+          1157
+        ]
+      }
+    ],
+    "containers": [
+      {
+        "x": 0,
+        "y": 48,
+        "w": 540,
+        "h": 2065.546875,
+        "right": 540,
+        "bottom": 2113.546875
+      },
+      {
+        "x": 0,
+        "y": 2161.546875,
+        "w": 540,
+        "h": 743.828125,
+        "right": 540,
+        "bottom": 2905.375
+      }
+    ],
+    "texts": [],
+    "articles": [
+      {
+        "x": 32.9375,
+        "y": 157.21875,
+        "w": 474.125,
+        "h": 644.640625,
+        "right": 507.0625,
+        "bottom": 801.859375
+      },
+      {
+        "x": 32.9375,
+        "y": 825.859375,
+        "w": 474.125,
+        "h": 644.640625,
+        "right": 507.0625,
+        "bottom": 1470.5
+      },
+      {
+        "x": 32.9375,
+        "y": 1494.5,
+        "w": 474.125,
+        "h": 619.046875,
+        "right": 507.0625,
+        "bottom": 2113.546875
+      },
+      {
+        "x": 32.9375,
+        "y": 2306.765625,
+        "w": 474.125,
+        "h": 598.609375,
+        "right": 507.0625,
+        "bottom": 2905.375
+      }
+    ],
+    "fixture": "portfolio",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [
+      true,
+      true
+    ],
+    "viewport": 540,
+    "scrollWidth": 540,
+    "images": [
+      {
+        "src": "/images/portfolio/milky-way-column.png",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 540,
+          "h": 3697.203125,
+          "right": 540,
+          "bottom": 3697.203125
+        },
+        "natural": [
+          922,
+          1706
+        ]
+      },
+      {
+        "src": "/images/portfolio/agora-reports.png",
+        "loaded": true,
+        "box": {
+          "x": 33.9375,
+          "y": 261.296875,
+          "w": 472.125,
+          "h": 265.5625,
+          "right": 506.0625,
+          "bottom": 526.859375
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/premium-coffee.png",
+        "loaded": true,
+        "box": {
+          "x": 33.9375,
+          "y": 1050.75,
+          "w": 472.125,
+          "h": 265.5625,
+          "right": 506.0625,
+          "bottom": 1316.3125
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/stockkernel-pos.png",
+        "loaded": true,
+        "box": {
+          "x": 33.9375,
+          "y": 1926.09375,
+          "w": 472.125,
+          "h": 265.5625,
+          "right": 506.0625,
+          "bottom": 2191.65625
+        },
+        "natural": [
+          1916,
+          997
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-desktop.png",
+        "loaded": true,
+        "box": {
+          "x": 48.9375,
+          "y": 2978.765625,
+          "w": 329.234375,
+          "h": 198.609375,
+          "right": 378.171875,
+          "bottom": 3177.375
+        },
+        "natural": [
+          1399,
+          844
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-mobile.png",
+        "loaded": true,
+        "box": {
+          "x": 388.171875,
+          "y": 2973.84375,
+          "w": 102.890625,
+          "h": 208.46875,
+          "right": 491.0625,
+          "bottom": 3182.3125
+        },
+        "natural": [
+          571,
+          1157
+        ]
+      }
+    ],
+    "containers": [
+      {
+        "x": 0,
+        "y": 60,
+        "w": 540,
+        "h": 2592.546875,
+        "right": 540,
+        "bottom": 2652.546875
+      },
+      {
+        "x": 0,
+        "y": 2712.546875,
+        "w": 540,
+        "h": 924.65625,
+        "right": 540,
+        "bottom": 3637.203125
+      }
+    ],
+    "texts": [],
+    "articles": [
+      {
+        "x": 32.9375,
+        "y": 260.296875,
+        "w": 474.125,
+        "h": 759.453125,
+        "right": 507.0625,
+        "bottom": 1019.75
+      },
+      {
+        "x": 32.9375,
+        "y": 1049.75,
+        "w": 474.125,
+        "h": 845.34375,
+        "right": 507.0625,
+        "bottom": 1895.09375
+      },
+      {
+        "x": 32.9375,
+        "y": 1925.09375,
+        "w": 474.125,
+        "h": 727.453125,
+        "right": 507.0625,
+        "bottom": 2652.546875
+      },
+      {
+        "x": 32.9375,
+        "y": 2957.84375,
+        "w": 474.125,
+        "h": 679.359375,
+        "right": 507.0625,
+        "bottom": 3637.203125
+      }
+    ],
+    "fixture": "portfolio",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [
+      true,
+      true
+    ],
+    "viewport": 700,
+    "scrollWidth": 700,
+    "images": [
+      {
+        "src": "/images/portfolio/milky-way-column.png",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 700,
+          "h": 3265.1875,
+          "right": 700,
+          "bottom": 3265.1875
+        },
+        "natural": [
+          922,
+          1706
+        ]
+      },
+      {
+        "src": "/images/portfolio/agora-reports.png",
+        "loaded": true,
+        "box": {
+          "x": 43.6875,
+          "y": 161.859375,
+          "w": 612.625,
+          "h": 344.59375,
+          "right": 656.3125,
+          "bottom": 506.453125
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/premium-coffee.png",
+        "loaded": true,
+        "box": {
+          "x": 43.6875,
+          "y": 909.53125,
+          "w": 612.625,
+          "h": 344.59375,
+          "right": 656.3125,
+          "bottom": 1254.125
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/stockkernel-pos.png",
+        "loaded": true,
+        "box": {
+          "x": 43.6875,
+          "y": 1657.203125,
+          "w": 612.625,
+          "h": 344.59375,
+          "right": 656.3125,
+          "bottom": 2001.796875
+        },
+        "natural": [
+          1916,
+          997
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-desktop.png",
+        "loaded": true,
+        "box": {
+          "x": 55.6875,
+          "y": 2570.765625,
+          "w": 441.796875,
+          "h": 266.515625,
+          "right": 497.484375,
+          "bottom": 2837.28125
+        },
+        "natural": [
+          1399,
+          844
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-mobile.png",
+        "loaded": true,
+        "box": {
+          "x": 506.234375,
+          "y": 2564.140625,
+          "w": 138.078125,
+          "h": 279.78125,
+          "right": 644.3125,
+          "bottom": 2843.921875
+        },
+        "natural": [
+          571,
+          1157
+        ]
+      }
+    ],
+    "containers": [
+      {
+        "x": 0,
+        "y": 48,
+        "w": 700,
+        "h": 2306.28125,
+        "right": 700,
+        "bottom": 2354.28125
+      },
+      {
+        "x": 0,
+        "y": 2402.28125,
+        "w": 700,
+        "h": 814.90625,
+        "right": 700,
+        "bottom": 3217.1875
+      }
+    ],
+    "texts": [],
+    "articles": [
+      {
+        "x": 42.6875,
+        "y": 160.859375,
+        "w": 614.625,
+        "h": 723.671875,
+        "right": 657.3125,
+        "bottom": 884.53125
+      },
+      {
+        "x": 42.6875,
+        "y": 908.53125,
+        "w": 614.625,
+        "h": 723.671875,
+        "right": 657.3125,
+        "bottom": 1632.203125
+      },
+      {
+        "x": 42.6875,
+        "y": 1656.203125,
+        "w": 614.625,
+        "h": 698.078125,
+        "right": 657.3125,
+        "bottom": 2354.28125
+      },
+      {
+        "x": 42.6875,
+        "y": 2551.140625,
+        "w": 614.625,
+        "h": 666.046875,
+        "right": 657.3125,
+        "bottom": 3217.1875
+      }
+    ],
+    "fixture": "portfolio",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [
+      true,
+      true
+    ],
+    "viewport": 700,
+    "scrollWidth": 700,
+    "images": [
+      {
+        "src": "/images/portfolio/milky-way-column.png",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 700,
+          "h": 3692.203125,
+          "right": 700,
+          "bottom": 3692.203125
+        },
+        "natural": [
+          922,
+          1706
+        ]
+      },
+      {
+        "src": "/images/portfolio/agora-reports.png",
+        "loaded": true,
+        "box": {
+          "x": 43.6875,
+          "y": 197.296875,
+          "w": 612.625,
+          "h": 344.59375,
+          "right": 656.3125,
+          "bottom": 541.890625
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/premium-coffee.png",
+        "loaded": true,
+        "box": {
+          "x": 43.6875,
+          "y": 1033.78125,
+          "w": 612.625,
+          "h": 344.59375,
+          "right": 656.3125,
+          "bottom": 1378.375
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/stockkernel-pos.png",
+        "loaded": true,
+        "box": {
+          "x": 43.6875,
+          "y": 1870.265625,
+          "w": 612.625,
+          "h": 344.59375,
+          "right": 656.3125,
+          "bottom": 2214.859375
+        },
+        "natural": [
+          1916,
+          997
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-desktop.png",
+        "loaded": true,
+        "box": {
+          "x": 58.6875,
+          "y": 2907.578125,
+          "w": 436.28125,
+          "h": 263.203125,
+          "right": 494.96875,
+          "bottom": 3170.78125
+        },
+        "natural": [
+          1399,
+          844
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-mobile.png",
+        "loaded": true,
+        "box": {
+          "x": 504.96875,
+          "y": 2901.046875,
+          "w": 136.34375,
+          "h": 276.265625,
+          "right": 641.3125,
+          "bottom": 3177.3125
+        },
+        "natural": [
+          571,
+          1157
+        ]
+      }
+    ],
+    "containers": [
+      {
+        "x": 0,
+        "y": 60,
+        "w": 700,
+        "h": 2583.75,
+        "right": 700,
+        "bottom": 2643.75
+      },
+      {
+        "x": 0,
+        "y": 2703.75,
+        "w": 700,
+        "h": 928.453125,
+        "right": 700,
+        "bottom": 3632.203125
+      }
+    ],
+    "texts": [],
+    "articles": [
+      {
+        "x": 42.6875,
+        "y": 196.296875,
+        "w": 614.625,
+        "h": 806.484375,
+        "right": 657.3125,
+        "bottom": 1002.78125
+      },
+      {
+        "x": 42.6875,
+        "y": 1032.78125,
+        "w": 614.625,
+        "h": 806.484375,
+        "right": 657.3125,
+        "bottom": 1839.265625
+      },
+      {
+        "x": 42.6875,
+        "y": 1869.265625,
+        "w": 614.625,
+        "h": 774.484375,
+        "right": 657.3125,
+        "bottom": 2643.75
+      },
+      {
+        "x": 42.6875,
+        "y": 2885.046875,
+        "w": 614.625,
+        "h": 747.15625,
+        "right": 657.3125,
+        "bottom": 3632.203125
+      }
+    ],
+    "fixture": "portfolio",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [
+      true,
+      true
+    ],
+    "viewport": 767,
+    "scrollWidth": 767,
+    "images": [
+      {
+        "src": "/images/portfolio/milky-way-column.png",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 767,
+          "h": 3400.484375,
+          "right": 767,
+          "bottom": 3400.484375
+        },
+        "natural": [
+          922,
+          1706
+        ]
+      },
+      {
+        "src": "/images/portfolio/agora-reports.png",
+        "loaded": true,
+        "box": {
+          "x": 47.78125,
+          "y": 165.375,
+          "w": 671.4375,
+          "h": 377.671875,
+          "right": 719.21875,
+          "bottom": 543.046875
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/premium-coffee.png",
+        "loaded": true,
+        "box": {
+          "x": 47.78125,
+          "y": 946.125,
+          "w": 671.4375,
+          "h": 377.671875,
+          "right": 719.21875,
+          "bottom": 1323.796875
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/stockkernel-pos.png",
+        "loaded": true,
+        "box": {
+          "x": 47.78125,
+          "y": 1726.875,
+          "w": 671.4375,
+          "h": 377.671875,
+          "right": 719.21875,
+          "bottom": 2104.546875
+        },
+        "natural": [
+          1916,
+          997
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-desktop.png",
+        "loaded": true,
+        "box": {
+          "x": 60.8125,
+          "y": 2678.6875,
+          "w": 484.40625,
+          "h": 292.234375,
+          "right": 545.21875,
+          "bottom": 2970.921875
+        },
+        "natural": [
+          1399,
+          844
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-mobile.png",
+        "loaded": true,
+        "box": {
+          "x": 554.796875,
+          "y": 2671.4375,
+          "w": 151.390625,
+          "h": 306.75,
+          "right": 706.1875,
+          "bottom": 2978.1875
+        },
+        "natural": [
+          571,
+          1157
+        ]
+      }
+    ],
+    "containers": [
+      {
+        "x": 0,
+        "y": 48,
+        "w": 767,
+        "h": 2409.03125,
+        "right": 767,
+        "bottom": 2457.03125
+      },
+      {
+        "x": 0,
+        "y": 2505.03125,
+        "w": 767,
+        "h": 847.453125,
+        "right": 767,
+        "bottom": 3352.484375
+      }
+    ],
+    "texts": [],
+    "articles": [
+      {
+        "x": 46.78125,
+        "y": 164.375,
+        "w": 673.4375,
+        "h": 756.75,
+        "right": 720.21875,
+        "bottom": 921.125
+      },
+      {
+        "x": 46.78125,
+        "y": 945.125,
+        "w": 673.4375,
+        "h": 756.75,
+        "right": 720.21875,
+        "bottom": 1701.875
+      },
+      {
+        "x": 46.78125,
+        "y": 1725.875,
+        "w": 673.4375,
+        "h": 731.15625,
+        "right": 720.21875,
+        "bottom": 2457.03125
+      },
+      {
+        "x": 46.78125,
+        "y": 2657.40625,
+        "w": 673.4375,
+        "h": 695.078125,
+        "right": 720.21875,
+        "bottom": 3352.484375
+      }
+    ],
+    "fixture": "portfolio",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [
+      true,
+      true
+    ],
+    "viewport": 767,
+    "scrollWidth": 767,
+    "images": [
+      {
+        "src": "/images/portfolio/milky-way-column.png",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 767,
+          "h": 3819.796875,
+          "right": 767,
+          "bottom": 3819.796875
+        },
+        "natural": [
+          922,
+          1706
+        ]
+      },
+      {
+        "src": "/images/portfolio/agora-reports.png",
+        "loaded": true,
+        "box": {
+          "x": 47.78125,
+          "y": 197.296875,
+          "w": 671.4375,
+          "h": 377.671875,
+          "right": 719.21875,
+          "bottom": 574.96875
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/premium-coffee.png",
+        "loaded": true,
+        "box": {
+          "x": 47.78125,
+          "y": 1066.859375,
+          "w": 671.4375,
+          "h": 377.671875,
+          "right": 719.21875,
+          "bottom": 1444.53125
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/stockkernel-pos.png",
+        "loaded": true,
+        "box": {
+          "x": 47.78125,
+          "y": 1936.421875,
+          "w": 671.4375,
+          "h": 377.671875,
+          "right": 719.21875,
+          "bottom": 2314.09375
+        },
+        "natural": [
+          1916,
+          997
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-desktop.png",
+        "loaded": true,
+        "box": {
+          "x": 62.78125,
+          "y": 3007.46875,
+          "w": 481.09375,
+          "h": 290.234375,
+          "right": 543.875,
+          "bottom": 3297.703125
+        },
+        "natural": [
+          1399,
+          844
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-mobile.png",
+        "loaded": true,
+        "box": {
+          "x": 553.875,
+          "y": 3000.28125,
+          "w": 150.34375,
+          "h": 304.625,
+          "right": 704.21875,
+          "bottom": 3304.90625
+        },
+        "natural": [
+          571,
+          1157
+        ]
+      }
+    ],
+    "containers": [
+      {
+        "x": 0,
+        "y": 60,
+        "w": 767,
+        "h": 2682.984375,
+        "right": 767,
+        "bottom": 2742.984375
+      },
+      {
+        "x": 0,
+        "y": 2802.984375,
+        "w": 767,
+        "h": 956.8125,
+        "right": 767,
+        "bottom": 3759.796875
+      }
+    ],
+    "texts": [],
+    "articles": [
+      {
+        "x": 46.78125,
+        "y": 196.296875,
+        "w": 673.4375,
+        "h": 839.5625,
+        "right": 720.21875,
+        "bottom": 1035.859375
+      },
+      {
+        "x": 46.78125,
+        "y": 1065.859375,
+        "w": 673.4375,
+        "h": 839.5625,
+        "right": 720.21875,
+        "bottom": 1905.421875
+      },
+      {
+        "x": 46.78125,
+        "y": 1935.421875,
+        "w": 673.4375,
+        "h": 807.5625,
+        "right": 720.21875,
+        "bottom": 2742.984375
+      },
+      {
+        "x": 46.78125,
+        "y": 2984.28125,
+        "w": 673.4375,
+        "h": 775.515625,
+        "right": 720.21875,
+        "bottom": 3759.796875
+      }
+    ],
+    "fixture": "portfolio",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [
+      true,
+      true
+    ],
+    "viewport": 768,
+    "scrollWidth": 768,
+    "images": [
+      {
+        "src": "/images/portfolio/milky-way-column.png",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 768,
+          "h": 2570.6875,
+          "right": 768,
+          "bottom": 2570.6875
+        },
+        "natural": [
+          922,
+          1706
+        ]
+      },
+      {
+        "src": "/images/portfolio/agora-reports.png",
+        "loaded": true,
+        "box": {
+          "x": 47.84375,
+          "y": 165.40625,
+          "w": 672.3125,
+          "h": 378.171875,
+          "right": 720.15625,
+          "bottom": 543.578125
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/premium-coffee.png",
+        "loaded": true,
+        "box": {
+          "x": 47.84375,
+          "y": 946.65625,
+          "w": 323.15625,
+          "h": 181.765625,
+          "right": 371,
+          "bottom": 1128.421875
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/stockkernel-pos.png",
+        "loaded": true,
+        "box": {
+          "x": 397,
+          "y": 946.65625,
+          "w": 323.15625,
+          "h": 181.765625,
+          "right": 720.15625,
+          "bottom": 1128.421875
+        },
+        "natural": [
+          1916,
+          997
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-desktop.png",
+        "loaded": true,
+        "box": {
+          "x": 60.890625,
+          "y": 1848.5,
+          "w": 485.046875,
+          "h": 292.609375,
+          "right": 545.9375,
+          "bottom": 2141.109375
+        },
+        "natural": [
+          1399,
+          844
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-mobile.png",
+        "loaded": true,
+        "box": {
+          "x": 555.53125,
+          "y": 1841.25,
+          "w": 151.578125,
+          "h": 307.125,
+          "right": 707.109375,
+          "bottom": 2148.375
+        },
+        "natural": [
+          571,
+          1157
+        ]
+      }
+    ],
+    "containers": [
+      {
+        "x": 0,
+        "y": 48,
+        "w": 768,
+        "h": 1578.796875,
+        "right": 768,
+        "bottom": 1626.796875
+      },
+      {
+        "x": 0,
+        "y": 1674.796875,
+        "w": 768,
+        "h": 847.890625,
+        "right": 768,
+        "bottom": 2522.6875
+      }
+    ],
+    "texts": [],
+    "articles": [
+      {
+        "x": 46.84375,
+        "y": 164.40625,
+        "w": 674.3125,
+        "h": 757.25,
+        "right": 721.15625,
+        "bottom": 921.65625
+      },
+      {
+        "x": 46.84375,
+        "y": 945.65625,
+        "w": 325.15625,
+        "h": 681.140625,
+        "right": 372,
+        "bottom": 1626.796875
+      },
+      {
+        "x": 396,
+        "y": 945.65625,
+        "w": 325.15625,
+        "h": 681.140625,
+        "right": 721.15625,
+        "bottom": 1626.796875
+      },
+      {
+        "x": 46.84375,
+        "y": 1827.203125,
+        "w": 674.3125,
+        "h": 695.484375,
+        "right": 721.15625,
+        "bottom": 2522.6875
+      }
+    ],
+    "fixture": "portfolio",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [
+      true,
+      true
+    ],
+    "viewport": 768,
+    "scrollWidth": 768,
+    "images": [
+      {
+        "src": "/images/portfolio/milky-way-column.png",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 768,
+          "h": 3080.984375,
+          "right": 768,
+          "bottom": 3080.984375
+        },
+        "natural": [
+          922,
+          1706
+        ]
+      },
+      {
+        "src": "/images/portfolio/agora-reports.png",
+        "loaded": true,
+        "box": {
+          "x": 47.84375,
+          "y": 197.296875,
+          "w": 672.3125,
+          "h": 378.171875,
+          "right": 720.15625,
+          "bottom": 575.46875
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/premium-coffee.png",
+        "loaded": true,
+        "box": {
+          "x": 47.84375,
+          "y": 1067.359375,
+          "w": 320.15625,
+          "h": 180.078125,
+          "right": 368,
+          "bottom": 1247.4375
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/stockkernel-pos.png",
+        "loaded": true,
+        "box": {
+          "x": 400,
+          "y": 1067.359375,
+          "w": 320.15625,
+          "h": 180.078125,
+          "right": 720.15625,
+          "bottom": 1247.4375
+        },
+        "natural": [
+          1916,
+          997
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-desktop.png",
+        "loaded": true,
+        "box": {
+          "x": 62.84375,
+          "y": 2268.234375,
+          "w": 481.75,
+          "h": 290.625,
+          "right": 544.59375,
+          "bottom": 2558.859375
+        },
+        "natural": [
+          1399,
+          844
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-mobile.png",
+        "loaded": true,
+        "box": {
+          "x": 554.59375,
+          "y": 2261.015625,
+          "w": 150.5625,
+          "h": 305.078125,
+          "right": 705.15625,
+          "bottom": 2566.09375
+        },
+        "natural": [
+          571,
+          1157
+        ]
+      }
+    ],
+    "containers": [
+      {
+        "x": 0,
+        "y": 60,
+        "w": 768,
+        "h": 1943.71875,
+        "right": 768,
+        "bottom": 2003.71875
+      },
+      {
+        "x": 0,
+        "y": 2063.71875,
+        "w": 768,
+        "h": 957.265625,
+        "right": 768,
+        "bottom": 3020.984375
+      }
+    ],
+    "texts": [],
+    "articles": [
+      {
+        "x": 46.84375,
+        "y": 196.296875,
+        "w": 674.3125,
+        "h": 840.0625,
+        "right": 721.15625,
+        "bottom": 1036.359375
+      },
+      {
+        "x": 46.84375,
+        "y": 1066.359375,
+        "w": 322.15625,
+        "h": 937.359375,
+        "right": 369,
+        "bottom": 2003.71875
+      },
+      {
+        "x": 399,
+        "y": 1066.359375,
+        "w": 322.15625,
+        "h": 937.359375,
+        "right": 721.15625,
+        "bottom": 2003.71875
+      },
+      {
+        "x": 46.84375,
+        "y": 2245.015625,
+        "w": 674.3125,
+        "h": 775.96875,
+        "right": 721.15625,
+        "bottom": 3020.984375
+      }
+    ],
+    "fixture": "portfolio",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [
+      true,
+      true
+    ],
+    "viewport": 960,
+    "scrollWidth": 960,
+    "images": [
+      {
+        "src": "/images/portfolio/milky-way-column.png",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 960,
+          "h": 2756.375,
+          "right": 960,
+          "bottom": 2756.375
+        },
+        "natural": [
+          922,
+          1706
+        ]
+      },
+      {
+        "src": "/images/portfolio/agora-reports.png",
+        "loaded": true,
+        "box": {
+          "x": 59.546875,
+          "y": 175.484375,
+          "w": 840.90625,
+          "h": 473,
+          "right": 900.453125,
+          "bottom": 648.484375
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/premium-coffee.png",
+        "loaded": true,
+        "box": {
+          "x": 59.546875,
+          "y": 1057.703125,
+          "w": 407.453125,
+          "h": 229.1875,
+          "right": 467,
+          "bottom": 1286.890625
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/stockkernel-pos.png",
+        "loaded": true,
+        "box": {
+          "x": 493,
+          "y": 1057.703125,
+          "w": 407.453125,
+          "h": 229.1875,
+          "right": 900.453125,
+          "bottom": 1286.890625
+        },
+        "natural": [
+          1916,
+          997
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-desktop.png",
+        "loaded": true,
+        "box": {
+          "x": 75.859375,
+          "y": 1943.828125,
+          "w": 606.6875,
+          "h": 366,
+          "right": 682.546875,
+          "bottom": 2309.828125
+        },
+        "natural": [
+          1399,
+          844
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-mobile.png",
+        "loaded": true,
+        "box": {
+          "x": 694.546875,
+          "y": 1934.75,
+          "w": 189.59375,
+          "h": 384.15625,
+          "right": 884.140625,
+          "bottom": 2318.90625
+        },
+        "natural": [
+          571,
+          1157
+        ]
+      }
+    ],
+    "containers": [
+      {
+        "x": 0,
+        "y": 48,
+        "w": 960,
+        "h": 1653.203125,
+        "right": 960,
+        "bottom": 1701.203125
+      },
+      {
+        "x": 0,
+        "y": 1754.953125,
+        "w": 960,
+        "h": 947.671875,
+        "right": 960,
+        "bottom": 2702.625
+      }
+    ],
+    "texts": [],
+    "articles": [
+      {
+        "x": 58.546875,
+        "y": 174.484375,
+        "w": 842.90625,
+        "h": 858.21875,
+        "right": 901.453125,
+        "bottom": 1032.703125
+      },
+      {
+        "x": 58.546875,
+        "y": 1056.703125,
+        "w": 409.453125,
+        "h": 644.5,
+        "right": 468,
+        "bottom": 1701.203125
+      },
+      {
+        "x": 492,
+        "y": 1056.703125,
+        "w": 409.453125,
+        "h": 644.5,
+        "right": 901.453125,
+        "bottom": 1701.203125
+      },
+      {
+        "x": 58.546875,
+        "y": 1917.4375,
+        "w": 842.90625,
+        "h": 785.1875,
+        "right": 901.453125,
+        "bottom": 2702.625
+      }
+    ],
+    "fixture": "portfolio",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [
+      true,
+      true
+    ],
+    "viewport": 960,
+    "scrollWidth": 960,
+    "images": [
+      {
+        "src": "/images/portfolio/milky-way-column.png",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 960,
+          "h": 3177.4375,
+          "right": 960,
+          "bottom": 3177.4375
+        },
+        "natural": [
+          922,
+          1706
+        ]
+      },
+      {
+        "src": "/images/portfolio/agora-reports.png",
+        "loaded": true,
+        "box": {
+          "x": 59.546875,
+          "y": 206.296875,
+          "w": 840.90625,
+          "h": 473,
+          "right": 900.453125,
+          "bottom": 679.296875
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/premium-coffee.png",
+        "loaded": true,
+        "box": {
+          "x": 59.546875,
+          "y": 1171.1875,
+          "w": 404.453125,
+          "h": 227.5,
+          "right": 464,
+          "bottom": 1398.6875
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/stockkernel-pos.png",
+        "loaded": true,
+        "box": {
+          "x": 496,
+          "y": 1171.1875,
+          "w": 404.453125,
+          "h": 227.5,
+          "right": 900.453125,
+          "bottom": 1398.6875
+        },
+        "natural": [
+          1916,
+          997
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-desktop.png",
+        "loaded": true,
+        "box": {
+          "x": 75.859375,
+          "y": 2286.15625,
+          "w": 606.6875,
+          "h": 366,
+          "right": 682.546875,
+          "bottom": 2652.15625
+        },
+        "natural": [
+          1399,
+          844
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-mobile.png",
+        "loaded": true,
+        "box": {
+          "x": 694.546875,
+          "y": 2277.078125,
+          "w": 189.59375,
+          "h": 384.15625,
+          "right": 884.140625,
+          "bottom": 2661.234375
+        },
+        "natural": [
+          571,
+          1157
+        ]
+      }
+    ],
+    "containers": [
+      {
+        "x": 0,
+        "y": 60,
+        "w": 960,
+        "h": 1949.46875,
+        "right": 960,
+        "bottom": 2009.46875
+      },
+      {
+        "x": 0,
+        "y": 2069.46875,
+        "w": 960,
+        "h": 1047.96875,
+        "right": 960,
+        "bottom": 3117.4375
+      }
+    ],
+    "texts": [],
+    "articles": [
+      {
+        "x": 58.546875,
+        "y": 205.296875,
+        "w": 842.90625,
+        "h": 934.890625,
+        "right": 901.453125,
+        "bottom": 1140.1875
+      },
+      {
+        "x": 58.546875,
+        "y": 1170.1875,
+        "w": 406.453125,
+        "h": 839.28125,
+        "right": 465,
+        "bottom": 2009.46875
+      },
+      {
+        "x": 495,
+        "y": 1170.1875,
+        "w": 406.453125,
+        "h": 839.28125,
+        "right": 901.453125,
+        "bottom": 2009.46875
+      },
+      {
+        "x": 58.546875,
+        "y": 2259.765625,
+        "w": 842.90625,
+        "h": 857.671875,
+        "right": 901.453125,
+        "bottom": 3117.4375
+      }
+    ],
+    "fixture": "portfolio",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [
+      true,
+      true
+    ],
+    "viewport": 1024,
+    "scrollWidth": 1024,
+    "images": [
+      {
+        "src": "/images/portfolio/milky-way-column.png",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1024,
+          "h": 2006.328125,
+          "right": 1024,
+          "bottom": 2006.328125
+        },
+        "natural": [
+          922,
+          1706
+        ]
+      },
+      {
+        "src": "/images/portfolio/agora-reports.png",
+        "loaded": true,
+        "box": {
+          "x": 63.453125,
+          "y": 258.96875,
+          "w": 522.296875,
+          "h": 294.34375,
+          "right": 585.75,
+          "bottom": 553.3125
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/premium-coffee.png",
+        "loaded": true,
+        "box": {
+          "x": 63.453125,
+          "y": 659.34375,
+          "w": 435.546875,
+          "h": 244.984375,
+          "right": 499,
+          "bottom": 904.328125
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/stockkernel-pos.png",
+        "loaded": true,
+        "box": {
+          "x": 525,
+          "y": 659.34375,
+          "w": 435.546875,
+          "h": 244.984375,
+          "right": 960.546875,
+          "bottom": 904.328125
+        },
+        "natural": [
+          1916,
+          997
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-desktop.png",
+        "loaded": true,
+        "box": {
+          "x": 80.859375,
+          "y": 1639.875,
+          "w": 362.421875,
+          "h": 218.640625,
+          "right": 443.28125,
+          "bottom": 1858.515625
+        },
+        "natural": [
+          1399,
+          844
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-mobile.png",
+        "loaded": true,
+        "box": {
+          "x": 456.078125,
+          "y": 1634.4375,
+          "w": 113.265625,
+          "h": 229.5,
+          "right": 569.34375,
+          "bottom": 1863.9375
+        },
+        "natural": [
+          571,
+          1157
+        ]
+      }
+    ],
+    "containers": [
+      {
+        "x": 0,
+        "y": 48.125,
+        "w": 1024,
+        "h": 1278.109375,
+        "right": 1024,
+        "bottom": 1326.234375
+      },
+      {
+        "x": 0,
+        "y": 1383.578125,
+        "w": 1024,
+        "h": 565.40625,
+        "right": 1024,
+        "bottom": 1948.984375
+      }
+    ],
+    "texts": [],
+    "articles": [
+      {
+        "x": 62.453125,
+        "y": 177.953125,
+        "w": 899.09375,
+        "h": 456.390625,
+        "right": 961.546875,
+        "bottom": 634.34375
+      },
+      {
+        "x": 62.453125,
+        "y": 658.34375,
+        "w": 437.546875,
+        "h": 667.890625,
+        "right": 500,
+        "bottom": 1326.234375
+      },
+      {
+        "x": 524,
+        "y": 658.34375,
+        "w": 437.546875,
+        "h": 667.890625,
+        "right": 961.546875,
+        "bottom": 1326.234375
+      },
+      {
+        "x": 62.453125,
+        "y": 1549.40625,
+        "w": 899.09375,
+        "h": 399.578125,
+        "right": 961.546875,
+        "bottom": 1948.984375
+      }
+    ],
+    "fixture": "portfolio",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [
+      true,
+      true
+    ],
+    "viewport": 1024,
+    "scrollWidth": 1024,
+    "images": [
+      {
+        "src": "/images/portfolio/milky-way-column.png",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1024,
+          "h": 2593.140625,
+          "right": 1024,
+          "bottom": 2593.140625
+        },
+        "natural": [
+          922,
+          1706
+        ]
+      },
+      {
+        "src": "/images/portfolio/agora-reports.png",
+        "loaded": true,
+        "box": {
+          "x": 63.453125,
+          "y": 365.15625,
+          "w": 522.296875,
+          "h": 294.34375,
+          "right": 585.75,
+          "bottom": 659.5
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/premium-coffee.png",
+        "loaded": true,
+        "box": {
+          "x": 63.453125,
+          "y": 847.03125,
+          "w": 432.546875,
+          "h": 243.296875,
+          "right": 496,
+          "bottom": 1090.328125
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/stockkernel-pos.png",
+        "loaded": true,
+        "box": {
+          "x": 528,
+          "y": 847.03125,
+          "w": 432.546875,
+          "h": 243.296875,
+          "right": 960.546875,
+          "bottom": 1090.328125
+        },
+        "natural": [
+          1916,
+          997
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-desktop.png",
+        "loaded": true,
+        "box": {
+          "x": 80.859375,
+          "y": 2134.625,
+          "w": 362.421875,
+          "h": 218.640625,
+          "right": 443.28125,
+          "bottom": 2353.265625
+        },
+        "natural": [
+          1399,
+          844
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-mobile.png",
+        "loaded": true,
+        "box": {
+          "x": 456.078125,
+          "y": 2129.1875,
+          "w": 113.265625,
+          "h": 229.5,
+          "right": 569.34375,
+          "bottom": 2358.6875
+        },
+        "natural": [
+          571,
+          1157
+        ]
+      }
+    ],
+    "containers": [
+      {
+        "x": 0,
+        "y": 60,
+        "w": 1024,
+        "h": 1641.109375,
+        "right": 1024,
+        "bottom": 1701.109375
+      },
+      {
+        "x": 0,
+        "y": 1761.109375,
+        "w": 1024,
+        "h": 772.03125,
+        "right": 1024,
+        "bottom": 2533.140625
+      }
+    ],
+    "texts": [],
+    "articles": [
+      {
+        "x": 62.453125,
+        "y": 208.640625,
+        "w": 899.09375,
+        "h": 607.390625,
+        "right": 961.546875,
+        "bottom": 816.03125
+      },
+      {
+        "x": 62.453125,
+        "y": 846.03125,
+        "w": 434.546875,
+        "h": 855.078125,
+        "right": 497,
+        "bottom": 1701.109375
+      },
+      {
+        "x": 527,
+        "y": 846.03125,
+        "w": 434.546875,
+        "h": 855.078125,
+        "right": 961.546875,
+        "bottom": 1701.109375
+      },
+      {
+        "x": 62.453125,
+        "y": 1954.75,
+        "w": 899.09375,
+        "h": 578.390625,
+        "right": 961.546875,
+        "bottom": 2533.140625
+      }
+    ],
+    "fixture": "portfolio",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [
+      true,
+      true
+    ],
+    "viewport": 1280,
+    "scrollWidth": 1280,
+    "images": [
+      {
+        "src": "/images/portfolio/milky-way-column.png",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 2090.046875,
+          "right": 1280,
+          "bottom": 2090.046875
+        },
+        "natural": [
+          922,
+          1706
+        ]
+      },
+      {
+        "src": "/images/portfolio/agora-reports.png",
+        "loaded": true,
+        "box": {
+          "x": 79.078125,
+          "y": 230,
+          "w": 653.40625,
+          "h": 368.09375,
+          "right": 732.484375,
+          "bottom": 598.09375
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/premium-coffee.png",
+        "loaded": true,
+        "box": {
+          "x": 79.078125,
+          "y": 645.5625,
+          "w": 547.921875,
+          "h": 308.203125,
+          "right": 627,
+          "bottom": 953.765625
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/stockkernel-pos.png",
+        "loaded": true,
+        "box": {
+          "x": 653,
+          "y": 645.5625,
+          "w": 547.921875,
+          "h": 308.203125,
+          "right": 1200.921875,
+          "bottom": 953.765625
+        },
+        "natural": [
+          1916,
+          997
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-desktop.png",
+        "loaded": true,
+        "box": {
+          "x": 100.828125,
+          "y": 1683.546875,
+          "w": 453.25,
+          "h": 273.4375,
+          "right": 554.078125,
+          "bottom": 1956.984375
+        },
+        "natural": [
+          1399,
+          844
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-mobile.png",
+        "loaded": true,
+        "box": {
+          "x": 570.078125,
+          "y": 1676.75,
+          "w": 141.65625,
+          "h": 287.03125,
+          "right": 711.734375,
+          "bottom": 1963.78125
+        },
+        "natural": [
+          571,
+          1157
+        ]
+      }
+    ],
+    "containers": [
+      {
+        "x": 0,
+        "y": 60.15625,
+        "w": 1280,
+        "h": 1305.625,
+        "right": 1280,
+        "bottom": 1365.78125
+      },
+      {
+        "x": 0,
+        "y": 1437.453125,
+        "w": 1280,
+        "h": 580.921875,
+        "right": 1280,
+        "bottom": 2018.375
+      }
+    ],
+    "texts": [],
+    "articles": [
+      {
+        "x": 78.078125,
+        "y": 207.546875,
+        "w": 1123.84375,
+        "h": 413.015625,
+        "right": 1201.921875,
+        "bottom": 620.5625
+      },
+      {
+        "x": 78.078125,
+        "y": 644.5625,
+        "w": 549.921875,
+        "h": 721.21875,
+        "right": 628,
+        "bottom": 1365.78125
+      },
+      {
+        "x": 652,
+        "y": 644.5625,
+        "w": 549.921875,
+        "h": 721.21875,
+        "right": 1201.921875,
+        "bottom": 1365.78125
+      },
+      {
+        "x": 78.078125,
+        "y": 1622.171875,
+        "w": 1123.84375,
+        "h": 396.203125,
+        "right": 1201.921875,
+        "bottom": 2018.375
+      }
+    ],
+    "fixture": "portfolio",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [
+      true,
+      true
+    ],
+    "viewport": 1280,
+    "scrollWidth": 1280,
+    "images": [
+      {
+        "src": "/images/portfolio/milky-way-column.png",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 2471.390625,
+          "right": 1280,
+          "bottom": 2471.390625
+        },
+        "natural": [
+          922,
+          1706
+        ]
+      },
+      {
+        "src": "/images/portfolio/agora-reports.png",
+        "loaded": true,
+        "box": {
+          "x": 79.078125,
+          "y": 317.171875,
+          "w": 653.40625,
+          "h": 368.09375,
+          "right": 732.484375,
+          "bottom": 685.265625
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/premium-coffee.png",
+        "loaded": true,
+        "box": {
+          "x": 79.078125,
+          "y": 811.25,
+          "w": 544.921875,
+          "h": 306.515625,
+          "right": 624,
+          "bottom": 1117.765625
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/stockkernel-pos.png",
+        "loaded": true,
+        "box": {
+          "x": 656,
+          "y": 811.25,
+          "w": 544.921875,
+          "h": 306.515625,
+          "right": 1200.921875,
+          "bottom": 1117.765625
+        },
+        "natural": [
+          1916,
+          997
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-desktop.png",
+        "loaded": true,
+        "box": {
+          "x": 100.828125,
+          "y": 2019.21875,
+          "w": 453.25,
+          "h": 273.4375,
+          "right": 554.078125,
+          "bottom": 2292.65625
+        },
+        "natural": [
+          1399,
+          844
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-mobile.png",
+        "loaded": true,
+        "box": {
+          "x": 570.078125,
+          "y": 2012.421875,
+          "w": 141.65625,
+          "h": 287.03125,
+          "right": 711.734375,
+          "bottom": 2299.453125
+        },
+        "natural": [
+          571,
+          1157
+        ]
+      }
+    ],
+    "containers": [
+      {
+        "x": 0,
+        "y": 60.15625,
+        "w": 1280,
+        "h": 1573.296875,
+        "right": 1280,
+        "bottom": 1633.453125
+      },
+      {
+        "x": 0,
+        "y": 1705.125,
+        "w": 1280,
+        "h": 694.59375,
+        "right": 1280,
+        "bottom": 2399.71875
+      }
+    ],
+    "texts": [],
+    "articles": [
+      {
+        "x": 78.078125,
+        "y": 222.203125,
+        "w": 1123.84375,
+        "h": 558.046875,
+        "right": 1201.921875,
+        "bottom": 780.25
+      },
+      {
+        "x": 78.078125,
+        "y": 810.25,
+        "w": 546.921875,
+        "h": 823.203125,
+        "right": 625,
+        "bottom": 1633.453125
+      },
+      {
+        "x": 655,
+        "y": 810.25,
+        "w": 546.921875,
+        "h": 823.203125,
+        "right": 1201.921875,
+        "bottom": 1633.453125
+      },
+      {
+        "x": 78.078125,
+        "y": 1912.171875,
+        "w": 1123.84375,
+        "h": 487.546875,
+        "right": 1201.921875,
+        "bottom": 2399.71875
+      }
+    ],
+    "fixture": "portfolio",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [
+      true,
+      true
+    ],
+    "viewport": 1446,
+    "scrollWidth": 1446,
+    "images": [
+      {
+        "src": "/images/portfolio/milky-way-column.png",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1446,
+          "h": 2251.265625,
+          "right": 1446,
+          "bottom": 2251.265625
+        },
+        "natural": [
+          922,
+          1706
+        ]
+      },
+      {
+        "src": "/images/portfolio/agora-reports.png",
+        "loaded": true,
+        "box": {
+          "x": 89.203125,
+          "y": 237.390625,
+          "w": 738.421875,
+          "h": 415.921875,
+          "right": 827.625,
+          "bottom": 653.3125
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/premium-coffee.png",
+        "loaded": true,
+        "box": {
+          "x": 89.203125,
+          "y": 688.265625,
+          "w": 620.796875,
+          "h": 349.1875,
+          "right": 710,
+          "bottom": 1037.453125
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/stockkernel-pos.png",
+        "loaded": true,
+        "box": {
+          "x": 736,
+          "y": 688.265625,
+          "w": 620.796875,
+          "h": 349.1875,
+          "right": 1356.796875,
+          "bottom": 1037.453125
+        },
+        "natural": [
+          1916,
+          997
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-desktop.png",
+        "loaded": true,
+        "box": {
+          "x": 113.203125,
+          "y": 1806.546875,
+          "w": 514.59375,
+          "h": 310.4375,
+          "right": 627.796875,
+          "bottom": 2116.984375
+        },
+        "natural": [
+          1399,
+          844
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-mobile.png",
+        "loaded": true,
+        "box": {
+          "x": 643.796875,
+          "y": 1798.828125,
+          "w": 160.828125,
+          "h": 325.875,
+          "right": 804.625,
+          "bottom": 2124.703125
+        },
+        "natural": [
+          571,
+          1157
+        ]
+      }
+    ],
+    "containers": [
+      {
+        "x": 0,
+        "y": 67.953125,
+        "w": 1446,
+        "h": 1404.3125,
+        "right": 1446,
+        "bottom": 1472.265625
+      },
+      {
+        "x": 0,
+        "y": 1552.265625,
+        "w": 1446,
+        "h": 619,
+        "right": 1446,
+        "bottom": 2171.265625
+      }
+    ],
+    "texts": [],
+    "articles": [
+      {
+        "x": 88.203125,
+        "y": 227.453125,
+        "w": 1269.59375,
+        "h": 435.8125,
+        "right": 1357.796875,
+        "bottom": 663.265625
+      },
+      {
+        "x": 88.203125,
+        "y": 687.265625,
+        "w": 622.796875,
+        "h": 785,
+        "right": 711,
+        "bottom": 1472.265625
+      },
+      {
+        "x": 735,
+        "y": 687.265625,
+        "w": 622.796875,
+        "h": 785,
+        "right": 1357.796875,
+        "bottom": 1472.265625
+      },
+      {
+        "x": 88.203125,
+        "y": 1752.265625,
+        "w": 1269.59375,
+        "h": 419,
+        "right": 1357.796875,
+        "bottom": 2171.265625
+      }
+    ],
+    "fixture": "portfolio",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [
+      true,
+      true
+    ],
+    "viewport": 1446,
+    "scrollWidth": 1446,
+    "images": [
+      {
+        "src": "/images/portfolio/milky-way-column.png",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1446,
+          "h": 2449.25,
+          "right": 1446,
+          "bottom": 2449.25
+        },
+        "natural": [
+          922,
+          1706
+        ]
+      },
+      {
+        "src": "/images/portfolio/agora-reports.png",
+        "loaded": true,
+        "box": {
+          "x": 89.203125,
+          "y": 278,
+          "w": 738.421875,
+          "h": 415.921875,
+          "right": 827.625,
+          "bottom": 693.921875
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/premium-coffee.png",
+        "loaded": true,
+        "box": {
+          "x": 89.203125,
+          "y": 762.421875,
+          "w": 617.796875,
+          "h": 347.5,
+          "right": 707,
+          "bottom": 1109.921875
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/stockkernel-pos.png",
+        "loaded": true,
+        "box": {
+          "x": 739,
+          "y": 762.421875,
+          "w": 617.796875,
+          "h": 347.5,
+          "right": 1356.796875,
+          "bottom": 1109.921875
+        },
+        "natural": [
+          1916,
+          997
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-desktop.png",
+        "loaded": true,
+        "box": {
+          "x": 113.78125,
+          "y": 1978.84375,
+          "w": 512.140625,
+          "h": 308.953125,
+          "right": 625.921875,
+          "bottom": 2287.796875
+        },
+        "natural": [
+          1399,
+          844
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-mobile.png",
+        "loaded": true,
+        "box": {
+          "x": 643.984375,
+          "y": 1971.15625,
+          "w": 160.0625,
+          "h": 324.328125,
+          "right": 804.046875,
+          "bottom": 2295.484375
+        },
+        "natural": [
+          571,
+          1157
+        ]
+      }
+    ],
+    "containers": [
+      {
+        "x": 0,
+        "y": 67.953125,
+        "w": 1446,
+        "h": 1531.890625,
+        "right": 1446,
+        "bottom": 1599.84375
+      },
+      {
+        "x": 0,
+        "y": 1680.8125,
+        "w": 1446,
+        "h": 687.46875,
+        "right": 1446,
+        "bottom": 2368.28125
+      }
+    ],
+    "texts": [],
+    "articles": [
+      {
+        "x": 88.203125,
+        "y": 240.5,
+        "w": 1269.59375,
+        "h": 490.921875,
+        "right": 1357.796875,
+        "bottom": 731.421875
+      },
+      {
+        "x": 88.203125,
+        "y": 761.421875,
+        "w": 619.796875,
+        "h": 838.421875,
+        "right": 708,
+        "bottom": 1599.84375
+      },
+      {
+        "x": 738,
+        "y": 761.421875,
+        "w": 619.796875,
+        "h": 838.421875,
+        "right": 1357.796875,
+        "bottom": 1599.84375
+      },
+      {
+        "x": 88.203125,
+        "y": 1898.359375,
+        "w": 1269.59375,
+        "h": 469.921875,
+        "right": 1357.796875,
+        "bottom": 2368.28125
+      }
+    ],
+    "fixture": "portfolio",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [
+      true,
+      true
+    ],
+    "viewport": 1649,
+    "scrollWidth": 1649,
+    "images": [
+      {
+        "src": "/images/portfolio/milky-way-column.png",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1649,
+          "h": 2370.203125,
+          "right": 1649,
+          "bottom": 2370.203125
+        },
+        "natural": [
+          922,
+          1706
+        ]
+      },
+      {
+        "src": "/images/portfolio/agora-reports.png",
+        "loaded": true,
+        "box": {
+          "x": 101.578125,
+          "y": 228.703125,
+          "w": 842.40625,
+          "h": 474.40625,
+          "right": 943.984375,
+          "bottom": 703.109375
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/premium-coffee.png",
+        "loaded": true,
+        "box": {
+          "x": 101.578125,
+          "y": 729.109375,
+          "w": 709.921875,
+          "h": 399.328125,
+          "right": 811.5,
+          "bottom": 1128.4375
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/stockkernel-pos.png",
+        "loaded": true,
+        "box": {
+          "x": 837.5,
+          "y": 729.109375,
+          "w": 709.921875,
+          "h": 399.328125,
+          "right": 1547.421875,
+          "bottom": 1128.4375
+        },
+        "natural": [
+          1916,
+          997
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-desktop.png",
+        "loaded": true,
+        "box": {
+          "x": 125.578125,
+          "y": 1894.640625,
+          "w": 593.828125,
+          "h": 358.234375,
+          "right": 719.40625,
+          "bottom": 2252.875
+        },
+        "natural": [
+          1399,
+          844
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-mobile.png",
+        "loaded": true,
+        "box": {
+          "x": 735.40625,
+          "y": 1885.75,
+          "w": 185.578125,
+          "h": 376.03125,
+          "right": 920.984375,
+          "bottom": 2261.78125
+        },
+        "natural": [
+          571,
+          1157
+        ]
+      }
+    ],
+    "containers": [
+      {
+        "x": 0,
+        "y": 68,
+        "w": 1649,
+        "h": 1509.125,
+        "right": 1649,
+        "bottom": 1577.125
+      },
+      {
+        "x": 0,
+        "y": 1657.125,
+        "w": 1649,
+        "h": 633.078125,
+        "right": 1649,
+        "bottom": 2290.203125
+      }
+    ],
+    "texts": [],
+    "articles": [
+      {
+        "x": 100.578125,
+        "y": 227.703125,
+        "w": 1447.84375,
+        "h": 476.40625,
+        "right": 1548.421875,
+        "bottom": 704.109375
+      },
+      {
+        "x": 100.578125,
+        "y": 728.109375,
+        "w": 711.921875,
+        "h": 849.015625,
+        "right": 812.5,
+        "bottom": 1577.125
+      },
+      {
+        "x": 836.5,
+        "y": 728.109375,
+        "w": 711.921875,
+        "h": 849.015625,
+        "right": 1548.421875,
+        "bottom": 1577.125
+      },
+      {
+        "x": 100.578125,
+        "y": 1857.328125,
+        "w": 1447.84375,
+        "h": 432.875,
+        "right": 1548.421875,
+        "bottom": 2290.203125
+      }
+    ],
+    "fixture": "portfolio",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [
+      true,
+      true
+    ],
+    "viewport": 1649,
+    "scrollWidth": 1649,
+    "images": [
+      {
+        "src": "/images/portfolio/milky-way-column.png",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1649,
+          "h": 2617.421875,
+          "right": 1649,
+          "bottom": 2617.421875
+        },
+        "natural": [
+          922,
+          1706
+        ]
+      },
+      {
+        "src": "/images/portfolio/agora-reports.png",
+        "loaded": true,
+        "box": {
+          "x": 101.578125,
+          "y": 282.21875,
+          "w": 842.40625,
+          "h": 474.40625,
+          "right": 943.984375,
+          "bottom": 756.625
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/premium-coffee.png",
+        "loaded": true,
+        "box": {
+          "x": 101.578125,
+          "y": 804.703125,
+          "w": 706.921875,
+          "h": 397.640625,
+          "right": 808.5,
+          "bottom": 1202.34375
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/stockkernel-pos.png",
+        "loaded": true,
+        "box": {
+          "x": 840.5,
+          "y": 804.703125,
+          "w": 706.921875,
+          "h": 397.640625,
+          "right": 1547.421875,
+          "bottom": 1202.34375
+        },
+        "natural": [
+          1916,
+          997
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-desktop.png",
+        "loaded": true,
+        "box": {
+          "x": 129.609375,
+          "y": 2104.953125,
+          "w": 584.640625,
+          "h": 352.703125,
+          "right": 714.25,
+          "bottom": 2457.65625
+        },
+        "natural": [
+          1399,
+          844
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-mobile.png",
+        "loaded": true,
+        "box": {
+          "x": 734.25,
+          "y": 2096.203125,
+          "w": 182.703125,
+          "h": 370.203125,
+          "right": 916.953125,
+          "bottom": 2466.40625
+        },
+        "natural": [
+          571,
+          1157
+        ]
+      }
+    ],
+    "containers": [
+      {
+        "x": 0,
+        "y": 77.5,
+        "w": 1649,
+        "h": 1632.390625,
+        "right": 1649,
+        "bottom": 1709.890625
+      },
+      {
+        "x": 0,
+        "y": 1802.234375,
+        "w": 1649,
+        "h": 722.84375,
+        "right": 1649,
+        "bottom": 2525.078125
+      }
+    ],
+    "texts": [],
+    "articles": [
+      {
+        "x": 100.578125,
+        "y": 265.15625,
+        "w": 1447.84375,
+        "h": 508.546875,
+        "right": 1548.421875,
+        "bottom": 773.703125
+      },
+      {
+        "x": 100.578125,
+        "y": 803.703125,
+        "w": 708.921875,
+        "h": 906.1875,
+        "right": 809.5,
+        "bottom": 1709.890625
+      },
+      {
+        "x": 839.5,
+        "y": 803.703125,
+        "w": 708.921875,
+        "h": 906.1875,
+        "right": 1548.421875,
+        "bottom": 1709.890625
+      },
+      {
+        "x": 100.578125,
+        "y": 2037.53125,
+        "w": 1447.84375,
+        "h": 487.546875,
+        "right": 1548.421875,
+        "bottom": 2525.078125
+      }
+    ],
+    "fixture": "portfolio",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [
+      true,
+      true
+    ],
+    "viewport": 1920,
+    "scrollWidth": 1920,
+    "images": [
+      {
+        "src": "/images/portfolio/milky-way-column.png",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 2581.84375,
+          "right": 1920,
+          "bottom": 2581.84375
+        },
+        "natural": [
+          922,
+          1706
+        ]
+      },
+      {
+        "src": "/images/portfolio/agora-reports.png",
+        "loaded": true,
+        "box": {
+          "x": 118.109375,
+          "y": 228.703125,
+          "w": 981.203125,
+          "h": 552.484375,
+          "right": 1099.3125,
+          "bottom": 781.1875
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/premium-coffee.png",
+        "loaded": true,
+        "box": {
+          "x": 118.109375,
+          "y": 807.1875,
+          "w": 828.890625,
+          "h": 466.25,
+          "right": 947,
+          "bottom": 1273.4375
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/stockkernel-pos.png",
+        "loaded": true,
+        "box": {
+          "x": 973,
+          "y": 807.1875,
+          "w": 828.890625,
+          "h": 466.25,
+          "right": 1801.890625,
+          "bottom": 1273.4375
+        },
+        "natural": [
+          1916,
+          997
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-desktop.png",
+        "loaded": true,
+        "box": {
+          "x": 142.109375,
+          "y": 2044.328125,
+          "w": 699.578125,
+          "h": 422.046875,
+          "right": 841.6875,
+          "bottom": 2466.375
+        },
+        "natural": [
+          1399,
+          844
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-mobile.png",
+        "loaded": true,
+        "box": {
+          "x": 857.6875,
+          "y": 2033.859375,
+          "w": 218.625,
+          "h": 442.984375,
+          "right": 1076.3125,
+          "bottom": 2476.84375
+        },
+        "natural": [
+          571,
+          1157
+        ]
+      }
+    ],
+    "containers": [
+      {
+        "x": 0,
+        "y": 68,
+        "w": 1920,
+        "h": 1660.65625,
+        "right": 1920,
+        "bottom": 1728.65625
+      },
+      {
+        "x": 0,
+        "y": 1808.65625,
+        "w": 1920,
+        "h": 693.1875,
+        "right": 1920,
+        "bottom": 2501.84375
+      }
+    ],
+    "texts": [],
+    "articles": [
+      {
+        "x": 117.109375,
+        "y": 227.703125,
+        "w": 1685.78125,
+        "h": 554.484375,
+        "right": 1802.890625,
+        "bottom": 782.1875
+      },
+      {
+        "x": 117.109375,
+        "y": 806.1875,
+        "w": 830.890625,
+        "h": 922.46875,
+        "right": 948,
+        "bottom": 1728.65625
+      },
+      {
+        "x": 972,
+        "y": 806.1875,
+        "w": 830.890625,
+        "h": 922.46875,
+        "right": 1802.890625,
+        "bottom": 1728.65625
+      },
+      {
+        "x": 117.109375,
+        "y": 2008.859375,
+        "w": 1685.78125,
+        "h": 492.984375,
+        "right": 1802.890625,
+        "bottom": 2501.84375
+      }
+    ],
+    "fixture": "portfolio",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [
+      true,
+      true
+    ],
+    "viewport": 1920,
+    "scrollWidth": 1920,
+    "images": [
+      {
+        "src": "/images/portfolio/milky-way-column.png",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 2853.859375,
+          "right": 1920,
+          "bottom": 2853.859375
+        },
+        "natural": [
+          922,
+          1706
+        ]
+      },
+      {
+        "src": "/images/portfolio/agora-reports.png",
+        "loaded": true,
+        "box": {
+          "x": 118.109375,
+          "y": 285.390625,
+          "w": 981.203125,
+          "h": 552.484375,
+          "right": 1099.3125,
+          "bottom": 837.875
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/premium-coffee.png",
+        "loaded": true,
+        "box": {
+          "x": 118.109375,
+          "y": 869.875,
+          "w": 825.890625,
+          "h": 464.5625,
+          "right": 944,
+          "bottom": 1334.4375
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/stockkernel-pos.png",
+        "loaded": true,
+        "box": {
+          "x": 976,
+          "y": 869.875,
+          "w": 825.890625,
+          "h": 464.5625,
+          "right": 1801.890625,
+          "bottom": 1334.4375
+        },
+        "natural": [
+          1916,
+          997
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-desktop.png",
+        "loaded": true,
+        "box": {
+          "x": 148.109375,
+          "y": 2284.15625,
+          "w": 687.390625,
+          "h": 414.6875,
+          "right": 835.5,
+          "bottom": 2698.84375
+        },
+        "natural": [
+          1399,
+          844
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-mobile.png",
+        "loaded": true,
+        "box": {
+          "x": 855.5,
+          "y": 2273.875,
+          "w": 214.8125,
+          "h": 435.265625,
+          "right": 1070.3125,
+          "bottom": 2709.140625
+        },
+        "natural": [
+          571,
+          1157
+        ]
+      }
+    ],
+    "containers": [
+      {
+        "x": 0,
+        "y": 85,
+        "w": 1920,
+        "h": 1794.140625,
+        "right": 1920,
+        "bottom": 1879.140625
+      },
+      {
+        "x": 0,
+        "y": 1979.140625,
+        "w": 1920,
+        "h": 774.71875,
+        "right": 1920,
+        "bottom": 2753.859375
+      }
+    ],
+    "texts": [],
+    "articles": [
+      {
+        "x": 117.109375,
+        "y": 284.390625,
+        "w": 1685.78125,
+        "h": 554.484375,
+        "right": 1802.890625,
+        "bottom": 838.875
+      },
+      {
+        "x": 117.109375,
+        "y": 868.875,
+        "w": 827.890625,
+        "h": 1010.265625,
+        "right": 945,
+        "bottom": 1879.140625
+      },
+      {
+        "x": 975,
+        "y": 868.875,
+        "w": 827.890625,
+        "h": 1010.265625,
+        "right": 1802.890625,
+        "bottom": 1879.140625
+      },
+      {
+        "x": 117.109375,
+        "y": 2229.15625,
+        "w": 1685.78125,
+        "h": 524.703125,
+        "right": 1802.890625,
+        "bottom": 2753.859375
+      }
+    ],
+    "fixture": "portfolio",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [
+      true,
+      true
+    ],
+    "viewport": 2560,
+    "scrollWidth": 2560,
+    "images": [
+      {
+        "src": "/images/portfolio/milky-way-column.png",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 2560,
+          "h": 3082.375,
+          "right": 2560,
+          "bottom": 3082.375
+        },
+        "natural": [
+          922,
+          1706
+        ]
+      },
+      {
+        "src": "/images/portfolio/agora-reports.png",
+        "loaded": true,
+        "box": {
+          "x": 157.15625,
+          "y": 228.703125,
+          "w": 1308.96875,
+          "h": 736.84375,
+          "right": 1466.125,
+          "bottom": 965.546875
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/premium-coffee.png",
+        "loaded": true,
+        "box": {
+          "x": 157.15625,
+          "y": 991.546875,
+          "w": 1109.84375,
+          "h": 624.28125,
+          "right": 1267,
+          "bottom": 1615.828125
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/stockkernel-pos.png",
+        "loaded": true,
+        "box": {
+          "x": 1293,
+          "y": 991.546875,
+          "w": 1109.84375,
+          "h": 624.28125,
+          "right": 2402.84375,
+          "bottom": 1615.828125
+        },
+        "natural": [
+          1916,
+          997
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-desktop.png",
+        "loaded": true,
+        "box": {
+          "x": 181.15625,
+          "y": 2390.46875,
+          "w": 949.296875,
+          "h": 572.6875,
+          "right": 1130.453125,
+          "bottom": 2963.15625
+        },
+        "natural": [
+          1399,
+          844
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-mobile.png",
+        "loaded": true,
+        "box": {
+          "x": 1146.453125,
+          "y": 2376.25,
+          "w": 296.671875,
+          "h": 601.125,
+          "right": 1443.125,
+          "bottom": 2977.375
+        },
+        "natural": [
+          571,
+          1157
+        ]
+      }
+    ],
+    "containers": [
+      {
+        "x": 0,
+        "y": 68,
+        "w": 2560,
+        "h": 2003.046875,
+        "right": 2560,
+        "bottom": 2071.046875
+      },
+      {
+        "x": 0,
+        "y": 2151.046875,
+        "w": 2560,
+        "h": 851.328125,
+        "right": 2560,
+        "bottom": 3002.375
+      }
+    ],
+    "texts": [],
+    "articles": [
+      {
+        "x": 156.15625,
+        "y": 227.703125,
+        "w": 2247.6875,
+        "h": 738.84375,
+        "right": 2403.84375,
+        "bottom": 966.546875
+      },
+      {
+        "x": 156.15625,
+        "y": 990.546875,
+        "w": 1111.84375,
+        "h": 1080.5,
+        "right": 1268,
+        "bottom": 2071.046875
+      },
+      {
+        "x": 1292,
+        "y": 990.546875,
+        "w": 1111.84375,
+        "h": 1080.5,
+        "right": 2403.84375,
+        "bottom": 2071.046875
+      },
+      {
+        "x": 156.15625,
+        "y": 2351.25,
+        "w": 2247.6875,
+        "h": 651.125,
+        "right": 2403.84375,
+        "bottom": 3002.375
+      }
+    ],
+    "fixture": "portfolio",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [
+      true,
+      true
+    ],
+    "viewport": 2560,
+    "scrollWidth": 2560,
+    "images": [
+      {
+        "src": "/images/portfolio/milky-way-column.png",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 2560,
+          "h": 3339.546875,
+          "right": 2560,
+          "bottom": 3339.546875
+        },
+        "natural": [
+          922,
+          1706
+        ]
+      },
+      {
+        "src": "/images/portfolio/agora-reports.png",
+        "loaded": true,
+        "box": {
+          "x": 157.15625,
+          "y": 285.390625,
+          "w": 1308.96875,
+          "h": 736.84375,
+          "right": 1466.125,
+          "bottom": 1022.234375
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/premium-coffee.png",
+        "loaded": true,
+        "box": {
+          "x": 157.15625,
+          "y": 1054.234375,
+          "w": 1106.84375,
+          "h": 622.59375,
+          "right": 1264,
+          "bottom": 1676.828125
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/stockkernel-pos.png",
+        "loaded": true,
+        "box": {
+          "x": 1296,
+          "y": 1054.234375,
+          "w": 1106.84375,
+          "h": 622.59375,
+          "right": 2402.84375,
+          "bottom": 1676.828125
+        },
+        "natural": [
+          1916,
+          997
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-desktop.png",
+        "loaded": true,
+        "box": {
+          "x": 187.15625,
+          "y": 2629.171875,
+          "w": 937.109375,
+          "h": 565.34375,
+          "right": 1124.265625,
+          "bottom": 3194.515625
+        },
+        "natural": [
+          1399,
+          844
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-mobile.png",
+        "loaded": true,
+        "box": {
+          "x": 1144.265625,
+          "y": 2615.140625,
+          "w": 292.859375,
+          "h": 593.40625,
+          "right": 1437.125,
+          "bottom": 3208.546875
+        },
+        "natural": [
+          571,
+          1157
+        ]
+      }
+    ],
+    "containers": [
+      {
+        "x": 0,
+        "y": 85,
+        "w": 2560,
+        "h": 2149.125,
+        "right": 2560,
+        "bottom": 2234.125
+      },
+      {
+        "x": 0,
+        "y": 2334.125,
+        "w": 2560,
+        "h": 905.421875,
+        "right": 2560,
+        "bottom": 3239.546875
+      }
+    ],
+    "texts": [],
+    "articles": [
+      {
+        "x": 156.15625,
+        "y": 284.390625,
+        "w": 2247.6875,
+        "h": 738.84375,
+        "right": 2403.84375,
+        "bottom": 1023.234375
+      },
+      {
+        "x": 156.15625,
+        "y": 1053.234375,
+        "w": 1108.84375,
+        "h": 1180.890625,
+        "right": 1265,
+        "bottom": 2234.125
+      },
+      {
+        "x": 1295,
+        "y": 1053.234375,
+        "w": 1108.84375,
+        "h": 1180.890625,
+        "right": 2403.84375,
+        "bottom": 2234.125
+      },
+      {
+        "x": 156.15625,
+        "y": 2584.140625,
+        "w": 2247.6875,
+        "h": 655.40625,
+        "right": 2403.84375,
+        "bottom": 3239.546875
+      }
+    ],
+    "fixture": "portfolio",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [
+      true,
+      true
+    ],
+    "viewport": 3440,
+    "scrollWidth": 3440,
+    "images": [
+      {
+        "src": "/images/portfolio/milky-way-column.png",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 3440,
+          "h": 3770.671875,
+          "right": 3440,
+          "bottom": 3770.671875
+        },
+        "natural": [
+          922,
+          1706
+        ]
+      },
+      {
+        "src": "/images/portfolio/agora-reports.png",
+        "loaded": true,
+        "box": {
+          "x": 210.828125,
+          "y": 228.703125,
+          "w": 1759.6875,
+          "h": 990.375,
+          "right": 1970.515625,
+          "bottom": 1219.078125
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/premium-coffee.png",
+        "loaded": true,
+        "box": {
+          "x": 210.828125,
+          "y": 1245.078125,
+          "w": 1496.171875,
+          "h": 841.59375,
+          "right": 1707,
+          "bottom": 2086.671875
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/stockkernel-pos.png",
+        "loaded": true,
+        "box": {
+          "x": 1733,
+          "y": 1245.078125,
+          "w": 1496.171875,
+          "h": 841.59375,
+          "right": 3229.171875,
+          "bottom": 2086.671875
+        },
+        "natural": [
+          1916,
+          997
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-desktop.png",
+        "loaded": true,
+        "box": {
+          "x": 234.828125,
+          "y": 2866.453125,
+          "w": 1292.703125,
+          "h": 779.859375,
+          "right": 1527.53125,
+          "bottom": 3646.3125
+        },
+        "natural": [
+          1399,
+          844
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-mobile.png",
+        "loaded": true,
+        "box": {
+          "x": 1543.53125,
+          "y": 2847.09375,
+          "w": 403.984375,
+          "h": 818.578125,
+          "right": 1947.515625,
+          "bottom": 3665.671875
+        },
+        "natural": [
+          571,
+          1157
+        ]
+      }
+    ],
+    "containers": [
+      {
+        "x": 0,
+        "y": 68,
+        "w": 3440,
+        "h": 2473.890625,
+        "right": 3440,
+        "bottom": 2541.890625
+      },
+      {
+        "x": 0,
+        "y": 2621.890625,
+        "w": 3440,
+        "h": 1068.78125,
+        "right": 3440,
+        "bottom": 3690.671875
+      }
+    ],
+    "texts": [],
+    "articles": [
+      {
+        "x": 209.828125,
+        "y": 227.703125,
+        "w": 3020.34375,
+        "h": 992.375,
+        "right": 3230.171875,
+        "bottom": 1220.078125
+      },
+      {
+        "x": 209.828125,
+        "y": 1244.078125,
+        "w": 1498.171875,
+        "h": 1297.8125,
+        "right": 1708,
+        "bottom": 2541.890625
+      },
+      {
+        "x": 1732,
+        "y": 1244.078125,
+        "w": 1498.171875,
+        "h": 1297.8125,
+        "right": 3230.171875,
+        "bottom": 2541.890625
+      },
+      {
+        "x": 209.828125,
+        "y": 2822.09375,
+        "w": 3020.34375,
+        "h": 868.578125,
+        "right": 3230.171875,
+        "bottom": 3690.671875
+      }
+    ],
+    "fixture": "portfolio",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [
+      true,
+      true
+    ],
+    "viewport": 3440,
+    "scrollWidth": 3440,
+    "images": [
+      {
+        "src": "/images/portfolio/milky-way-column.png",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 3440,
+          "h": 4027.828125,
+          "right": 3440,
+          "bottom": 4027.828125
+        },
+        "natural": [
+          922,
+          1706
+        ]
+      },
+      {
+        "src": "/images/portfolio/agora-reports.png",
+        "loaded": true,
+        "box": {
+          "x": 210.828125,
+          "y": 285.390625,
+          "w": 1759.6875,
+          "h": 990.375,
+          "right": 1970.515625,
+          "bottom": 1275.765625
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/premium-coffee.png",
+        "loaded": true,
+        "box": {
+          "x": 210.828125,
+          "y": 1307.765625,
+          "w": 1493.171875,
+          "h": 839.90625,
+          "right": 1704,
+          "bottom": 2147.671875
+        },
+        "natural": [
+          1920,
+          1080
+        ]
+      },
+      {
+        "src": "/images/portfolio/stockkernel-pos.png",
+        "loaded": true,
+        "box": {
+          "x": 1736,
+          "y": 1307.765625,
+          "w": 1493.171875,
+          "h": 839.90625,
+          "right": 3229.171875,
+          "bottom": 2147.671875
+        },
+        "natural": [
+          1916,
+          997
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-desktop.png",
+        "loaded": true,
+        "box": {
+          "x": 240.828125,
+          "y": 3105.140625,
+          "w": 1280.515625,
+          "h": 772.515625,
+          "right": 1521.34375,
+          "bottom": 3877.65625
+        },
+        "natural": [
+          1399,
+          844
+        ]
+      },
+      {
+        "src": "/images/portfolio/seoulform-mobile.png",
+        "loaded": true,
+        "box": {
+          "x": 1541.34375,
+          "y": 3085.984375,
+          "w": 400.171875,
+          "h": 810.84375,
+          "right": 1941.515625,
+          "bottom": 3896.828125
+        },
+        "natural": [
+          571,
+          1157
+        ]
+      }
+    ],
+    "containers": [
+      {
+        "x": 0,
+        "y": 85,
+        "w": 3440,
+        "h": 2619.96875,
+        "right": 3440,
+        "bottom": 2704.96875
+      },
+      {
+        "x": 0,
+        "y": 2804.96875,
+        "w": 3440,
+        "h": 1122.859375,
+        "right": 3440,
+        "bottom": 3927.828125
+      }
+    ],
+    "texts": [],
+    "articles": [
+      {
+        "x": 209.828125,
+        "y": 284.390625,
+        "w": 3020.34375,
+        "h": 992.375,
+        "right": 3230.171875,
+        "bottom": 1276.765625
+      },
+      {
+        "x": 209.828125,
+        "y": 1306.765625,
+        "w": 1495.171875,
+        "h": 1398.203125,
+        "right": 1705,
+        "bottom": 2704.96875
+      },
+      {
+        "x": 1735,
+        "y": 1306.765625,
+        "w": 1495.171875,
+        "h": 1398.203125,
+        "right": 3230.171875,
+        "bottom": 2704.96875
+      },
+      {
+        "x": 209.828125,
+        "y": 3054.984375,
+        "w": 3020.34375,
+        "h": 872.84375,
+        "right": 3230.171875,
+        "bottom": 3927.828125
+      }
+    ],
+    "fixture": "portfolio",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 320,
+    "scrollWidth": 320,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 320,
+          "h": 872.203125,
+          "right": 320,
+          "bottom": 872.203125
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      },
+      {
+        "src": "/images/home/purple-earth-poster.webp",
+        "loaded": true,
+        "box": {
+          "x": -288,
+          "y": 540.34375,
+          "w": 608,
+          "h": 331.859375,
+          "right": 320,
+          "bottom": 872.203125
+        },
+        "natural": [
+          1920,
+          1048
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "purpose",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 320,
+    "scrollWidth": 320,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 320,
+          "h": 872.203125,
+          "right": 320,
+          "bottom": 872.203125
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      },
+      {
+        "src": "/images/home/purple-earth-poster.webp",
+        "loaded": true,
+        "box": {
+          "x": -288,
+          "y": 540.34375,
+          "w": 608,
+          "h": 331.859375,
+          "right": 320,
+          "bottom": 872.203125
+        },
+        "natural": [
+          1920,
+          1048
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "purpose",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 360,
+    "scrollWidth": 360,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 360,
+          "h": 836.015625,
+          "right": 360,
+          "bottom": 836.015625
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      },
+      {
+        "src": "/images/home/purple-earth-poster.webp",
+        "loaded": true,
+        "box": {
+          "x": -324,
+          "y": 462.671875,
+          "w": 684,
+          "h": 373.34375,
+          "right": 360,
+          "bottom": 836.015625
+        },
+        "natural": [
+          1920,
+          1048
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "purpose",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 360,
+    "scrollWidth": 360,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 360,
+          "h": 836.015625,
+          "right": 360,
+          "bottom": 836.015625
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      },
+      {
+        "src": "/images/home/purple-earth-poster.webp",
+        "loaded": true,
+        "box": {
+          "x": -324,
+          "y": 462.671875,
+          "w": 684,
+          "h": 373.34375,
+          "right": 360,
+          "bottom": 836.015625
+        },
+        "natural": [
+          1920,
+          1048
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "purpose",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 390,
+    "scrollWidth": 390,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 843.53125,
+          "right": 390,
+          "bottom": 843.53125
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      },
+      {
+        "src": "/images/home/purple-earth-poster.webp",
+        "loaded": true,
+        "box": {
+          "x": -351,
+          "y": 439.078125,
+          "w": 741,
+          "h": 404.453125,
+          "right": 390,
+          "bottom": 843.53125
+        },
+        "natural": [
+          1920,
+          1048
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "purpose",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 390,
+    "scrollWidth": 390,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 843.53125,
+          "right": 390,
+          "bottom": 843.53125
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      },
+      {
+        "src": "/images/home/purple-earth-poster.webp",
+        "loaded": true,
+        "box": {
+          "x": -351,
+          "y": 439.078125,
+          "w": 741,
+          "h": 404.453125,
+          "right": 390,
+          "bottom": 843.53125
+        },
+        "natural": [
+          1920,
+          1048
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "purpose",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 540,
+    "scrollWidth": 540,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 540,
+          "h": 908.703125,
+          "right": 540,
+          "bottom": 908.703125
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      },
+      {
+        "src": "/images/home/purple-earth-poster.webp",
+        "loaded": true,
+        "box": {
+          "x": -486,
+          "y": 348.6875,
+          "w": 1026,
+          "h": 560.015625,
+          "right": 540,
+          "bottom": 908.703125
+        },
+        "natural": [
+          1920,
+          1048
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "purpose",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 540,
+    "scrollWidth": 540,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 540,
+          "h": 908.703125,
+          "right": 540,
+          "bottom": 908.703125
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      },
+      {
+        "src": "/images/home/purple-earth-poster.webp",
+        "loaded": true,
+        "box": {
+          "x": -486,
+          "y": 348.6875,
+          "w": 1026,
+          "h": 560.015625,
+          "right": 540,
+          "bottom": 908.703125
+        },
+        "natural": [
+          1920,
+          1048
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "purpose",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 700,
+    "scrollWidth": 700,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 700,
+          "h": 1005.625,
+          "right": 700,
+          "bottom": 1005.625
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      },
+      {
+        "src": "/images/home/purple-earth-poster.webp",
+        "loaded": true,
+        "box": {
+          "x": -630,
+          "y": 279.671875,
+          "w": 1330,
+          "h": 725.953125,
+          "right": 700,
+          "bottom": 1005.625
+        },
+        "natural": [
+          1920,
+          1048
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "purpose",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 700,
+    "scrollWidth": 700,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 700,
+          "h": 1005.625,
+          "right": 700,
+          "bottom": 1005.625
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      },
+      {
+        "src": "/images/home/purple-earth-poster.webp",
+        "loaded": true,
+        "box": {
+          "x": -630,
+          "y": 279.671875,
+          "w": 1330,
+          "h": 725.953125,
+          "right": 700,
+          "bottom": 1005.625
+        },
+        "natural": [
+          1920,
+          1048
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "purpose",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 767,
+    "scrollWidth": 767,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 767,
+          "h": 1067.40625,
+          "right": 767,
+          "bottom": 1067.40625
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      },
+      {
+        "src": "/images/home/purple-earth-poster.webp",
+        "loaded": true,
+        "box": {
+          "x": -690.296875,
+          "y": 271.96875,
+          "w": 1457.296875,
+          "h": 795.4375,
+          "right": 767,
+          "bottom": 1067.40625
+        },
+        "natural": [
+          1920,
+          1048
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "purpose",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 767,
+    "scrollWidth": 767,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 767,
+          "h": 1067.40625,
+          "right": 767,
+          "bottom": 1067.40625
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      },
+      {
+        "src": "/images/home/purple-earth-poster.webp",
+        "loaded": true,
+        "box": {
+          "x": -690.296875,
+          "y": 271.96875,
+          "w": 1457.296875,
+          "h": 795.4375,
+          "right": 767,
+          "bottom": 1067.40625
+        },
+        "natural": [
+          1920,
+          1048
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "purpose",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 768,
+    "scrollWidth": 768,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 768,
+          "h": 601.625,
+          "right": 768,
+          "bottom": 601.625
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      },
+      {
+        "src": "/images/home/purple-earth-poster.webp",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 91.21875,
+          "w": 768,
+          "h": 419.1875,
+          "right": 768,
+          "bottom": 510.40625
+        },
+        "natural": [
+          1920,
+          1048
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "purpose",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 768,
+    "scrollWidth": 768,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 768,
+          "h": 601.625,
+          "right": 768,
+          "bottom": 601.625
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      },
+      {
+        "src": "/images/home/purple-earth-poster.webp",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 91.21875,
+          "w": 768,
+          "h": 419.1875,
+          "right": 768,
+          "bottom": 510.40625
+        },
+        "natural": [
+          1920,
+          1048
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "purpose",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 960,
+    "scrollWidth": 960,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 960,
+          "h": 613.859375,
+          "right": 960,
+          "bottom": 613.859375
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      },
+      {
+        "src": "/images/home/purple-earth-poster.webp",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 44.921875,
+          "w": 960,
+          "h": 524,
+          "right": 960,
+          "bottom": 568.921875
+        },
+        "natural": [
+          1920,
+          1048
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "purpose",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 960,
+    "scrollWidth": 960,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 960,
+          "h": 613.859375,
+          "right": 960,
+          "bottom": 613.859375
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      },
+      {
+        "src": "/images/home/purple-earth-poster.webp",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 44.921875,
+          "w": 960,
+          "h": 524,
+          "right": 960,
+          "bottom": 568.921875
+        },
+        "natural": [
+          1920,
+          1048
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "purpose",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 1024,
+    "scrollWidth": 1024,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1024,
+          "h": 592.75,
+          "right": 1024,
+          "bottom": 592.75
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      },
+      {
+        "src": "/images/home/purple-earth-poster.webp",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 16.9140625,
+          "w": 1024,
+          "h": 558.921875,
+          "right": 1024,
+          "bottom": 575.8359375
+        },
+        "natural": [
+          1920,
+          1048
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "purpose",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 1024,
+    "scrollWidth": 1024,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1024,
+          "h": 592.75,
+          "right": 1024,
+          "bottom": 592.75
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      },
+      {
+        "src": "/images/home/purple-earth-poster.webp",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 16.9140625,
+          "w": 1024,
+          "h": 558.921875,
+          "right": 1024,
+          "bottom": 575.8359375
+        },
+        "natural": [
+          1920,
+          1048
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "purpose",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 1280,
+    "scrollWidth": 1280,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 720,
+          "right": 1280,
+          "bottom": 720
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      },
+      {
+        "src": "/images/home/purple-earth-poster.webp",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 10.671875,
+          "w": 1280,
+          "h": 698.65625,
+          "right": 1280,
+          "bottom": 709.328125
+        },
+        "natural": [
+          1920,
+          1048
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "purpose",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 1280,
+    "scrollWidth": 1280,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 720,
+          "right": 1280,
+          "bottom": 720
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      },
+      {
+        "src": "/images/home/purple-earth-poster.webp",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 10.671875,
+          "w": 1280,
+          "h": 698.65625,
+          "right": 1280,
+          "bottom": 709.328125
+        },
+        "natural": [
+          1920,
+          1048
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "purpose",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 1446,
+    "scrollWidth": 1446,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1446,
+          "h": 813.375,
+          "right": 1446,
+          "bottom": 813.375
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      },
+      {
+        "src": "/images/home/purple-earth-poster.webp",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 12.0546875,
+          "w": 1446,
+          "h": 789.265625,
+          "right": 1446,
+          "bottom": 801.3203125
+        },
+        "natural": [
+          1920,
+          1048
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "purpose",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 1446,
+    "scrollWidth": 1446,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1446,
+          "h": 813.375,
+          "right": 1446,
+          "bottom": 813.375
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      },
+      {
+        "src": "/images/home/purple-earth-poster.webp",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 12.0546875,
+          "w": 1446,
+          "h": 789.265625,
+          "right": 1446,
+          "bottom": 801.3203125
+        },
+        "natural": [
+          1920,
+          1048
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "purpose",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 1649,
+    "scrollWidth": 1649,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1649,
+          "h": 927.5625,
+          "right": 1649,
+          "bottom": 927.5625
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      },
+      {
+        "src": "/images/home/purple-earth-poster.webp",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 13.7421875,
+          "w": 1649,
+          "h": 900.078125,
+          "right": 1649,
+          "bottom": 913.8203125
+        },
+        "natural": [
+          1920,
+          1048
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "purpose",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 1649,
+    "scrollWidth": 1649,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1649,
+          "h": 927.5625,
+          "right": 1649,
+          "bottom": 927.5625
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      },
+      {
+        "src": "/images/home/purple-earth-poster.webp",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 13.7421875,
+          "w": 1649,
+          "h": 900.078125,
+          "right": 1649,
+          "bottom": 913.8203125
+        },
+        "natural": [
+          1920,
+          1048
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "purpose",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 1920,
+    "scrollWidth": 1920,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1050,
+          "right": 1920,
+          "bottom": 1050
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      },
+      {
+        "src": "/images/home/purple-earth-poster.webp",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 1,
+          "w": 1920,
+          "h": 1048,
+          "right": 1920,
+          "bottom": 1049
+        },
+        "natural": [
+          1920,
+          1048
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "purpose",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 1920,
+    "scrollWidth": 1920,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 1050,
+          "right": 1920,
+          "bottom": 1050
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      },
+      {
+        "src": "/images/home/purple-earth-poster.webp",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 1,
+          "w": 1920,
+          "h": 1048,
+          "right": 1920,
+          "bottom": 1049
+        },
+        "natural": [
+          1920,
+          1048
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "purpose",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 2560,
+    "scrollWidth": 2560,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 2560,
+          "h": 1050,
+          "right": 2560,
+          "bottom": 1050
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      },
+      {
+        "src": "/images/home/purple-earth-poster.webp",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": -173.6640625,
+          "w": 2560,
+          "h": 1397.328125,
+          "right": 2560,
+          "bottom": 1223.6640625
+        },
+        "natural": [
+          1920,
+          1048
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "purpose",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 2560,
+    "scrollWidth": 2560,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 2560,
+          "h": 1050,
+          "right": 2560,
+          "bottom": 1050
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      },
+      {
+        "src": "/images/home/purple-earth-poster.webp",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": -173.6640625,
+          "w": 2560,
+          "h": 1397.328125,
+          "right": 2560,
+          "bottom": 1223.6640625
+        },
+        "natural": [
+          1920,
+          1048
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "purpose",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 3440,
+    "scrollWidth": 3440,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 3440,
+          "h": 1072.09375,
+          "right": 3440,
+          "bottom": 1072.09375
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      },
+      {
+        "src": "/images/home/purple-earth-poster.webp",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": -402.78125,
+          "w": 3440,
+          "h": 1877.65625,
+          "right": 3440,
+          "bottom": 1474.875
+        },
+        "natural": [
+          1920,
+          1048
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "purpose",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 3440,
+    "scrollWidth": 3440,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 3440,
+          "h": 1072.09375,
+          "right": 3440,
+          "bottom": 1072.09375
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      },
+      {
+        "src": "/images/home/purple-earth-poster.webp",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": -402.78125,
+          "w": 3440,
+          "h": 1877.65625,
+          "right": 3440,
+          "bottom": 1474.875
+        },
+        "natural": [
+          1920,
+          1048
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "purpose",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 320,
+    "scrollWidth": 320,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 320,
+          "h": 323.5625,
+          "right": 320,
+          "bottom": 323.5625
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "introduction",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 320,
+    "scrollWidth": 320,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 320,
+          "h": 323.5625,
+          "right": 320,
+          "bottom": 323.5625
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "introduction",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 360,
+    "scrollWidth": 360,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 360,
+          "h": 323.5625,
+          "right": 360,
+          "bottom": 323.5625
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "introduction",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 360,
+    "scrollWidth": 360,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 360,
+          "h": 323.5625,
+          "right": 360,
+          "bottom": 323.5625
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "introduction",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 390,
+    "scrollWidth": 390,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 323.5625,
+          "right": 390,
+          "bottom": 323.5625
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "introduction",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 390,
+    "scrollWidth": 390,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 323.5625,
+          "right": 390,
+          "bottom": 323.5625
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "introduction",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 540,
+    "scrollWidth": 540,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 540,
+          "h": 363.03125,
+          "right": 540,
+          "bottom": 363.03125
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "introduction",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 540,
+    "scrollWidth": 540,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 540,
+          "h": 363.03125,
+          "right": 540,
+          "bottom": 363.03125
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "introduction",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 700,
+    "scrollWidth": 700,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 700,
+          "h": 299.59375,
+          "right": 700,
+          "bottom": 299.59375
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "introduction",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 700,
+    "scrollWidth": 700,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 700,
+          "h": 299.59375,
+          "right": 700,
+          "bottom": 299.59375
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "introduction",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 767,
+    "scrollWidth": 767,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 767,
+          "h": 328.265625,
+          "right": 767,
+          "bottom": 328.265625
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "introduction",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 767,
+    "scrollWidth": 767,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 767,
+          "h": 328.265625,
+          "right": 767,
+          "bottom": 328.265625
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "introduction",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 768,
+    "scrollWidth": 768,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 768,
+          "h": 328.703125,
+          "right": 768,
+          "bottom": 328.703125
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "introduction",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 768,
+    "scrollWidth": 768,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 768,
+          "h": 328.703125,
+          "right": 768,
+          "bottom": 328.703125
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "introduction",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 960,
+    "scrollWidth": 960,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 960,
+          "h": 410.875,
+          "right": 960,
+          "bottom": 410.875
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "introduction",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 960,
+    "scrollWidth": 960,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 960,
+          "h": 410.875,
+          "right": 960,
+          "bottom": 410.875
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "introduction",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 1024,
+    "scrollWidth": 1024,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1024,
+          "h": 438.265625,
+          "right": 1024,
+          "bottom": 438.265625
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "introduction",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 1024,
+    "scrollWidth": 1024,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1024,
+          "h": 438.265625,
+          "right": 1024,
+          "bottom": 438.265625
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "introduction",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 1280,
+    "scrollWidth": 1280,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 547.828125,
+          "right": 1280,
+          "bottom": 547.828125
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "introduction",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 1280,
+    "scrollWidth": 1280,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1280,
+          "h": 547.828125,
+          "right": 1280,
+          "bottom": 547.828125
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "introduction",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 1446,
+    "scrollWidth": 1446,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1446,
+          "h": 618.875,
+          "right": 1446,
+          "bottom": 618.875
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "introduction",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 1446,
+    "scrollWidth": 1446,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1446,
+          "h": 618.875,
+          "right": 1446,
+          "bottom": 618.875
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "introduction",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 1649,
+    "scrollWidth": 1649,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1649,
+          "h": 705.765625,
+          "right": 1649,
+          "bottom": 705.765625
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "introduction",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 1649,
+    "scrollWidth": 1649,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1649,
+          "h": 705.765625,
+          "right": 1649,
+          "bottom": 705.765625
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "introduction",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 1920,
+    "scrollWidth": 1920,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 821.75,
+          "right": 1920,
+          "bottom": 821.75
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "introduction",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 1920,
+    "scrollWidth": 1920,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 1920,
+          "h": 821.75,
+          "right": 1920,
+          "bottom": 821.75
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "introduction",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 2560,
+    "scrollWidth": 2560,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 2560,
+          "h": 1095.671875,
+          "right": 2560,
+          "bottom": 1095.671875
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "introduction",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 2560,
+    "scrollWidth": 2560,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 2560,
+          "h": 1095.671875,
+          "right": 2560,
+          "bottom": 1095.671875
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "introduction",
+    "enlarged": true
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 3440,
+    "scrollWidth": 3440,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 3440,
+          "h": 1472.3125,
+          "right": 3440,
+          "bottom": 1472.3125
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "introduction",
+    "enlarged": false
+  },
+  {
+    "styled": true,
+    "alignment": [],
+    "viewport": 3440,
+    "scrollWidth": 3440,
+    "images": [
+      {
+        "src": "/images/home/purpose-galaxy.jpg",
+        "loaded": true,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "w": 3440,
+          "h": 1472.3125,
+          "right": 3440,
+          "bottom": 1472.3125
+        },
+        "natural": [
+          2047,
+          1265
+        ]
+      }
+    ],
+    "containers": [],
+    "texts": [],
+    "articles": [],
+    "fixture": "introduction",
+    "enlarged": true
+  }
+]

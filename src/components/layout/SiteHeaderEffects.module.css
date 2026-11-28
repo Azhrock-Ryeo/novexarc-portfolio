@@ -1,0 +1,29 @@
+.header { position: relative; z-index: 5; }
+.navLink { position: relative; text-decoration: none; }
+.navLink::after {
+  content: "";
+  position: absolute;
+  left: 0; right: 0; bottom: -6px;
+  height: 1px;
+  background: linear-gradient(90deg, #cb30e0, #a879ec);
+  transform: scaleX(0);
+  transform-origin: left;
+}
+.navLink:is([aria-current="page"], :hover, :focus-visible)::after { transform: scaleX(1); }
+.contact { position: relative; isolation: isolate; }
+.contact::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(115deg, transparent 15%, rgb(255 255 255 / 13%) 55%, transparent 90%);
+  box-shadow: 0 0 28px rgb(146 72 234 / 25%);
+  opacity: 0;
+  pointer-events: none;
+}
+.contact:is(:hover, :focus-visible)::before { opacity: 1; }
+@media (prefers-reduced-motion: no-preference) {
+  :global(html:not([data-novex-motion="paused"])) .navLink { transition: color 180ms ease; }
+  :global(html:not([data-novex-motion="paused"])) .navLink::after { transition: transform 240ms cubic-bezier(.22,1,.36,1); }
+  :global(html:not([data-novex-motion="paused"])) .contact::before { transition: opacity 220ms ease; }
+}

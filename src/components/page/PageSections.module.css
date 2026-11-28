@@ -1,0 +1,288 @@
+/* Shared pieces of the Creation and Architecture pages: the opening hero, the
+   "why is this page called..." block, and the closing lavender band.
+   Everything uses the site's 6.1% side inset. */
+
+/* ---- Hero ---- */
+.hero {
+  --drift: 0px;
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  min-height: max(560px, calc(100svh - var(--site-header-height, 88px)));
+  overflow: hidden;
+  background: #000;
+  color: #f7f4ff;
+}
+.heroImage {
+  position: absolute;
+  z-index: -2;
+  inset: -6% 0 auto;
+  width: 100%;
+  height: 112%;
+  max-width: none;
+  object-fit: cover;
+  object-position: 70% center;
+  transform: translate3d(0, var(--drift), 0);
+  will-change: transform;
+}
+/* The video loop sits exactly over the still (same size, crop and anchor) and
+   fades in once it is playing. */
+.heroLive {
+  position: absolute;
+  z-index: -2;
+  inset: -6% 0 auto;
+  width: 100%;
+  height: 112%;
+  max-width: none;
+  object-fit: cover;
+  object-position: 70% center;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate3d(0, var(--drift), 0);
+  will-change: transform;
+}
+.heroLive[data-ready] { opacity: 1; }
+@media (prefers-reduced-motion: no-preference) {
+  .heroLive { transition: opacity 900ms ease; }
+}
+
+/* Darkens the left side for the text and blends the bottom into the page. */
+.heroShade {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgb(3 2 8 / 82%) 0%, rgb(3 2 8 / 48%) 42%, rgb(3 2 8 / 0%) 72%),
+    linear-gradient(180deg, rgb(0 0 0 / 55%) 0%, rgb(0 0 0 / 0%) 22%, rgb(0 0 0 / 0%) 70%, #000 100%);
+}
+.heroInner {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: clamp(1.5rem, 3vw, 3rem) 6.1% clamp(1.25rem, 2.2vw, 2rem);
+}
+.heroTrail, .heroFoot {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  color: #b9acca;
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  line-height: 1.5;
+  text-transform: uppercase;
+}
+.heroIndex { color: #00c3d0; }
+.heroFoot {
+  padding-top: 1rem;
+  border-top: 1px solid rgb(150 110 215 / 24%);
+}
+.heroBody {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding-block: clamp(2rem, 5vw, 5rem);
+}
+.heroTitle {
+  margin: 0;
+  font-size: clamp(2rem, 8.2vw, 9.5rem);
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+.heroTitle:focus { outline: none; }
+.heroTagline {
+  margin: clamp(1.25rem, 2.4vw, 2.5rem) 0 0;
+  font-size: clamp(1.375rem, 2.3vw, 2.375rem);
+  font-weight: 500;
+  line-height: 1.2;
+}
+.heroTagline span { display: block; }
+.heroDescription {
+  max-width: 34ch;
+  margin: clamp(0.75rem, 1.2vw, 1.25rem) 0 0;
+  color: #c5bad7;
+  font-size: clamp(0.9375rem, 1.1vw, 1.125rem);
+  line-height: 1.55;
+}
+.heroAction {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 48px;
+  margin-top: clamp(1.5rem, 2.4vw, 2.5rem);
+  padding: 0.6rem 1.4rem;
+  border-radius: 6px;
+  background: #7b2cbf;
+  color: #fff;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.heroAction:hover { background: #8d3ad1; }
+.heroAction span { display: inline-block; }
+@media (prefers-reduced-motion: no-preference) {
+  :global([data-motion="playing"]) .heroAction { transition: background-color 200ms ease; }
+  :global([data-motion="playing"]) .heroAction span { animation: hero-nudge 1.8s ease-in-out infinite; }
+}
+@keyframes hero-nudge { 50% { transform: translateY(4px); } }
+
+/* ---- "Why is this page called...?" ---- */
+.question {
+  background: #000;
+  color: #f7f4ff;
+  padding: clamp(3.5rem, 7vw, 7rem) 6.1%;
+}
+.questionLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(1.5rem, 4vw, 3rem);
+  padding-top: clamp(2.5rem, 5vw, 5rem);
+  border-top: 1px solid #342b48;
+}
+.questionEyebrow { margin: 0 0 1rem; color: #b9acca; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; }
+.questionHeading {
+  margin: 0;
+  font-size: clamp(1.875rem, 3.6vw, 3.5rem);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+.questionHint { margin: 1.25rem 0 0; color: #b9acca; font-size: 1rem; }
+.questionList { margin: 0; padding: 0; list-style: none; border-top: 1px solid #342b48; }
+.questionItem { border-bottom: 1px solid #342b48; }
+.questionItem h3 { margin: 0; font: inherit; }
+.questionItem button {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(0.75rem, 1.4vw, 1.5rem);
+  width: 100%;
+  min-height: 64px;
+  padding: clamp(1rem, 1.5vw, 1.5rem) 0;
+  border: 0;
+  background: none;
+  color: #f7f4ff;
+  font: inherit;
+  font-size: clamp(1.0625rem, 1.5vw, 1.4375rem);
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: left;
+  cursor: pointer;
+}
+.questionItem button:hover, .questionItem[data-open="true"] button { color: #d3b8ff; }
+.questionNumber { color: #8f7fa8; font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.12em; }
+/* Plus sign that becomes a minus when the answer is open. */
+.questionSign { position: relative; width: 2.25rem; height: 2.25rem; border: 1px solid #4a3a66; border-radius: 50%; }
+.questionSign::before, .questionSign::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0.75rem;
+  height: 1.5px;
+  background: currentColor;
+  transform: translate(-50%, -50%);
+}
+.questionSign::after { transform: translate(-50%, -50%) rotate(90deg); }
+.questionItem[data-open="true"] .questionSign { border-color: #a879ec; background: rgb(123 44 191 / 30%); }
+.questionItem[data-open="true"] .questionSign::after { transform: translate(-50%, -50%) rotate(0deg); }
+/* The answer opens by growing its grid row from 0 to its natural height. */
+.questionAnswer { display: grid; grid-template-rows: 0fr; visibility: hidden; }
+.questionItem[data-open="true"] .questionAnswer { grid-template-rows: 1fr; visibility: visible; }
+.questionAnswer > div { min-height: 0; overflow: hidden; }
+.questionAnswer p {
+  max-width: 44rem;
+  margin: 0 0 1em;
+  color: #c5bad7;
+  font-size: clamp(1rem, 1.25vw, 1.1875rem);
+  line-height: 1.6;
+}
+.questionAnswer p:last-child { margin-bottom: clamp(1.25rem, 2vw, 2rem); }
+@media (prefers-reduced-motion: no-preference) {
+  :global([data-motion="playing"]) .questionAnswer { transition: grid-template-rows 320ms ease, visibility 320ms; }
+  :global([data-motion="playing"]) .questionSign, :global([data-motion="playing"]) .questionSign::after { transition: transform 240ms ease, background-color 240ms ease, border-color 240ms ease; }
+  :global([data-motion="playing"]) .questionItem button { transition: color 200ms ease; }
+}
+@media (min-width: 64rem) {
+  .questionIntro { position: sticky; top: 6rem; align-self: start; }
+}
+
+/* ---- Closing band ---- */
+.cta {
+  background: #b9a3e3;
+  color: #140a26;
+  padding: clamp(3rem, 6vw, 6rem) 6.1%;
+}
+.cta:focus { outline: none; }
+.ctaLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(2rem, 4vw, 3rem);
+  align-items: end;
+}
+.ctaEyebrow {
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  opacity: 0.75;
+}
+.ctaHeading {
+  margin: 0.9rem 0 0;
+  font-size: clamp(2rem, 4.2vw, 4.25rem);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+}
+.ctaHeading span { display: block; }
+.ctaEmail {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 44px;
+  margin-top: 0.6rem;
+  color: inherit;
+  font-size: clamp(1.125rem, 1.7vw, 1.625rem);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.3em;
+  overflow-wrap: anywhere;
+}
+.ctaEmail:hover { color: #4a1787; }
+.ctaEmail:focus-visible { outline: 2px solid #140a26; outline-offset: 5px; }
+.ctaNote { max-width: 30ch; margin: 0.6rem 0 0; font-size: 0.9375rem; line-height: 1.5; opacity: 0.8; }
+
+.ctaForm {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  min-height: 46px;
+  margin-top: 1.25rem;
+  padding: 0.6rem 1.25rem;
+  border-radius: 999px;
+  background: #140a26;
+  color: #f7f4ff;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.ctaForm:hover { background: #2a1650; }
+@media (min-width: 60rem) {
+  .questionLayout { grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: clamp(3rem, 7vw, 8rem); }
+  .ctaLayout { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); }
+}
+@media (width < 700px) {
+  .heroTitle { font-size: 11vw; }
+  .heroImage { object-position: 78% center; }
+  .heroLive { object-position: 78% center; }
+  .heroShade {
+    background:
+      linear-gradient(180deg, rgb(3 2 8 / 70%) 0%, rgb(3 2 8 / 45%) 55%, #000 100%);
+  }
+  .heroFoot span:last-child { display: none; }
+}

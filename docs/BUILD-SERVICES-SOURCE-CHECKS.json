@@ -1,0 +1,18 @@
+{
+  "typescript": "5.8.3",
+  "transpilation": {
+    "files": [
+      "src/components/ui/Container.tsx",
+      "src/data/capabilities.ts",
+      "src/data/services.ts",
+      "src/pages/home/sections/BuildProcessSection.tsx",
+      "src/pages/home/sections/ServicesSection.tsx"
+    ],
+    "errors": []
+  },
+  "css_parsed": [
+    "src/pages/home/sections/BuildProcessSection.module.css",
+    "src/pages/home/sections/ServicesSection.module.css"
+  ],
+  "preview": "Actual two section components transpiled and rendered in isolated local React 16.0.0 UMD test harness; not a full Vite/React 19 build."
+}

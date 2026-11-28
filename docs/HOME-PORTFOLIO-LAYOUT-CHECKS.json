@@ -1,0 +1,879 @@
+{
+  "fixture": "Static HTML generated from actual TSX through a minimal JSX adapter. No React/Vite integration tested.",
+  "viewportChecks": [
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "reference": {
+        "left": 19.515625,
+        "right": 300.484375
+      },
+      "containers": [
+        {
+          "left": 19.5156,
+          "right": 300.4844
+        },
+        {
+          "left": 19.5156,
+          "right": 300.4844
+        }
+      ],
+      "clipped": [],
+      "links": [
+        {
+          "href": "/creation",
+          "height": 44
+        },
+        {
+          "href": "/architecture",
+          "height": 44
+        }
+      ],
+      "textScale": 1,
+      "passed": true
+    },
+    {
+      "width": 360,
+      "scrollWidth": 360,
+      "reference": {
+        "left": 21.953125,
+        "right": 338.046875
+      },
+      "containers": [
+        {
+          "left": 21.9531,
+          "right": 338.0469
+        },
+        {
+          "left": 21.9531,
+          "right": 338.0469
+        }
+      ],
+      "clipped": [],
+      "links": [
+        {
+          "href": "/creation",
+          "height": 44
+        },
+        {
+          "href": "/architecture",
+          "height": 44
+        }
+      ],
+      "textScale": 1,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "reference": {
+        "left": 23.78125,
+        "right": 366.21875
+      },
+      "containers": [
+        {
+          "left": 23.7812,
+          "right": 366.2188
+        },
+        {
+          "left": 23.7812,
+          "right": 366.2188
+        }
+      ],
+      "clipped": [],
+      "links": [
+        {
+          "href": "/creation",
+          "height": 44
+        },
+        {
+          "href": "/architecture",
+          "height": 44
+        }
+      ],
+      "textScale": 1,
+      "passed": true
+    },
+    {
+      "width": 480,
+      "scrollWidth": 480,
+      "reference": {
+        "left": 29.265625,
+        "right": 450.734375
+      },
+      "containers": [
+        {
+          "left": 29.2656,
+          "right": 450.7344
+        },
+        {
+          "left": 29.2656,
+          "right": 450.7344
+        }
+      ],
+      "clipped": [],
+      "links": [
+        {
+          "href": "/creation",
+          "height": 44
+        },
+        {
+          "href": "/architecture",
+          "height": 44
+        }
+      ],
+      "textScale": 1,
+      "passed": true
+    },
+    {
+      "width": 600,
+      "scrollWidth": 600,
+      "reference": {
+        "left": 36.59375,
+        "right": 563.40625
+      },
+      "containers": [
+        {
+          "left": 36.5938,
+          "right": 563.4062
+        },
+        {
+          "left": 36.5938,
+          "right": 563.4062
+        }
+      ],
+      "clipped": [],
+      "links": [
+        {
+          "href": "/creation",
+          "height": 44
+        },
+        {
+          "href": "/architecture",
+          "height": 44
+        }
+      ],
+      "textScale": 1,
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "reference": {
+        "left": 46.84375,
+        "right": 721.15625
+      },
+      "containers": [
+        {
+          "left": 46.8438,
+          "right": 721.1562
+        },
+        {
+          "left": 46.8438,
+          "right": 721.1562
+        }
+      ],
+      "clipped": [],
+      "links": [
+        {
+          "href": "/creation",
+          "height": 44
+        },
+        {
+          "href": "/architecture",
+          "height": 44
+        }
+      ],
+      "textScale": 1,
+      "passed": true
+    },
+    {
+      "width": 959,
+      "scrollWidth": 959,
+      "reference": {
+        "left": 58.484375,
+        "right": 900.515625
+      },
+      "containers": [
+        {
+          "left": 58.4844,
+          "right": 900.5156
+        },
+        {
+          "left": 58.4844,
+          "right": 900.5156
+        }
+      ],
+      "clipped": [],
+      "links": [
+        {
+          "href": "/creation",
+          "height": 44
+        },
+        {
+          "href": "/architecture",
+          "height": 44
+        }
+      ],
+      "textScale": 1,
+      "passed": true
+    },
+    {
+      "width": 960,
+      "scrollWidth": 960,
+      "reference": {
+        "left": 58.546875,
+        "right": 901.453125
+      },
+      "containers": [
+        {
+          "left": 58.5469,
+          "right": 901.4531
+        },
+        {
+          "left": 58.5469,
+          "right": 901.4531
+        }
+      ],
+      "clipped": [],
+      "links": [
+        {
+          "href": "/creation",
+          "height": 44
+        },
+        {
+          "href": "/architecture",
+          "height": 44
+        }
+      ],
+      "textScale": 1,
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "reference": {
+        "left": 62.453125,
+        "right": 961.546875
+      },
+      "containers": [
+        {
+          "left": 62.4531,
+          "right": 961.5469
+        },
+        {
+          "left": 62.4531,
+          "right": 961.5469
+        }
+      ],
+      "clipped": [],
+      "links": [
+        {
+          "href": "/creation",
+          "height": 44
+        },
+        {
+          "href": "/architecture",
+          "height": 44
+        }
+      ],
+      "textScale": 1,
+      "passed": true
+    },
+    {
+      "width": 1280,
+      "scrollWidth": 1280,
+      "reference": {
+        "left": 78.078125,
+        "right": 1201.921875
+      },
+      "containers": [
+        {
+          "left": 78.0781,
+          "right": 1201.9219
+        },
+        {
+          "left": 78.0781,
+          "right": 1201.9219
+        }
+      ],
+      "clipped": [],
+      "links": [
+        {
+          "href": "/creation",
+          "height": 44
+        },
+        {
+          "href": "/architecture",
+          "height": 44
+        }
+      ],
+      "textScale": 1,
+      "passed": true
+    },
+    {
+      "width": 1446,
+      "scrollWidth": 1446,
+      "reference": {
+        "left": 88.203125,
+        "right": 1357.796875
+      },
+      "containers": [
+        {
+          "left": 88.2031,
+          "right": 1357.7969
+        },
+        {
+          "left": 88.2031,
+          "right": 1357.7969
+        }
+      ],
+      "clipped": [],
+      "links": [
+        {
+          "href": "/creation",
+          "height": 44
+        },
+        {
+          "href": "/architecture",
+          "height": 44
+        }
+      ],
+      "textScale": 1,
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "reference": {
+        "left": 117.109375,
+        "right": 1802.890625
+      },
+      "containers": [
+        {
+          "left": 117.109,
+          "right": 1802.891
+        },
+        {
+          "left": 117.109,
+          "right": 1802.891
+        }
+      ],
+      "clipped": [],
+      "links": [
+        {
+          "href": "/creation",
+          "height": 44
+        },
+        {
+          "href": "/architecture",
+          "height": 44
+        }
+      ],
+      "textScale": 1,
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "reference": {
+        "left": 156.15625,
+        "right": 2403.84375
+      },
+      "containers": [
+        {
+          "left": 156.156,
+          "right": 2403.844
+        },
+        {
+          "left": 156.156,
+          "right": 2403.844
+        }
+      ],
+      "clipped": [],
+      "links": [
+        {
+          "href": "/creation",
+          "height": 44
+        },
+        {
+          "href": "/architecture",
+          "height": 44
+        }
+      ],
+      "textScale": 1,
+      "passed": true
+    },
+    {
+      "width": 3440,
+      "scrollWidth": 3440,
+      "reference": {
+        "left": 209.828125,
+        "right": 3230.171875
+      },
+      "containers": [
+        {
+          "left": 209.828,
+          "right": 3230.172
+        },
+        {
+          "left": 209.828,
+          "right": 3230.172
+        }
+      ],
+      "clipped": [],
+      "links": [
+        {
+          "href": "/creation",
+          "height": 44
+        },
+        {
+          "href": "/architecture",
+          "height": 44
+        }
+      ],
+      "textScale": 1,
+      "passed": true
+    },
+    {
+      "width": 320,
+      "scrollWidth": 320,
+      "reference": {
+        "left": 19.515625,
+        "right": 300.484375
+      },
+      "containers": [
+        {
+          "left": 19.5156,
+          "right": 300.4844
+        },
+        {
+          "left": 19.5156,
+          "right": 300.4844
+        }
+      ],
+      "clipped": [],
+      "links": [
+        {
+          "href": "/creation",
+          "height": 96
+        },
+        {
+          "href": "/architecture",
+          "height": 96
+        }
+      ],
+      "textScale": 2,
+      "passed": true
+    },
+    {
+      "width": 360,
+      "scrollWidth": 360,
+      "reference": {
+        "left": 21.953125,
+        "right": 338.046875
+      },
+      "containers": [
+        {
+          "left": 21.9531,
+          "right": 338.0469
+        },
+        {
+          "left": 21.9531,
+          "right": 338.0469
+        }
+      ],
+      "clipped": [],
+      "links": [
+        {
+          "href": "/creation",
+          "height": 48
+        },
+        {
+          "href": "/architecture",
+          "height": 96
+        }
+      ],
+      "textScale": 2,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "reference": {
+        "left": 23.78125,
+        "right": 366.21875
+      },
+      "containers": [
+        {
+          "left": 23.7812,
+          "right": 366.2188
+        },
+        {
+          "left": 23.7812,
+          "right": 366.2188
+        }
+      ],
+      "clipped": [],
+      "links": [
+        {
+          "href": "/creation",
+          "height": 48
+        },
+        {
+          "href": "/architecture",
+          "height": 48
+        }
+      ],
+      "textScale": 2,
+      "passed": true
+    },
+    {
+      "width": 480,
+      "scrollWidth": 480,
+      "reference": {
+        "left": 29.265625,
+        "right": 450.734375
+      },
+      "containers": [
+        {
+          "left": 29.2656,
+          "right": 450.7344
+        },
+        {
+          "left": 29.2656,
+          "right": 450.7344
+        }
+      ],
+      "clipped": [],
+      "links": [
+        {
+          "href": "/creation",
+          "height": 48
+        },
+        {
+          "href": "/architecture",
+          "height": 48
+        }
+      ],
+      "textScale": 2,
+      "passed": true
+    },
+    {
+      "width": 600,
+      "scrollWidth": 600,
+      "reference": {
+        "left": 36.59375,
+        "right": 563.40625
+      },
+      "containers": [
+        {
+          "left": 36.5938,
+          "right": 563.4062
+        },
+        {
+          "left": 36.5938,
+          "right": 563.4062
+        }
+      ],
+      "clipped": [],
+      "links": [
+        {
+          "href": "/creation",
+          "height": 48
+        },
+        {
+          "href": "/architecture",
+          "height": 48
+        }
+      ],
+      "textScale": 2,
+      "passed": true
+    },
+    {
+      "width": 768,
+      "scrollWidth": 768,
+      "reference": {
+        "left": 46.84375,
+        "right": 721.15625
+      },
+      "containers": [
+        {
+          "left": 46.8438,
+          "right": 721.1562
+        },
+        {
+          "left": 46.8438,
+          "right": 721.1562
+        }
+      ],
+      "clipped": [],
+      "links": [
+        {
+          "href": "/creation",
+          "height": 48
+        },
+        {
+          "href": "/architecture",
+          "height": 48
+        }
+      ],
+      "textScale": 2,
+      "passed": true
+    },
+    {
+      "width": 959,
+      "scrollWidth": 959,
+      "reference": {
+        "left": 58.484375,
+        "right": 900.515625
+      },
+      "containers": [
+        {
+          "left": 58.4844,
+          "right": 900.5156
+        },
+        {
+          "left": 58.4844,
+          "right": 900.5156
+        }
+      ],
+      "clipped": [],
+      "links": [
+        {
+          "href": "/creation",
+          "height": 48
+        },
+        {
+          "href": "/architecture",
+          "height": 48
+        }
+      ],
+      "textScale": 2,
+      "passed": true
+    },
+    {
+      "width": 960,
+      "scrollWidth": 960,
+      "reference": {
+        "left": 58.546875,
+        "right": 901.453125
+      },
+      "containers": [
+        {
+          "left": 58.5469,
+          "right": 901.4531
+        },
+        {
+          "left": 58.5469,
+          "right": 901.4531
+        }
+      ],
+      "clipped": [],
+      "links": [
+        {
+          "href": "/creation",
+          "height": 48
+        },
+        {
+          "href": "/architecture",
+          "height": 48
+        }
+      ],
+      "textScale": 2,
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "scrollWidth": 1024,
+      "reference": {
+        "left": 62.453125,
+        "right": 961.546875
+      },
+      "containers": [
+        {
+          "left": 62.4531,
+          "right": 961.5469
+        },
+        {
+          "left": 62.4531,
+          "right": 961.5469
+        }
+      ],
+      "clipped": [],
+      "links": [
+        {
+          "href": "/creation",
+          "height": 48
+        },
+        {
+          "href": "/architecture",
+          "height": 48
+        }
+      ],
+      "textScale": 2,
+      "passed": true
+    },
+    {
+      "width": 1280,
+      "scrollWidth": 1280,
+      "reference": {
+        "left": 78.078125,
+        "right": 1201.921875
+      },
+      "containers": [
+        {
+          "left": 78.0781,
+          "right": 1201.9219
+        },
+        {
+          "left": 78.0781,
+          "right": 1201.9219
+        }
+      ],
+      "clipped": [],
+      "links": [
+        {
+          "href": "/creation",
+          "height": 48
+        },
+        {
+          "href": "/architecture",
+          "height": 48
+        }
+      ],
+      "textScale": 2,
+      "passed": true
+    },
+    {
+      "width": 1446,
+      "scrollWidth": 1446,
+      "reference": {
+        "left": 88.203125,
+        "right": 1357.796875
+      },
+      "containers": [
+        {
+          "left": 88.2031,
+          "right": 1357.7969
+        },
+        {
+          "left": 88.2031,
+          "right": 1357.7969
+        }
+      ],
+      "clipped": [],
+      "links": [
+        {
+          "href": "/creation",
+          "height": 48
+        },
+        {
+          "href": "/architecture",
+          "height": 48
+        }
+      ],
+      "textScale": 2,
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "scrollWidth": 1920,
+      "reference": {
+        "left": 117.109375,
+        "right": 1802.890625
+      },
+      "containers": [
+        {
+          "left": 117.109,
+          "right": 1802.891
+        },
+        {
+          "left": 117.109,
+          "right": 1802.891
+        }
+      ],
+      "clipped": [],
+      "links": [
+        {
+          "href": "/creation",
+          "height": 48
+        },
+        {
+          "href": "/architecture",
+          "height": 48
+        }
+      ],
+      "textScale": 2,
+      "passed": true
+    },
+    {
+      "width": 2560,
+      "scrollWidth": 2560,
+      "reference": {
+        "left": 156.15625,
+        "right": 2403.84375
+      },
+      "containers": [
+        {
+          "left": 156.156,
+          "right": 2403.844
+        },
+        {
+          "left": 156.156,
+          "right": 2403.844
+        }
+      ],
+      "clipped": [],
+      "links": [
+        {
+          "href": "/creation",
+          "height": 48
+        },
+        {
+          "href": "/architecture",
+          "height": 48
+        }
+      ],
+      "textScale": 2,
+      "passed": true
+    },
+    {
+      "width": 3440,
+      "scrollWidth": 3440,
+      "reference": {
+        "left": 209.828125,
+        "right": 3230.171875
+      },
+      "containers": [
+        {
+          "left": 209.828,
+          "right": 3230.172
+        },
+        {
+          "left": 209.828,
+          "right": 3230.172
+        }
+      ],
+      "clipped": [],
+      "links": [
+        {
+          "href": "/creation",
+          "height": 48
+        },
+        {
+          "href": "/architecture",
+          "height": 48
+        }
+      ],
+      "textScale": 2,
+      "passed": true
+    }
+  ],
+  "browserErrors": [],
+  "keyboardFocus": {
+    "href": "/creation",
+    "outline": "solid"
+  },
+  "passed": true
+}

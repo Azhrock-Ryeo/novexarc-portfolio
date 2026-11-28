@@ -1,0 +1,118 @@
+TAP version 13
+# Subtest: empty form reports all four missing fields
+ok 1 - empty form reports all four missing fields
+  ---
+  duration_ms: 3.838926
+  type: 'test'
+  ...
+# Subtest: whitespace-only name and brief are rejected
+ok 2 - whitespace-only name and brief are rejected
+  ---
+  duration_ms: 0.335434
+  type: 'test'
+  ...
+# Subtest: valid form and a one-character name are accepted
+ok 3 - valid form and a one-character name are accepted
+  ---
+  duration_ms: 0.232564
+  type: 'test'
+  ...
+# Subtest: basic malformed email inputs are rejected
+ok 4 - basic malformed email inputs are rejected
+  ---
+  duration_ms: 0.553942
+  type: 'test'
+  ...
+# Subtest: plus-tagged email is supported
+ok 5 - plus-tagged email is supported
+  ---
+  duration_ms: 0.159652
+  type: 'test'
+  ...
+# Subtest: Unicode names and briefs survive the email draft
+ok 6 - Unicode names and briefs survive the email draft
+  ---
+  duration_ms: 0.700038
+  type: 'test'
+  ...
+# Subtest: all length boundaries are enforced
+ok 7 - all length boundaries are enforced
+  ---
+  duration_ms: 0.185025
+  type: 'test'
+  ...
+# Subtest: unknown service identifiers are rejected
+ok 8 - unknown service identifiers are rejected
+  ---
+  duration_ms: 0.095141
+  type: 'test'
+  ...
+# Subtest: more than one service is allowed and labels use display order
+ok 9 - more than one service is allowed and labels use display order
+  ---
+  duration_ms: 0.493002
+  type: 'test'
+  ...
+# Subtest: duplicate service identifiers do not duplicate draft labels
+ok 10 - duplicate service identifiers do not duplicate draft labels
+  ---
+  duration_ms: 0.55643
+  type: 'test'
+  ...
+# Subtest: email query parameters are encoded, not concatenated from user text
+ok 11 - email query parameters are encoded, not concatenated from user text
+  ---
+  duration_ms: 0.322376
+  type: 'test'
+  ...
+# Subtest: header newlines in names are rejected
+ok 12 - header newlines in names are rejected
+  ---
+  duration_ms: 0.468491
+  type: 'test'
+  ...
+# Subtest: invalid recipient configuration is rejected
+ok 13 - invalid recipient configuration is rejected
+  ---
+  duration_ms: 0.117756
+  type: 'test'
+  ...
+# Subtest: invalid forms cannot produce a draft
+ok 14 - invalid forms cannot produce a draft
+  ---
+  duration_ms: 0.121627
+  type: 'test'
+  ...
+# Subtest: a normal inquiry fits the conservative mailto threshold
+ok 15 - a normal inquiry fits the conservative mailto threshold
+  ---
+  duration_ms: 0.089068
+  type: 'test'
+  ...
+# Subtest: a long inquiry keeps every character in a copyable draft
+ok 16 - a long inquiry keeps every character in a copyable draft
+  ---
+  duration_ms: 0.232103
+  type: 'test'
+  ...
+# Subtest: draft formatting normalizes whitespace and line endings without mutating inputs
+ok 17 - draft formatting normalizes whitespace and line endings without mutating inputs
+  ---
+  duration_ms: 0.145183
+  type: 'test'
+  ...
+# Subtest: each empty form has an independent services array
+ok 18 - each empty form has an independent services array
+  ---
+  duration_ms: 0.13529
+  type: 'test'
+  ...
+1..18
+# tests 18
+# suites 0
+# pass 18
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 780.193675

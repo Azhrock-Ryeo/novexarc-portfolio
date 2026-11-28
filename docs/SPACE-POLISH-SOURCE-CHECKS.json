@@ -1,0 +1,7 @@
+{
+  "typescriptFilesParsed": 31,
+  "cssFilesParsed": 8,
+  "relativeImportsResolved": 62,
+  "errors": [],
+  "fullTypecheck": "Not available: npm registry DNS failed; Vite/React dependency types are not installed here. This syntax/DOM harness check is not a substitute."
+}

@@ -1,0 +1,5 @@
+# Not needed to build the site.
+node_modules
+dist
+tests
+*.zip

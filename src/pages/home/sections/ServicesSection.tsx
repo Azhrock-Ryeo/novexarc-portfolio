@@ -1,20 +1,51 @@
 import { services } from "../../../data/services";
 import { Container } from "../../../components/ui/Container";
+import { StarBackdrop } from "../../../components/effects/StarBackdrop";
+import { SplitText, stagger } from "../../../components/motion/SplitText";
+import styles from "./ServicesSection.module.css";
 
 export function ServicesSection() {
   return (
-    <section id="services" aria-labelledby="services-heading" className="py-12">
-      <Container>
-        <h2 id="services-heading" className="text-3xl font-bold sm:text-5xl">OUR SERVICES</h2>
-        <div className="mt-8 space-y-5">
+    <section
+      id="services"
+      aria-labelledby="services-heading"
+      className={styles.section}
+    >
+      <StarBackdrop />
+      <Container className={styles.container}>
+        <header className={styles.header}>
+          <h2 id="services-heading" className={styles.heading} data-reveal="group">
+            <SplitText parts={[{ text: "OUR SERVICES" }]} />
+          </h2>
+        </header>
+
+        <ol className={styles.list} role="list">
           {services.map((service) => (
-            <article key={service.number} className="grid gap-4 rounded-2xl border border-line bg-surface p-6 sm:p-8 lg:grid-cols-[3rem_1fr_1.2fr]">
-              <span aria-hidden="true" className="text-xl text-lavender">{service.number}</span>
-              <h3 className="text-2xl font-bold">{service.title}</h3>
-              <p className="text-muted">{service.description}</p>
-            </article>
+            <li key={service.number}>
+              <article
+                aria-labelledby={`service-${service.number}-title`}
+                className={`${styles.service} ${
+                  service.number === "01" ? styles.featured : ""
+                }`}
+                data-space-card
+                data-reveal
+              >
+                <span className={styles.number} aria-hidden="true" data-stagger style={stagger(0)}>
+                  {service.number}
+                </span>
+                <h3
+                  id={`service-${service.number}-title`}
+                  className={styles.title}
+                  data-stagger
+                  style={stagger(1)}
+                >
+                  {service.title}
+                </h3>
+                <p className={styles.description} data-stagger style={stagger(2)}>{service.description}</p>
+              </article>
+            </li>
           ))}
-        </div>
+        </ol>
       </Container>
     </section>
   );

@@ -1,0 +1,327 @@
+/* Home showcase: Creation and Architecture share one deep-space backdrop. */
+.portfolio {
+  position: relative;
+  isolation: isolate;
+  background: #05040a;
+  color: #f7f4ff;
+}
+
+/* The backdrop is built in layers so it stays sharp at any screen size:
+   a soft colour wash from the supplied Milky Way photo (deliberately blurred,
+   so its resolution no longer matters), then three tiled layers of crisp
+   stars (small ready-made pictures in src/assets/stars/, repeated), then a
+   tint that keeps text readable. */
+.backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+/* Fades the backdrop in from the top, so it rises out of the Services section
+   above. A plain gradient in the section's own background colour looks the same
+   as masking the backdrop, and is far cheaper for the graphics card to draw. */
+.backdrop::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: min(45vh, 26rem);
+  background: linear-gradient(to bottom, #05040a, rgb(5 4 10 / 0%));
+}
+.nebula {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  opacity: 0.85;
+  /* The extra colour (saturation 1.25) is already in the picture file, so the
+     browser does not have to recolour it while drawing. */
+}
+.stars { position: absolute; inset: 0; background-repeat: repeat; }
+.starsNear {
+  background-size: 930px 930px;
+  background-image: url("../../../assets/stars/portfolio-near.png");
+}
+.starsMid {
+  opacity: 0.85;
+  background-size: 460px 460px;
+  background-image: url("../../../assets/stars/portfolio-mid.png");
+}
+.starsFar {
+  opacity: 0.55;
+  background-size: 690px 690px;
+  background-image: url("../../../assets/stars/portfolio-far.png");
+}
+.tint {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, #000 0, rgb(0 0 0 / 0%) 9%, rgb(0 0 0 / 0%) 92%, #000 100%),
+    radial-gradient(ellipse 70% 40% at 78% 18%, rgb(124 58 237 / 16%), transparent 70%),
+    radial-gradient(ellipse 60% 35% at 12% 72%, rgb(203 48 224 / 10%), transparent 70%),
+    linear-gradient(90deg, rgb(5 4 10 / 55%), rgb(5 4 10 / 20%) 50%, rgb(5 4 10 / 45%));
+}
+@media (prefers-reduced-motion: no-preference) {
+  :global([data-motion="playing"]) .starsFar { animation: portfolio-twinkle 7s ease-in-out infinite alternate; }
+}
+@keyframes portfolio-twinkle { from { opacity: 0.3; } to { opacity: 0.7; } }
+
+.section {
+  padding-block: clamp(3rem, 4.7vw, 4.25rem) clamp(3rem, 5.6vw, 5rem);
+}
+
+/* Match How We Build, Our Services, and the introduction at every width.
+   This local override removes Container's older max-width/padding utilities. */
+.section > .container {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: none;
+  margin-inline: auto;
+  padding-inline: 6.1%;
+  overflow-wrap: anywhere;
+}
+
+.header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  column-gap: 2rem;
+  row-gap: 1rem;
+  padding-bottom: clamp(1.5rem, 2.2vw, 2rem);
+  border-bottom: 1px solid rgb(150 110 215 / 22%);
+}
+
+.headingGroup { min-width: 0; max-width: 100%; }
+
+.eyebrow {
+  margin: 0;
+  color: #b9acca;
+  font-size: 0.75rem;
+  font-weight: 500;
+  line-height: 1.6;
+  letter-spacing: 0.055em;
+}
+
+.heading {
+  margin: 0.5rem 0 0;
+  color: #f7f4ff;
+  font-size: clamp(1.75rem, 4.44vw, 4rem);
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+  overflow-wrap: anywhere;
+}
+
+.subtitle {
+  margin: 0.75rem 0 0;
+  color: #c5bad7;
+  font-size: clamp(1rem, 1.32vw, 1.1875rem);
+  line-height: 1.5;
+}
+
+/* "Explore" and "View project" share one pill-button look. */
+.sectionLink, .projectLink {
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  min-height: 44px;
+  max-width: 100%;
+  padding: 0.55rem 0.6rem 0.55rem 1.15rem;
+  border: 1px solid rgb(168 120 232 / 38%);
+  border-radius: 999px;
+  background: rgb(123 44 191 / 16%);
+  color: #f4effb;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.4;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+/* The arrow sits in its own small disc. */
+.sectionLink > span, .projectLink > span {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 50%;
+  background: rgb(203 48 224 / 22%);
+  font-size: 0.875rem;
+}
+.sectionLink:hover, .projectLink:hover { border-color: #a879ec; background: #7b2cbf; color: #fff; }
+.sectionLink:hover > span, .projectLink:hover > span { background: rgb(255 255 255 / 20%); transform: translate(2px, -2px); }
+.sectionLink:focus-visible, .projectLink:focus-visible { outline: 2px solid #00c3d0; outline-offset: 5px; }
+.projectLink { align-self: flex-start; margin-top: 1.5rem; }
+@media (prefers-reduced-motion: no-preference) {
+  :global([data-motion="playing"]) :is(.sectionLink, .projectLink) { transition: background-color 220ms ease, border-color 220ms ease; }
+  :global([data-motion="playing"]) :is(.sectionLink, .projectLink) > span { transition: transform 220ms ease, background-color 220ms ease; }
+}
+
+.projectList {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+/* A dark glass panel. It used to blur the stars behind it live, which the
+   browser had to redo on every scrolled frame; a slightly more solid tint
+   looks the same against this dark backdrop and costs nothing. */
+.project {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  min-width: 0;
+  border: 1px solid rgb(150 110 215 / 24%);
+  border-radius: 22px;
+  background: linear-gradient(155deg, rgb(32 21 55 / 90%), rgb(12 8 21 / 95%) 58%);
+  box-shadow: 0 32px 70px -42px rgb(0 0 0 / 85%), inset 0 1px 0 rgb(255 255 255 / 7%);
+}
+@media (prefers-reduced-motion: no-preference) {
+  :global([data-motion="playing"]) .project { transition: border-color 300ms ease, translate 300ms ease; }
+}
+@media (hover: hover) {
+  .project:hover { border-color: rgb(186 140 250 / 55%); translate: 0 -4px; }
+}
+
+.artwork {
+  box-sizing: border-box;
+  position: relative;
+  display: grid;
+  min-width: 0;
+  place-items: center;
+  overflow: hidden;
+  background: #08070d;
+}
+
+/* The screenshot sits inside the panel as its own rounded frame. */
+.projectArtwork {
+  aspect-ratio: 16 / 9;
+  margin: clamp(0.75rem, 1.1vw, 1.125rem);
+  border: 1px solid rgb(255 255 255 / 9%);
+  border-radius: 14px;
+}
+
+.image {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top left;
+}
+.designPreviews .image { object-fit: contain; object-position: center; }
+
+/* Explicit unavailable-asset state, not a fabricated project screenshot. */
+.assetNote {
+  box-sizing: border-box;
+  max-width: 100%;
+  padding: 1.25rem;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.assetLabel {
+  margin: 0.5rem 0 0;
+  color: #f7f4ff;
+  font-size: clamp(1rem, 1.8vw, 1.5rem);
+  font-weight: 600;
+  line-height: 1.3;
+}
+.assetStatus {
+  max-width: 26ch;
+  margin: 0.5rem auto 0;
+  color: #b9acca;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+.projectCopy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+  padding: clamp(1.5rem, 2.77vw, 2.5rem);
+}
+.projectTitle {
+  margin: 0;
+  color: #f7f4ff;
+  font-size: clamp(1.625rem, 2.8vw, 3.25rem);
+  font-weight: 700;
+  line-height: 1.12;
+  overflow-wrap: anywhere;
+}
+.summary {
+  margin: 1rem 0 0;
+  max-width: 43ch;
+  color: #c4bdd0;
+  font-size: clamp(1rem, 1.18vw, 1.125rem);
+  line-height: 1.6;
+}
+
+.architectureSection { padding-top: 0; }
+
+/* Separate image areas for desktop and mobile exports, not UI rebuilt from a
+   low-resolution canvas screenshot. The artwork itself stays unmodified. */
+.designPreviews {
+  display: grid;
+  grid-template-columns: minmax(0, 3.2fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(0.5rem, 1.25vw, 1rem);
+  min-width: 0;
+  margin: clamp(0.75rem, 1.1vw, 1.125rem);
+  padding: clamp(0.75rem, 1.7vw, 1.5rem);
+  border-radius: 14px;
+  background: #dedad2;
+}
+.desktopArtwork { aspect-ratio: 1399 / 844; background: transparent; }
+.mobileArtwork { aspect-ratio: 571 / 1157; background: transparent; }
+.mobileArtwork .assetNote { padding: 0.5rem; }
+.mobileArtwork .assetLabel { font-size: 0.6875rem; }
+.mobileArtwork .assetStatus { font-size: 0.625rem; }
+
+.disciplines {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.disciplines > li {
+  box-sizing: border-box;
+  max-width: 100%;
+  padding: 0.375rem 0.8rem;
+  border: 1px solid rgb(168 120 232 / 30%);
+  border-radius: 999px;
+  background: rgb(123 44 191 / 14%);
+  color: #ddd0ee;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+/* Three slots: AGORA across the grid; Premium and StockKernel below it. */
+.featuredProject { grid-column: 1 / -1; }
+.designList { display: grid; gap: 1.5rem; margin-top: 1.5rem; }
+.tagline { margin: 0.75rem 0 0; color: #c9a6f5; font-size: clamp(1rem, 1.25vw, 1.1875rem); font-weight: 600; line-height: 1.5; }
+.project .projectCopy { height: 100%; box-sizing: border-box; }
+.project:not(.featuredProject):not(.designProject) .projectCopy { justify-content: flex-start; }
+
+@media (min-width: 48rem) {
+  .projectList { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .project:not(.featuredProject):not(.designProject) { grid-template-rows: auto 1fr; }
+}
+@media (min-width: 64rem) {
+  .featuredProject, .designProject { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); }
+  .featuredProject .projectArtwork { align-self: center; }
+  .featuredProject .projectCopy, .designProject .projectCopy { padding-left: clamp(1rem, 1.6vw, 1.75rem); }
+}
+@media (max-width: 29.99rem) {
+  .projectList { gap: 1rem; }
+  .projectCopy { padding: 1.25rem; }
+  .designPreviews { grid-template-columns: minmax(0, 2.5fr) minmax(0, 1fr); }
+  .desktopArtwork .assetNote { padding: 0.75rem; }
+}

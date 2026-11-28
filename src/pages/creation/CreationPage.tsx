@@ -1,28 +1,77 @@
-import { Container } from "../../components/ui/Container";
-import { SectionPlaceholder } from "../../components/ui/SectionPlaceholder";
-import { ContactCTA } from "../../components/ContactCTA";
-import { ProjectCard } from "../../components/ProjectCard";
+import { useState } from "react";
+import { Link } from "react-router-dom";
+import { MotionPage } from "../../components/motion/MotionPage";
+import { SplitText, stagger } from "../../components/motion/SplitText";
+import { PageHero } from "../../components/page/PageHero";
+import { PageQuestion } from "../../components/page/PageQuestion";
+import { PageCTA } from "../../components/page/PageCTA";
+import { creationPage } from "../../data/pages";
 import { projects } from "../../data/projects";
+import { creationCovers } from "../../data/homePortfolioMedia";
+import styles from "./CreationPage.module.css";
+import { mediaBase } from "../../lib/media";
 
+const assetUrl = (src: string) => `${mediaBase}${src.replace(/^\/+/, "")}`;
+
+/** The software portfolio: every project in projects.ts, one wide card each. */
 export function CreationPage() {
+  const [failed, setFailed] = useState<Record<string, boolean>>({});
   return (
-    <>
-      <Container className="py-16">
-        <p className="text-sm uppercase tracking-widest text-muted">Creation / Software portfolio</p>
-        <h1 tabIndex={-1} className="mt-4 text-4xl font-bold sm:text-6xl">CREATION</h1>
-        <p className="mt-5 text-muted">Structure preview. Project images and detailed case studies are not yet migrated.</p>
-      </Container>
-      <SectionPlaceholder id="creation-hero" title="Creation hero" note="CreationHeroSection was imported but its full code and artwork were not provided in the pasted text." />
-      <section id="projects" aria-labelledby="projects-heading" className="py-12">
-        <Container>
-          <h2 id="projects-heading" className="text-sm uppercase tracking-widest text-muted">Selected creations</h2>
-          <div className="mt-6 grid gap-6 lg:grid-cols-2">
-            {projects.filter((project) => project.featured).map((project) => <ProjectCard key={project.slug} project={project} />)}
-          </div>
-        </Container>
+    <MotionPage>
+      <PageHero copy={creationPage.hero} headingId="creation-heading" listId="creations" />
+
+      <section id="creations" className={styles.section} aria-labelledby="creations-heading">
+        <div className={styles.backdrop} aria-hidden="true" />
+        <header className={styles.header}>
+          <h2 id="creations-heading" className={styles.heading} data-reveal="group">
+            <SplitText parts={[{ text: creationPage.hero.listLabel }]} />
+          </h2>
+          <p className={styles.count} data-reveal data-reveal-delay="400">
+            {String(projects.length).padStart(2, "0")} projects
+          </p>
+        </header>
+
+        <div className={styles.list}>
+          {projects.map((project, index) => {
+            const cover = creationCovers[project.slug];
+            const showCover = cover && !failed[project.slug];
+            return (
+              <article key={project.slug} className={styles.project} data-space-card data-reveal="group"
+                aria-labelledby={`creation-${project.slug}`}>
+                <div className={styles.artwork} data-wipe>
+                  {showCover ? (
+                    <img src={assetUrl(cover.src)} alt={cover.alt} width={cover.width} height={cover.height}
+                      srcSet={cover.small ? `${assetUrl(cover.small)} 960w, ${assetUrl(cover.src)} ${cover.width}w` : undefined}
+                      sizes={cover.small ? "(min-width: 48rem) 50vw, 85vw" : undefined}
+                      loading="lazy" decoding="async"
+                      onError={() => setFailed((current) => ({ ...current, [project.slug]: true }))} />
+                  ) : (
+                    <p className={styles.missing}>Preview unavailable.</p>
+                  )}
+                </div>
+                <div className={styles.copy}>
+                  <p className={styles.index} data-stagger style={stagger(1)}>
+                    {String(index + 1).padStart(2, "0")} <span>/ {String(projects.length).padStart(2, "0")}</span>
+                  </p>
+                  <h3 id={`creation-${project.slug}`} className={styles.title} data-stagger style={stagger(2)}>{project.title}</h3>
+                  <p className={styles.tagline} data-stagger style={stagger(3)}>{project.tagline}</p>
+                  <p className={styles.summary} data-stagger style={stagger(4)}>{project.summary}</p>
+                  <ul className={styles.tags} aria-label={`${project.title} features`} data-stagger style={stagger(5)}>
+                    {project.highlights.map((highlight) => <li key={highlight}>{highlight}</li>)}
+                  </ul>
+                  <Link to={`/creation/${project.slug}`} className={styles.link} data-stagger style={stagger(6)}
+                    aria-label={`View the ${project.title} case study`}>
+                    View case study <span aria-hidden="true">↗</span>
+                  </Link>
+                </div>
+              </article>
+            );
+          })}
+        </div>
       </section>
-      <SectionPlaceholder id="creation-origin" title="Why is this page called Creation?" note="Question wording corrected for the scaffold; the answer still needs your approved copy." />
-      <ContactCTA />
-    </>
+
+      <PageQuestion copy={creationPage.question} id="creation-question" />
+      <PageCTA copy={creationPage.cta} />
+    </MotionPage>
   );
 }
