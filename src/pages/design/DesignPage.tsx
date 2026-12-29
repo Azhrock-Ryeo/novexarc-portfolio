@@ -4,7 +4,7 @@ import { Link, useParams } from "react-router-dom";
 import { MotionPage } from "../../components/motion/MotionPage";
 import { SplitText, stagger } from "../../components/motion/SplitText";
 import { PageCTA } from "../../components/page/PageCTA";
-import { designs } from "../../data/designs";
+import { useContent } from "../../lib/content";
 import { architecturePage } from "../../data/pages";
 import { NotFoundPage } from "../NotFoundPage";
 import styles from "./DesignPage.module.css";
@@ -39,6 +39,7 @@ function readableOn(hex: string) {
  */
 export function DesignPage() {
   const { slug } = useParams();
+  const { designs } = useContent();
   const design = designs.find((item) => item.slug === slug);
   const [copied, setCopied] = useState("");
   if (!design?.study) return <NotFoundPage />;

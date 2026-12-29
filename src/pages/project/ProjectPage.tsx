@@ -5,7 +5,7 @@ import { MotionPage } from "../../components/motion/MotionPage";
 import { SplitText, stagger } from "../../components/motion/SplitText";
 import { PageCTA } from "../../components/page/PageCTA";
 import { caseStudies } from "../../data/caseStudies";
-import { projects } from "../../data/projects";
+import { useContent } from "../../lib/content";
 import { creationPage } from "../../data/pages";
 import { NotFoundPage } from "../NotFoundPage";
 import styles from "./ProjectPage.module.css";
@@ -44,6 +44,7 @@ function Section({ id, eyebrow, title, lead, children }: { id: SectionId; eyebro
 /** A full case study, at /creation/<slug>. The words come from src/data/caseStudies/. */
 export function ProjectPage() {
   const { slug } = useParams();
+  const { projects } = useContent();
   const project = projects.find((item) => item.slug === slug);
   const study = slug ? caseStudies[slug] : undefined;
   const [zoomed, setZoomed] = useState<{ src: string; title: string } | null>(null);

@@ -96,3 +96,24 @@ npx vercel --prod   # live site
 `scripts/build-earth-network.mjs` rebuilds
 `src/pages/home/sections/earth/earthNetwork.ts`. It only needs running if the
 network pattern on the globe is redesigned.
+
+## Content manager (/azhrock-cms)
+
+The site's project lists can be edited in the browser at `/azhrock-cms`
+(sign-in required). What it changes is stored in a Neon Postgres database.
+
+- **Server code:** `api/` (runs as Vercel functions). `api/auth.js` signs in
+  and out, `api/admin.js` is everything the owner can change, `api/content.js`
+  is the public, read-only list the website loads. Shared code is in `api/_lib/`.
+- **Screen:** `src/pages/cms/`. It holds no secrets; the server checks every request.
+- **Website side:** `src/lib/content.ts`. Pages read projects with `useContent()`.
+  The lists in `src/data/` remain as the fallback if the database cannot be reached.
+- **Settings:** see `.env.example`. Real values go in `.env.local` on your
+  computer and in Vercel's Environment Variables for the live site. Never in the code.
+- **First-time setup / change password:** `npm run cms:setup`.
+- **Tests:** `tests/cms-api.test.mjs` runs the server code against an in-memory Postgres.
+
+Case studies (the long pages at `/creation/<name>`) and design studies are
+still written in `src/data/`. A project added in the content manager appears
+in the lists; it gets a "View case study" link once its name is added to
+`src/data/caseStudies/slugs.ts` together with a case-study file.

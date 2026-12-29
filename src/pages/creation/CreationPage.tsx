@@ -6,15 +6,17 @@ import { PageHero } from "../../components/page/PageHero";
 import { PageQuestion } from "../../components/page/PageQuestion";
 import { PageCTA } from "../../components/page/PageCTA";
 import { creationPage } from "../../data/pages";
-import { projects } from "../../data/projects";
-import { creationCovers } from "../../data/homePortfolioMedia";
+import { caseStudySlugs } from "../../data/caseStudies/slugs";
+import { useContent } from "../../lib/content";
 import styles from "./CreationPage.module.css";
 import { mediaBase } from "../../lib/media";
 
-const assetUrl = (src: string) => `${mediaBase}${src.replace(/^\/+/, "")}`;
+// Pictures uploaded through the content manager already carry their full address.
+const assetUrl = (src: string) => (/^https?:\/\//.test(src) ? src : `${mediaBase}${src.replace(/^\/+/, "")}`);
 
 /** The software portfolio: every project in projects.ts, one wide card each. */
 export function CreationPage() {
+  const { projects, creationCovers } = useContent();
   const [failed, setFailed] = useState<Record<string, boolean>>({});
   return (
     <MotionPage>
@@ -59,10 +61,13 @@ export function CreationPage() {
                   <ul className={styles.tags} aria-label={`${project.title} features`} data-stagger style={stagger(5)}>
                     {project.highlights.map((highlight) => <li key={highlight}>{highlight}</li>)}
                   </ul>
-                  <Link to={`/creation/${project.slug}`} className={styles.link} data-stagger style={stagger(6)}
-                    aria-label={`View the ${project.title} case study`}>
-                    View case study <span aria-hidden="true">↗</span>
-                  </Link>
+                  {/* Only projects with a written case study (src/data/caseStudies) get the link. */}
+                  {caseStudySlugs.includes(project.slug) && (
+                    <Link to={`/creation/${project.slug}`} className={styles.link} data-stagger style={stagger(6)}
+                      aria-label={`View the ${project.title} case study`}>
+                      View case study <span aria-hidden="true">↗</span>
+                    </Link>
+                  )}
                 </div>
               </article>
             );

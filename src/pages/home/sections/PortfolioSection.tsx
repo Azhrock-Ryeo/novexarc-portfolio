@@ -1,11 +1,9 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { Container } from "../../../components/ui/Container";
-import { projects } from "../../../data/projects";
-import { designs } from "../../../data/designs";
+import { caseStudySlugs } from "../../../data/caseStudies/slugs";
+import { useContent } from "../../../lib/content";
 import {
-  architecturePreviews,
-  creationCovers,
   portfolioBackground,
 } from "../../../data/homePortfolioMedia";
 import type { PortfolioImage } from "../../../data/homePortfolioMedia";
@@ -13,7 +11,8 @@ import { SplitText, stagger } from "../../../components/motion/SplitText";
 import styles from "./PortfolioSection.module.css";
 import { mediaBase } from "../../../lib/media";
 
-const assetUrl = (src: string) => `${mediaBase}${src.replace(/^\/+/, "")}`;
+// Pictures uploaded through the content manager already carry their full address.
+const assetUrl = (src: string) => (/^https?:\/\//.test(src) ? src : `${mediaBase}${src.replace(/^\/+/, "")}`);
 
 type ArtworkProps = {
   image: PortfolioImage | null | undefined;
@@ -54,6 +53,7 @@ function Artwork({ image, label, className = "" }: ArtworkProps) {
 
 /** Homepage showcase only. The separate route pages remain a later step. */
 export function PortfolioSection() {
+  const { projects, designs, creationCovers, architecturePreviews } = useContent();
   const featuredProjects = projects.filter((project) => project.featured);
 
   return (
@@ -104,7 +104,7 @@ export function PortfolioSection() {
                   <ul className={styles.disciplines} aria-label={`${project.title} features`} data-stagger style={stagger(5)}>
                     {project.highlights.map((highlight) => <li key={highlight}>{highlight}</li>)}
                   </ul>
-                  <Link to={`/creation/${project.slug}`} className={styles.projectLink} aria-label={`View ${project.title} project`} data-stagger style={stagger(6)}>
+                  <Link to={caseStudySlugs.includes(project.slug) ? `/creation/${project.slug}` : "/creation"} className={styles.projectLink} aria-label={`View ${project.title} project`} data-stagger style={stagger(6)}>
                     View project <span aria-hidden="true">↗</span>
                   </Link>
                 </div>
@@ -139,9 +139,9 @@ export function PortfolioSection() {
                     <p className={styles.eyebrow}>ARCHITECTURE / INTERFACE EXPLORATION</p>
                     <h3 id={`home-design-${design.slug}`} className={styles.projectTitle} data-stagger style={stagger(2)}>{design.title}</h3>
                     <p className={styles.summary} data-stagger style={stagger(3)}>{design.summary}</p>
-                    {design.slug === "seoulform" && (
-                      <ul className={styles.disciplines} aria-label="SEOULFORM design disciplines" data-stagger style={stagger(4)}>
-                        <li>UI design</li><li>Responsive layouts</li><li>E-commerce</li>
+                    {design.disciplines.length > 0 && (
+                      <ul className={styles.disciplines} aria-label={`${design.title} design disciplines`} data-stagger style={stagger(4)}>
+                        {design.disciplines.map((discipline) => <li key={discipline}>{discipline}</li>)}
                       </ul>
                     )}
                     <Link to="/architecture" className={styles.projectLink} aria-label={`Explore ${design.title} in Architecture`} data-stagger style={stagger(5)}>

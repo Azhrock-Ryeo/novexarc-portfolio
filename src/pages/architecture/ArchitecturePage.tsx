@@ -6,12 +6,12 @@ import { PageHero } from "../../components/page/PageHero";
 import { PageQuestion } from "../../components/page/PageQuestion";
 import { PageCTA } from "../../components/page/PageCTA";
 import { architecturePage } from "../../data/pages";
-import { designs } from "../../data/designs";
-import { architecturePreviews } from "../../data/homePortfolioMedia";
+import { useContent } from "../../lib/content";
 import styles from "./ArchitecturePage.module.css";
 import { mediaBase } from "../../lib/media";
 
-const assetUrl = (src: string) => `${mediaBase}${src.replace(/^\/+/, "")}`;
+// Pictures uploaded through the content manager already carry their full address.
+const assetUrl = (src: string) => (/^https?:\/\//.test(src) ? src : `${mediaBase}${src.replace(/^\/+/, "")}`);
 
 /**
  * The UI/UX portfolio. Every design in designs.ts becomes one full-width row:
@@ -20,6 +20,7 @@ const assetUrl = (src: string) => `${mediaBase}${src.replace(/^\/+/, "")}`;
  * `theme`, so adding a design to designs.ts is all it takes to add a row.
  */
 export function ArchitecturePage() {
+  const { designs, architecturePreviews } = useContent();
   return (
     <MotionPage>
       <PageHero copy={architecturePage.hero} headingId="architecture-heading" listId="designs" />

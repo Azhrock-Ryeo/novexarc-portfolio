@@ -1,4 +1,6 @@
-import { defineConfig, type Plugin } from "vite";
+import { resolve } from "node:path";
+import { pathToFileURL } from "node:url";
+import { defineConfig, loadEnv, type Connect, type Plugin } from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 
@@ -32,6 +34,26 @@ function preloadApp(): Plugin {
   };
 }
 
+/**
+ * On Vercel, the files in /api run as server functions. This makes the same
+ * files answer on your own computer (npm run dev / npm run preview), so the
+ * content manager works locally. Settings come from .env.local.
+ */
+function cmsApi(): Plugin {
+  const serve: Connect.NextHandleFunction = (req, res, next) => {
+    const name = /^\/api\/([a-z]+)(\?|$)/.exec(req.url ?? "")?.[1];
+    if (!name) return next();
+    const file = pathToFileURL(resolve(process.cwd(), "api", `${name}.js`)).href;
+    import(/* @vite-ignore */ file).then((module) => module.default(req, res), () => { res.statusCode = 404; res.end("{}"); });
+  };
+  return {
+    name: "novexarc-cms-api",
+    config(_config, { mode }) { Object.assign(process.env, loadEnv(mode, process.cwd(), "")); },
+    configureServer(server) { server.middlewares.use(serve); },
+    configurePreviewServer(server) { server.middlewares.use(serve); },
+  };
+}
+
 export default defineConfig({
-  plugins: [react(), tailwindcss(), preloadApp()],
+  plugins: [cmsApi(), react(), tailwindcss(), preloadApp()],
 });
