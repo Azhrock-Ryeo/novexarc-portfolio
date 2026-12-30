@@ -27,7 +27,10 @@ const subscribe = (listener: () => void) => {
   listeners.add(listener);
   return () => { listeners.delete(listener); };
 };
-const getMotionEnabled = () => userChoice ?? !(reducedQuery?.matches ?? false);
+// Set by the content manager's preview (src/lib/preview.ts), which shows the page still. Not saved anywhere.
+let forced: Choice = null;
+export function forceMotion(value: boolean) { forced = value; emit(); }
+const getMotionEnabled = () => forced ?? userChoice ?? !(reducedQuery?.matches ?? false);
 
 export function toggleMotion() {
   const next = !getMotionEnabled();

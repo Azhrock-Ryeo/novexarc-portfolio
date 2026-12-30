@@ -174,3 +174,55 @@ export const architecturePage: PageCopy = {
     note: "Thoughtful experiences start with a conversation.",
   },
 };
+
+export const orbitPage: PageCopy = {
+  hero: {
+    index: "03 / MOBILE APPS",
+    trail: "NOVEXARC / ORBIT",
+    title: "ORBIT",
+    tagline: ["Always moving.", "Always with you."],
+    description: "Mobile apps we design and build, made for the device that never leaves your side.",
+    action: "Explore the apps",
+    listLabel: "Apps in orbit",
+    image: { name: "orbit-phones", widths: [900, 1664], width: 1664, height: 908 },
+  },
+  question: {
+    eyebrow: "Questions & answers",
+    heading: "Asked about Orbit.",
+    intro: "Select a question to open its answer.",
+    items: [
+      { q: "Why is this page called Orbit?", a: [
+        "A phone circles your day the way a satellite circles a planet: always moving, never far away.",
+        "This page gathers the mobile apps we design and build for it.",
+      ] },
+      { q: "What is the difference between Orbit and Creation?", a: [
+        "Orbit is for mobile apps you install on a phone or tablet. Creation is for websites and web-based systems you open in a browser.",
+      ] },
+      { q: "Are the screens real?", a: [
+        "Yes. The phone frames are drawn by this site, but the screens inside them are taken from the apps themselves.",
+      ] },
+      { q: "What do you build mobile apps with?", a: [
+        "Native Android in Kotlin and Jetpack Compose, or a shared codebase when one app needs to run on more than one platform. We choose what suits the product.",
+      ] },
+      // CONFIRM: the next four answers describe what you take on.
+      { q: "Do you build for both Android and iPhone?", a: [
+        "The apps shown here are for Android. If you need iPhone as well, tell us at the start, because it affects how the app should be built.",
+      ] },
+      { q: "Can you turn my website into an app?", a: [
+        "Often, yes. We first look at what people would do in the app that the website cannot already do well, then recommend whether an app is worth building.",
+      ] },
+      { q: "Can you help publish and update the app?", a: [
+        "Yes. We can prepare the release and set up a way for new versions to reach the people using it.",
+      ] },
+      { q: "How do I start a mobile app project?", a: [
+        "Send a short message describing your idea, who it is for, and the phones it needs to run on. We reply to arrange a first conversation.",
+      ] },
+    ],
+  },
+  cta: {
+    eyebrow: "Next / Your idea",
+    heading: ["Let’s launch", "what comes next."],
+    label: "Start a conversation",
+    note: "Thoughtful experiences start with a conversation.",
+  },
+};

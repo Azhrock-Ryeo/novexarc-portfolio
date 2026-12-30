@@ -1,5 +1,8 @@
 import type { CSSProperties } from "react";
+import { home } from "../../../data/home";
 import { useSlideFade } from "../../../hooks/useSlideFade";
+import { useText } from "../../../lib/content";
+import { edit } from "../../../lib/editable";
 import styles from "./BrandIntroductionSection.module.css";
 import { mediaBase } from "../../../lib/media";
 
@@ -8,17 +11,19 @@ const introductionBackground = "purpose-galaxy";
 
 /** One heading line, split into letters so each can animate in on its own. */
 type Part = { text: string; className?: string };
-const lines: { className?: string; parts: Part[] }[] = [
-  { parts: [{ text: "BUILT ON " }, { text: "EARTH", className: styles.earth }, { text: "." }] },
-  { className: styles.designed, parts: [{ text: "DESIGNED TO" }] },
-  { parts: [{ text: "STAND OUT." }] },
-];
+type Copy = typeof home.introduction;
 
-function Heading() {
+function Heading({ copy }: { copy: Copy }) {
+  const { heading } = copy;
+  const lines: { className?: string; parts: Part[] }[] = [
+    { parts: [{ text: `${heading.before} ` }, { text: heading.highlight, className: styles.earth }, { text: heading.after }] },
+    { className: styles.designed, parts: [{ text: heading.second }] },
+    { parts: [{ text: heading.third }] },
+  ];
   let index = 0; // Running letter count; CSS turns it into a start delay.
   return (
     <>
-      <span className="sr-only">Built on Earth. Designed to stand out.</span>
+      <span className="sr-only">{copy.spoken}</span>
       {lines.map((line, lineIndex) => (
         <span key={lineIndex} className={`${styles.line} ${line.className ?? ""}`} aria-hidden="true">
           {line.parts.map((part) =>
@@ -48,6 +53,7 @@ function Heading() {
  */
 export function BrandIntroductionSection({ motionEnabled = true }: { motionEnabled?: boolean }) {
   const { sceneRef, stageRef } = useSlideFade(motionEnabled);
+  const copy = useText("home.introduction", home.introduction);
   return (
     <div ref={sceneRef} className={styles.scene} data-motion={motionEnabled ? "playing" : "paused"}>
       <div ref={stageRef} className={styles.stage}>
@@ -68,10 +74,8 @@ export function BrandIntroductionSection({ motionEnabled = true }: { motionEnabl
               />
             )}
             <div className={styles.content}>
-              <h2 id="introduction-heading" className={styles.heading}><Heading /></h2>
-              <p className={styles.description}>
-                We craft custom websites and digital experiences that bring ambitious ideas to life.
-              </p>
+              <h2 id="introduction-heading" className={styles.heading} {...edit("home.introduction.heading", "home.introduction.spoken")}><Heading copy={copy} /></h2>
+              <p className={styles.description} {...edit("home.introduction.description")}>{copy.description}</p>
             </div>
           </section>
         </div>

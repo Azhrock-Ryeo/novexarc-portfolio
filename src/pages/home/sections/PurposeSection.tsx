@@ -3,6 +3,8 @@ import { useEarthGlobe } from "./earth/useEarthGlobe";
 import { useScrollCurtain } from "../../../hooks/useScrollCurtain";
 import { useSlideFade } from "../../../hooks/useSlideFade";
 import { useMediaQuery } from "../../../hooks/useMediaQuery";
+import { useText } from "../../../lib/content";
+import { edit } from "../../../lib/editable";
 import { SplitText, stagger } from "../../../components/motion/SplitText";
 import styles from "./PurposeSection.module.css";
 import { mediaBase } from "../../../lib/media";
@@ -22,6 +24,7 @@ export function PurposeSection({ motionEnabled, onToggleMotion }: Props) {
   const { canvasRef, dragRef, status } = useEarthGlobe(motionEnabled);
   const { sceneRef, stageRef } = useSlideFade(pinned, { fadeOut: false });
   const sectionRef = useScrollCurtain<HTMLElement>(motionEnabled && !pinned);
+  const purpose = useText("home.purpose", company.purpose);
 
   return (
     <div ref={sceneRef} className={styles.scene} data-mode={pinned ? "pinned" : "flow"}>
@@ -44,9 +47,9 @@ export function PurposeSection({ motionEnabled, onToggleMotion }: Props) {
             <div className={styles.vignette} aria-hidden="true" />
             {/* Pinned: the slide starts this text once it has faded in. Otherwise: when it scrolls into view. */}
             <div className={styles.copy} data-reveal={pinned ? "manual" : "group"}>
-              <h2 id="purpose-heading"><SplitText parts={[{ text: `${company.purpose.heading} ` }, { text: company.purpose.highlightedWord, className: styles.highlight }]} /></h2>
-              {company.purpose.paragraphs.map((paragraph, index) => (
-                <p key={paragraph} data-stagger style={stagger(index + 5)}>{paragraph}</p>
+              <h2 id="purpose-heading" {...edit("home.purpose.heading", "home.purpose.highlightedWord")}><SplitText parts={[{ text: `${purpose.heading} ` }, { text: purpose.highlightedWord, className: styles.highlight }]} /></h2>
+              {purpose.paragraphs.map((paragraph, index) => (
+                <p key={index} data-stagger style={stagger(index + 5)} {...edit("home.purpose.paragraphs")}>{paragraph}</p>
               ))}
             </div>
             <button ref={dragRef} type="button" className={styles.dragSurface} disabled={status === "error"}

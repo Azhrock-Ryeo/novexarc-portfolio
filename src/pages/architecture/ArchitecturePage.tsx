@@ -5,8 +5,9 @@ import { SplitText, stagger } from "../../components/motion/SplitText";
 import { PageHero } from "../../components/page/PageHero";
 import { PageQuestion } from "../../components/page/PageQuestion";
 import { PageCTA } from "../../components/page/PageCTA";
-import { architecturePage } from "../../data/pages";
-import { useContent } from "../../lib/content";
+import { architecturePage as builtInCopy } from "../../data/pages";
+import { useContent, useText } from "../../lib/content";
+import { edit } from "../../lib/editable";
 import styles from "./ArchitecturePage.module.css";
 import { mediaBase } from "../../lib/media";
 
@@ -21,13 +22,14 @@ const assetUrl = (src: string) => (/^https?:\/\//.test(src) ? src : `${mediaBase
  */
 export function ArchitecturePage() {
   const { designs, architecturePreviews } = useContent();
+  const architecturePage = useText("architecture", builtInCopy);
   return (
     <MotionPage>
-      <PageHero copy={architecturePage.hero} headingId="architecture-heading" listId="designs" />
+      <PageHero name="architecture.hero" copy={architecturePage.hero} headingId="architecture-heading" listId="designs" />
 
       <section id="designs" className={styles.section} aria-labelledby="designs-heading">
         <header className={styles.header}>
-          <h2 id="designs-heading" className={styles.heading} data-reveal="group">
+          <h2 id="designs-heading" className={styles.heading} data-reveal="group" {...edit("architecture.hero.listLabel")}>
             <SplitText parts={[{ text: architecturePage.hero.listLabel }]} />
           </h2>
           <p className={styles.count} data-reveal data-reveal-delay="400">
@@ -78,8 +80,8 @@ export function ArchitecturePage() {
         </div>
       </section>
 
-      <PageQuestion copy={architecturePage.question} id="architecture-question" />
-      <PageCTA copy={architecturePage.cta} />
+      <PageQuestion name="architecture.question" copy={architecturePage.question} id="architecture-question" />
+      <PageCTA name="architecture.cta" copy={architecturePage.cta} />
     </MotionPage>
   );
 }

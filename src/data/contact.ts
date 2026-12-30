@@ -17,6 +17,7 @@ export const contactContent = {
 /** Visitors can select more than one service. No backend credentials belong here. */
 export const contactServices = [
   { id: "website", label: "Website / Web app" },
+  { id: "mobile", label: "Mobile app" },
   { id: "design", label: "UI/UX design" },
   { id: "other", label: "Something else" },
 ] as const;

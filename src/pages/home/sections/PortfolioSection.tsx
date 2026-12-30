@@ -1,8 +1,11 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import { PhoneScreens } from "../../../components/apps/PhoneScreens";
 import { Container } from "../../../components/ui/Container";
 import { caseStudySlugs } from "../../../data/caseStudies/slugs";
-import { useContent } from "../../../lib/content";
+import { home } from "../../../data/home";
+import { useContent, useText } from "../../../lib/content";
+import { edit } from "../../../lib/editable";
 import {
   portfolioBackground,
 } from "../../../data/homePortfolioMedia";
@@ -53,7 +56,9 @@ function Artwork({ image, label, className = "" }: ArtworkProps) {
 
 /** Homepage showcase only. The separate route pages remain a later step. */
 export function PortfolioSection() {
-  const { projects, designs, creationCovers, architecturePreviews } = useContent();
+  const { projects, designs, apps, creationCovers, architecturePreviews } = useContent();
+  const copy = useText("home.portfolio", home.portfolio);
+  const featuredApps = apps.filter((app) => app.featured);
   const featuredProjects = projects.filter((project) => project.featured);
 
   return (
@@ -78,11 +83,11 @@ export function PortfolioSection() {
         <Container className={styles.container}>
           <header className={styles.header}>
             <div className={styles.headingGroup}>
-              <p className={styles.eyebrow}>SELECTED WORK / SOFTWARE &amp; PRODUCTS</p>
-              <h2 id="home-creation-heading" className={styles.heading} data-reveal="group"><SplitText parts={[{ text: "CREATION" }]} /></h2>
+              <p className={styles.eyebrow} {...edit("home.portfolio.creation.eyebrow")}>{copy.creation.eyebrow}</p>
+              <h2 id="home-creation-heading" className={styles.heading} data-reveal="group" {...edit("home.portfolio.creation.heading")}><SplitText parts={[{ text: copy.creation.heading }]} /></h2>
             </div>
-            <Link to="/creation" className={styles.sectionLink}>
-              Explore Creation <span aria-hidden="true">↗</span>
+            <Link to="/creation" className={styles.sectionLink} {...edit("home.portfolio.creation.link")}>
+              {copy.creation.link} <span aria-hidden="true">↗</span>
             </Link>
           </header>
 
@@ -118,12 +123,12 @@ export function PortfolioSection() {
         <Container className={styles.container}>
           <header className={styles.header}>
             <div className={styles.headingGroup}>
-              <p className={styles.eyebrow}>SELECTED WORK / UI &amp; UX DESIGN</p>
-              <h2 id="home-architecture-heading" className={styles.heading} data-reveal="group"><SplitText parts={[{ text: "ARCHITECTURE" }]} /></h2>
-              <p className={styles.subtitle}>The art behind the interface.</p>
+              <p className={styles.eyebrow} {...edit("home.portfolio.architecture.eyebrow")}>{copy.architecture.eyebrow}</p>
+              <h2 id="home-architecture-heading" className={styles.heading} data-reveal="group" {...edit("home.portfolio.architecture.heading")}><SplitText parts={[{ text: copy.architecture.heading }]} /></h2>
+              <p className={styles.subtitle} {...edit("home.portfolio.architecture.subtitle")}>{copy.architecture.subtitle}</p>
             </div>
-            <Link to="/architecture" className={styles.sectionLink}>
-              Explore Architecture <span aria-hidden="true">↗</span>
+            <Link to="/architecture" className={styles.sectionLink} {...edit("home.portfolio.architecture.link")}>
+              {copy.architecture.link} <span aria-hidden="true">↗</span>
             </Link>
           </header>
           <div className={styles.designList}>
@@ -136,7 +141,7 @@ export function PortfolioSection() {
                     <Artwork image={images?.mobile} label={`${design.title} mobile`} className={styles.mobileArtwork} />
                   </div>
                   <div className={styles.projectCopy}>
-                    <p className={styles.eyebrow}>ARCHITECTURE / INTERFACE EXPLORATION</p>
+                    <p className={styles.eyebrow} {...edit("home.portfolio.architecture.cardEyebrow")}>{copy.architecture.cardEyebrow}</p>
                     <h3 id={`home-design-${design.slug}`} className={styles.projectTitle} data-stagger style={stagger(2)}>{design.title}</h3>
                     <p className={styles.summary} data-stagger style={stagger(3)}>{design.summary}</p>
                     {design.disciplines.length > 0 && (
@@ -154,6 +159,38 @@ export function PortfolioSection() {
           </div>
         </Container>
       </section>
+
+      {featuredApps.length > 0 && (
+        <section id="home-orbit" className={`${styles.section} ${styles.architectureSection}`} aria-labelledby="home-orbit-heading">
+          <Container className={styles.container}>
+            <header className={styles.header}>
+              <div className={styles.headingGroup}>
+                <p className={styles.eyebrow} {...edit("home.portfolio.orbit.eyebrow")}>{copy.orbit.eyebrow}</p>
+                <h2 id="home-orbit-heading" className={styles.heading} data-reveal="group" {...edit("home.portfolio.orbit.heading")}><SplitText parts={[{ text: copy.orbit.heading }]} /></h2>
+                <p className={styles.subtitle} {...edit("home.portfolio.orbit.subtitle")}>{copy.orbit.subtitle}</p>
+              </div>
+              <Link to="/orbit" className={styles.sectionLink} {...edit("home.portfolio.orbit.link")}>
+                {copy.orbit.link} <span aria-hidden="true">↗</span>
+              </Link>
+            </header>
+            <div className={styles.projectList}>
+              {featuredApps.map((app) => (
+                <article key={app.slug} className={styles.project} aria-labelledby={`home-app-${app.slug}`} data-space-card data-reveal="group">
+                  <PhoneScreens app={app} />
+                  <div className={styles.projectCopy}>
+                    <h3 id={`home-app-${app.slug}`} className={styles.projectTitle} data-stagger style={stagger(2)}>{app.title}</h3>
+                    <p className={styles.tagline} data-stagger style={stagger(3)}>{app.tagline}</p>
+                    <p className={styles.summary} data-stagger style={stagger(4)}>{app.summary}</p>
+                    <Link to="/orbit" className={styles.projectLink} aria-label={`View ${app.title} in Orbit`} data-stagger style={stagger(5)}>
+                      View app <span aria-hidden="true">↗</span>
+                    </Link>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </Container>
+        </section>
+      )}
     </div>
   );
 }

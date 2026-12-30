@@ -76,6 +76,13 @@ export function useScrollReveals(rootRef: RefObject<HTMLDivElement | null>, enab
     window.addEventListener("scroll", revealAtPageEnd, { passive: true });
     window.addEventListener("resize", revealAtPageEnd);
     revealAtPageEnd();
+    // The same goes for the top: on a page that has just opened, everything in
+    // the first screen appears without waiting for a scroll.
+    if (window.scrollY < 4) {
+      root.querySelectorAll<HTMLElement>(pending).forEach((element) => {
+        if (element.getBoundingClientRect().top < window.innerHeight) reveal(element);
+      });
+    }
     // Keyboard focus never lands on something still hidden: show it at once.
     const showForFocus = (event: FocusEvent) => {
       animations.forEach((a) => a.finish()); animations.clear();

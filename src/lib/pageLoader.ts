@@ -1,4 +1,5 @@
 import { useSyncExternalStore } from "react";
+import { contentSettled } from "./content";
 
 /**
  * The loading screen. Its markup and styles live in index.html, so it is on
@@ -10,6 +11,8 @@ import { useSyncExternalStore } from "react";
  *   - every picture in the first screen has loaded,
  *   - anything marked data-loader-wait (the animated hero backgrounds) has
  *     set data-ready.
+ *   - the wording and lists saved in the content manager have arrived, so
+ *     the page opens with its final text (waits at most CONTENT_WAIT).
  * It always shows for at least MIN_VISIBLE so it never just flickers, and it
  * never waits longer than MAX_WAIT, so a slow or failed file cannot trap a
  * visitor on the loading screen.
@@ -19,6 +22,7 @@ import { useSyncExternalStore } from "react";
  */
 const MIN_VISIBLE = 650;
 const MAX_WAIT = 6000;
+const CONTENT_WAIT = 400; // The answer normally comes from a nearby cache well inside this.
 
 const root = typeof document !== "undefined" ? document.documentElement : null;
 let loading = root?.dataset.loading === "true";
@@ -85,6 +89,7 @@ export async function hideLoaderWhenReady(container: HTMLElement | null) {
     document.fonts ? document.fonts.ready.then(() => undefined) : Promise.resolve(),
     ...[...scope.querySelectorAll("img")].filter(firstScreen).map(pictureLoaded),
     ...[...scope.querySelectorAll<HTMLElement>("[data-loader-wait]")].filter(firstScreen).map(markedReady),
+    Promise.race([contentSettled(), wait(CONTENT_WAIT)]),
   ];
   let done = 0;
   tasks.forEach((task) => void task.then(() => {

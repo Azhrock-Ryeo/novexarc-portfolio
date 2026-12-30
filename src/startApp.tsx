@@ -3,6 +3,8 @@ import { createRoot } from "react-dom/client";
 import { BrowserRouter } from "react-router-dom";
 import { App } from "./App";
 import { loadContent } from "./lib/content";
+import { enableEditMarks } from "./lib/editable";
+import { forceMotion } from "./hooks/useHomeMotion";
 import "@fontsource-variable/space-grotesk";
 import "./styles/global.css";
 
@@ -12,7 +14,14 @@ export function startApp(container: HTMLElement) {
   if (new URLSearchParams(window.location.search).has("fps")) {
     void import("./lib/fpsMeter").then(({ startFpsMeter }) => startFpsMeter());
   }
-  // Ask for the project lists saved in the content manager. The page does not wait for the answer.
+  // Inside the content manager's editor the page is shown in a frame, with ?cms-preview in its address.
+  // Only then is the editing code fetched; a visitor who adds that to the address gets the ordinary page.
+  if (window.parent !== window && new URLSearchParams(window.location.search).has("cms-preview")) {
+    enableEditMarks();
+    forceMotion(false); // The page is shown still, so every section can be reached while editing.
+    void import("./lib/preview").then(({ startPreview }) => startPreview());
+  }
+  // Ask for the project lists saved in the content manager. The loading screen waits a moment for the answer (CONTENT_WAIT in pageLoader.ts), never long.
   void loadContent();
   const root = createRoot(container);
   // As a transition, React builds the first screen in small slices and keeps

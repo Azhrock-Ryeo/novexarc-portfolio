@@ -7,11 +7,16 @@ export const services = [
   },
   {
     number: "02",
+    title: "Mobile App Development",
+    description: "We build native and cross-platform mobile apps that feel fast and at home on phones and tablets.",
+  },
+  {
+    number: "03",
     title: "UI/UX & Product Design",
     description: "We design clean, modern, and user-friendly experiences that make every interaction feel natural.",
   },
   {
-    number: "03",
+    number: "04",
     title: "Deployment & Maintenance",
     description: "We take your project from development to launch and keep it running smoothly, securely, and reliably.",
   },

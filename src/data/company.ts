@@ -21,6 +21,8 @@ export const company = {
     introduction: "A name built around what comes next.",
     foundation:
       "At the heart of NOVEXARC is NOVEx, representing our vision of new and next-generation technology.",
+    meaningLabel: "Its extended meaning is:",
+    // The letters that spell NOVEX are picked out in order; keep them in the words.
     extendedMeaning:
       "Next Generation Optimization through Versatile Engineering eXcellence",
     paragraphs: [

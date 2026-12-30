@@ -10,11 +10,12 @@ export const site = {
   // The site's public address, used for search engines and shared links.
   // Change it here if the domain ever changes (also in public/sitemap.xml and public/robots.txt).
   url: "https://www.novexarc.com",
-  // What search engines show under the link for these two pages. (Kept here,
+  // What search engines show under the link for these pages. (Kept here,
   // not read from pages.ts, so the homepage does not have to download that file.)
   pageDescriptions: {
     "/creation": "A collection of digital experiences engineered, developed, and brought to life.",
     "/architecture": "Before anything is built comes the experience: the interfaces, flows, and visual direction that shape it.",
+    "/orbit": "Mobile apps we design and build, made for the device that never leaves your side.",
   },
   // Pictures and videos are served from this Cloudflare R2 bucket on the live
   // site (see src/lib/media.ts). Whenever a file in public/images or
@@ -27,5 +28,6 @@ export const site = {
     { label: "Home", to: "/" },
     { label: "Creation", to: "/creation" },
     { label: "Architecture", to: "/architecture" },
+    { label: "Orbit", to: "/orbit" },
   ],
 };

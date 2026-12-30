@@ -25,8 +25,9 @@ export function SiteHeader() {
     };
   }, []);
 
+  // The bar has no colour of its own: each page's opening picture runs up behind it.
   return (
-    <header ref={headerRef} className={`bg-black ${effects.header}`}>
+    <header ref={headerRef} className={effects.header}>
       {/* Full-width navigation. Keep the content Container for the other sections. */}
       <div className="flex min-h-[112px] w-full flex-wrap items-center justify-between gap-4 px-5 py-4 sm:px-8 md:grid md:min-h-[88px] md:grid-cols-[1fr_auto_1fr] md:px-[6.1%] md:py-0">
         <Link

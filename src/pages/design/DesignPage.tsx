@@ -4,7 +4,7 @@ import { Link, useParams } from "react-router-dom";
 import { MotionPage } from "../../components/motion/MotionPage";
 import { SplitText, stagger } from "../../components/motion/SplitText";
 import { PageCTA } from "../../components/page/PageCTA";
-import { useContent } from "../../lib/content";
+import { useContent, useText } from "../../lib/content";
 import { architecturePage } from "../../data/pages";
 import { NotFoundPage } from "../NotFoundPage";
 import styles from "./DesignPage.module.css";
@@ -40,6 +40,7 @@ function readableOn(hex: string) {
 export function DesignPage() {
   const { slug } = useParams();
   const { designs } = useContent();
+  const cta = useText("architecture.cta", architecturePage.cta);
   const design = designs.find((item) => item.slug === slug);
   const [copied, setCopied] = useState("");
   if (!design?.study) return <NotFoundPage />;
@@ -185,7 +186,7 @@ export function DesignPage() {
           </Link>
         </div>
       </article>
-      <PageCTA copy={architecturePage.cta} />
+      <PageCTA name="architecture.cta" copy={cta} />
     </MotionPage>
   );
 }

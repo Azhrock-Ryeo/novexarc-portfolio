@@ -11,7 +11,14 @@
 }
 
 /* ---- Opening ---- */
-.hero { position: relative; isolation: isolate; padding: clamp(1.5rem, 3vw, 3rem) 6.1% clamp(2.5rem, 4vw, 4rem); overflow: hidden; }
+/* Tucked under the navigation bar, so its colour runs to the top of the screen. */
+.hero {
+  position: relative;
+  isolation: isolate;
+  margin-top: calc(-1 * var(--site-header-height, 88px));
+  padding: calc(var(--site-header-height, 88px) + clamp(1.5rem, 3vw, 3rem)) 6.1% clamp(2.5rem, 4vw, 4rem);
+  overflow: hidden;
+}
 .heroGlow {
   position: absolute;
   z-index: -1;

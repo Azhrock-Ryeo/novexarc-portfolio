@@ -3,6 +3,8 @@ import type { FormEvent } from "react";
 import { contactContent, contactServices } from "../../../data/contact";
 import type { ContactServiceId } from "../../../data/contact";
 import { site } from "../../../data/site";
+import { useText } from "../../../lib/content";
+import { edit } from "../../../lib/editable";
 import { Container } from "../../../components/ui/Container";
 import { createInquiryDraft, emptyInquiry, inquiryLimits, sendInquiry, validateInquiry } from "./contactInquiry";
 import type { InquiryDraft, InquiryErrors, InquiryValues } from "./contactInquiry";
@@ -16,6 +18,9 @@ import styles from "./ContactSection.module.css";
  * with the message already written, and says clearly that nothing was sent.
  */
 export function ContactSection() {
+  const contact = useText("home.contact", contactContent);
+  // The heading is two lines; the second carries the accent colour.
+  const [headingFirst, headingSecond = ""] = contact.heading as readonly string[];
   const [values, setValues] = useState<InquiryValues>(emptyInquiry);
   const [errors, setErrors] = useState<InquiryErrors>({});
   const [draft, setDraft] = useState<InquiryDraft | null>(null);
@@ -129,19 +134,19 @@ export function ContactSection() {
       <Container className={styles.container}>
         <div className={styles.layout}>
           <div className={styles.introduction}>
-            <p className={styles.eyebrow} data-reveal>{contactContent.eyebrow}</p>
-            <h2 id="contact-heading" className={styles.heading} data-reveal="group">
-              <span><SplitText parts={[{ text: contactContent.heading[0] }]} /></span>
-              <span className={styles.accent}><SplitText parts={[{ text: contactContent.heading[1] }]} offset={countLetters([{ text: contactContent.heading[0] }])} /></span>
+            <p className={styles.eyebrow} data-reveal {...edit("home.contact.eyebrow")}>{contact.eyebrow}</p>
+            <h2 id="contact-heading" className={styles.heading} data-reveal="group" {...edit("home.contact.heading")}>
+              <span><SplitText parts={[{ text: headingFirst }]} /></span>
+              <span className={styles.accent}><SplitText parts={[{ text: headingSecond }]} offset={countLetters([{ text: headingFirst }])} /></span>
             </h2>
-            <p className={styles.description} data-reveal data-reveal-delay="450">{contactContent.introduction}</p>
+            <p className={styles.description} data-reveal data-reveal-delay="450" {...edit("home.contact.introduction")}>{contact.introduction}</p>
             <ol className={styles.steps} aria-label="How we start your project" data-reveal="group">
-              {contactContent.steps.map((step, stepIndex) => (
+              {contact.steps.map((step, stepIndex) => (
                 <li key={step.number} className={styles.step} data-stagger style={stagger(stepIndex * 2)}>
                   <span className={styles.stepNumber} aria-hidden="true">{step.number}</span>
                   <div>
-                    <h3 className={styles.stepTitle}>{step.title}</h3>
-                    <p className={styles.stepDescription}>{step.description}</p>
+                    <h3 className={styles.stepTitle} {...edit(`home.contact.steps.${stepIndex}.title`)}>{step.title}</h3>
+                    <p className={styles.stepDescription} {...edit(`home.contact.steps.${stepIndex}.description`)}>{step.description}</p>
                   </div>
                 </li>
               ))}
@@ -150,8 +155,8 @@ export function ContactSection() {
 
           <form ref={formRef} onSubmit={submitInquiry} noValidate className={styles.form} data-space-card data-reveal data-reveal-delay="150"
             aria-labelledby="contact-form-title" aria-describedby="contact-form-intro contact-delivery-note">
-            <h3 id="contact-form-title" className={styles.formTitle}>{contactContent.formTitle}</h3>
-            <p id="contact-form-intro" className={styles.formIntroduction}>{contactContent.formIntroduction}</p>
+            <h3 id="contact-form-title" className={styles.formTitle} {...edit("home.contact.formTitle")}>{contact.formTitle}</h3>
+            <p id="contact-form-intro" className={styles.formIntroduction} {...edit("home.contact.formIntroduction")}>{contact.formIntroduction}</p>
 
             <div className={styles.field}>
               <label htmlFor="contact-name" className={styles.label}>Your name</label>
@@ -210,7 +215,7 @@ export function ContactSection() {
             <p id="contact-delivery-note" className={styles.deliveryNote}>
               {site.formEndpoint ? "Goes straight to our inbox. We reply by email." : "Opens your email app. Review and send your inquiry there."}
             </p>
-            <p className={styles.closing}>{contactContent.closing}</p>
+            <p className={styles.closing} {...edit("home.contact.closing")}>{contact.closing}</p>
             {/* This stays mounted so assistive technology announces state changes. */}
             <p role="status" aria-live="polite" aria-atomic="true" className={styles.status}>{notice}</p>
             <a ref={mailLinkRef} hidden href={`mailto:${site.email}`} tabIndex={-1} aria-hidden="true">Open email</a>

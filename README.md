@@ -29,6 +29,7 @@ npm test           # unit tests for the contact form and footer
 | A case study (AGORA, StockKernel, Premium) | `src/data/caseStudies/` |
 | A design and its study (SEOULFORM) | `src/data/designs.ts` |
 | Homepage contact text | `src/data/contact.ts` |
+| Other homepage headings and labels | `src/data/home.ts` |
 | Services and technology lists | `src/data/capabilities.ts`, `src/data/technologyIcons.ts` |
 
 Pages live in `src/pages/` (one folder per page), shared pieces in
@@ -99,7 +100,7 @@ network pattern on the globe is redesigned.
 
 ## Content manager (/azhrock-cms)
 
-The site's project lists can be edited in the browser at `/azhrock-cms`
+The site's project lists and wording can be edited in the browser at `/azhrock-cms`
 (sign-in required). What it changes is stored in a Neon Postgres database.
 
 - **Server code:** `api/` (runs as Vercel functions). `api/auth.js` signs in
@@ -117,3 +118,42 @@ Case studies (the long pages at `/creation/<name>`) and design studies are
 still written in `src/data/`. A project added in the content manager appears
 in the lists; it gets a "View case study" link once its name is added to
 `src/data/caseStudies/slugs.ts` together with a case-study file.
+
+### Site editor (the site's wording)
+
+"Site editor" in the content manager edits the wording of the homepage and of
+the Creation, Architecture and Orbit pages: headings, paragraphs, labels and
+the questions and answers. Layout, pictures and animation are not editable there.
+
+It shows the real page in the middle and the fields at the side. Click any
+wording on the page to open its field; what is typed appears on the page at
+once, and reaches visitors only when "Publish" is pressed. Desktop, Tablet and
+Phone change the width of the page shown. Undo and Redo step through what was typed.
+
+- The wording in `src/data/` is the starting point and the fallback. Only what
+  is changed is saved (in the database, one entry per page); a field left empty
+  shows the wording from the code. "Original wording…" removes a page's saved wording.
+- A page reads its wording with `useText()` (`src/lib/content.ts`), which lays
+  the saved wording over the built-in wording (`src/lib/overlay.ts`).
+- Which fields the editor offers is listed in `src/pages/cms/SiteText.tsx`. To
+  make more wording editable: put it in `src/data/`, read it with `useText()`,
+  mark where it is drawn with `{...edit("page.part.field")}` (`src/lib/editable.ts`)
+  so it can be clicked, and add a line for it in that list.
+- The page inside the editor is the ordinary page with `?cms-preview` added to
+  its address, shown in a frame (`src/lib/preview.ts`). There it is shown
+  still, with motion paused, so every part can be reached. That code is only
+  downloaded inside the editor, and it only listens to this website itself.
+- Not editable there: the header, the footer, the contact form's field labels,
+  the case studies and design studies, and what search engines show.
+- Tests: `tests/cms-text.test.mjs` (server) and `tests/text-overlay.test.ts`.
+
+The content manager's look (menu on the left, workspace on the right) is in
+`src/pages/cms/CmsPage.module.css`; its colours are the variables at the top.
+
+### Orbit (mobile apps)
+
+`/orbit` lists mobile apps with their screenshots in phone frames drawn by the
+site (`src/components/apps/PhoneScreens.tsx`). The built-in list is
+`src/data/apps.ts`; once "Import the Orbit apps" has been pressed in the content
+manager, the saved list is used instead. The opening video was made with
+`scripts/render-orbit-loop.py`.

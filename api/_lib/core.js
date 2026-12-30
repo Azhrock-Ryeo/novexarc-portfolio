@@ -47,7 +47,8 @@ export function route(handler) {
     catch (error) {
       const status = error.status ?? 500;
       if (status === 500) console.error(error);
-      send(res, status, { error: status >= 500 && status !== 503 ? "Something went wrong on the server." : error.message });
+      // Only an unexpected failure (500) hides its details. Deliberate messages, such as "not set up yet", are shown.
+      send(res, status, { error: status === 500 ? "Something went wrong on the server." : error.message });
     }
   };
 }

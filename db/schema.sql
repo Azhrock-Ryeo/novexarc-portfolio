@@ -23,7 +23,7 @@ create table if not exists cms_login_attempts (
 create index if not exists cms_login_attempts_at on cms_login_attempts (at);
 create table if not exists cms_projects (
   id         bigint generated always as identity primary key,
-  kind       text not null check (kind in ('creation','architecture')),
+  kind       text not null check (kind in ('creation','architecture','orbit')),
   slug       text not null unique,
   title      text not null,
   tagline    text not null default '',
@@ -35,8 +35,13 @@ create table if not exists cms_projects (
   cover      jsonb,            -- {src, alt, width, height}
   mobile     jsonb,            -- phone screenshot, designs only
   theme      jsonb,            -- {surface, ink, soft}, designs only
+  screens    jsonb not null default '[]', -- up to 3 phone screenshots, apps only
+  platform   text not null default '',    -- apps only
+  link       text not null default '',    -- download address, apps only
   updated_at timestamptz not null default now()
 );
+-- Small named values: which lists the content manager has taken over, and the
+-- website's edited wording (one entry per page, named "text:<page>").
 create table if not exists cms_settings (
   key   text primary key,
   value jsonb not null

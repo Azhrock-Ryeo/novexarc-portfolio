@@ -5,9 +5,10 @@ import { SplitText, stagger } from "../../components/motion/SplitText";
 import { PageHero } from "../../components/page/PageHero";
 import { PageQuestion } from "../../components/page/PageQuestion";
 import { PageCTA } from "../../components/page/PageCTA";
-import { creationPage } from "../../data/pages";
+import { creationPage as builtInCopy } from "../../data/pages";
 import { caseStudySlugs } from "../../data/caseStudies/slugs";
-import { useContent } from "../../lib/content";
+import { useContent, useText } from "../../lib/content";
+import { edit } from "../../lib/editable";
 import styles from "./CreationPage.module.css";
 import { mediaBase } from "../../lib/media";
 
@@ -17,15 +18,16 @@ const assetUrl = (src: string) => (/^https?:\/\//.test(src) ? src : `${mediaBase
 /** The software portfolio: every project in projects.ts, one wide card each. */
 export function CreationPage() {
   const { projects, creationCovers } = useContent();
+  const creationPage = useText("creation", builtInCopy);
   const [failed, setFailed] = useState<Record<string, boolean>>({});
   return (
     <MotionPage>
-      <PageHero copy={creationPage.hero} headingId="creation-heading" listId="creations" />
+      <PageHero name="creation.hero" copy={creationPage.hero} headingId="creation-heading" listId="creations" />
 
       <section id="creations" className={styles.section} aria-labelledby="creations-heading">
         <div className={styles.backdrop} aria-hidden="true" />
         <header className={styles.header}>
-          <h2 id="creations-heading" className={styles.heading} data-reveal="group">
+          <h2 id="creations-heading" className={styles.heading} data-reveal="group" {...edit("creation.hero.listLabel")}>
             <SplitText parts={[{ text: creationPage.hero.listLabel }]} />
           </h2>
           <p className={styles.count} data-reveal data-reveal-delay="400">
@@ -75,8 +77,8 @@ export function CreationPage() {
         </div>
       </section>
 
-      <PageQuestion copy={creationPage.question} id="creation-question" />
-      <PageCTA copy={creationPage.cta} />
+      <PageQuestion name="creation.question" copy={creationPage.question} id="creation-question" />
+      <PageCTA name="creation.cta" copy={creationPage.cta} />
     </MotionPage>
   );
 }

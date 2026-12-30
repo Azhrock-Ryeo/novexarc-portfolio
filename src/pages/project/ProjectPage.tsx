@@ -5,7 +5,7 @@ import { MotionPage } from "../../components/motion/MotionPage";
 import { SplitText, stagger } from "../../components/motion/SplitText";
 import { PageCTA } from "../../components/page/PageCTA";
 import { caseStudies } from "../../data/caseStudies";
-import { useContent } from "../../lib/content";
+import { useContent, useText } from "../../lib/content";
 import { creationPage } from "../../data/pages";
 import { NotFoundPage } from "../NotFoundPage";
 import styles from "./ProjectPage.module.css";
@@ -45,6 +45,7 @@ function Section({ id, eyebrow, title, lead, children }: { id: SectionId; eyebro
 export function ProjectPage() {
   const { slug } = useParams();
   const { projects } = useContent();
+  const cta = useText("creation.cta", creationPage.cta);
   const project = projects.find((item) => item.slug === slug);
   const study = slug ? caseStudies[slug] : undefined;
   const [zoomed, setZoomed] = useState<{ src: string; title: string } | null>(null);
@@ -276,7 +277,7 @@ export function ProjectPage() {
         </Link>
       </article>
 
-      <PageCTA copy={creationPage.cta} />
+      <PageCTA name="creation.cta" copy={cta} />
 
       <dialog ref={dialogRef} className={styles.zoom} onClose={() => setZoomed(null)}
         onClick={(event) => { if (event.target === event.currentTarget) setZoomed(null); }} aria-label={zoomed ? `${zoomed.title} screenshot` : undefined}>
