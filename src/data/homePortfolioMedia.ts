@@ -27,6 +27,13 @@ export const portfolioBackground: PortfolioImage = {
 };
 
 export const creationCovers: Record<string, PortfolioImage | null> = {
+  tindahra: {
+    src: "images/portfolio/tindahra-home.webp",
+    small: "images/portfolio/tindahra-home-960.webp",
+    alt: "Tindahra furniture storefront homepage: a living room with a cream sofa under the heading Your home. Your own way.",
+    width: 1920,
+    height: 1080,
+  },
   agora: {
     src: "images/portfolio/agora-reports.webp",
     small: "images/portfolio/agora-reports-960.webp",

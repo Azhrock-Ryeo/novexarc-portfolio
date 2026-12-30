@@ -1,7 +1,7 @@
 # NOVEXARC portfolio
 
 The NOVEXARC company website: a space-themed portfolio with a homepage, the
-Creation page (software, with three case studies) and the Architecture page
+Creation page (software, with four case studies) and the Architecture page
 (interface design, with design studies).
 
 Built with React, React Router, TypeScript and Vite. The Earth on the homepage
@@ -26,7 +26,7 @@ npm test           # unit tests for the contact form and footer
 | Company name, email, menu, contact form address | `src/data/site.ts` |
 | Creation and Architecture page text, and their Q&A | `src/data/pages.ts` |
 | The project cards | `src/data/projects.ts` |
-| A case study (AGORA, StockKernel, Premium) | `src/data/caseStudies/` |
+| A case study (Tindahra, AGORA, StockKernel, Premium) | `src/data/caseStudies/` |
 | A design and its study (SEOULFORM) | `src/data/designs.ts` |
 | Homepage contact text | `src/data/contact.ts` |
 | Other homepage headings and labels | `src/data/home.ts` |

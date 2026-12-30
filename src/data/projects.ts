@@ -11,7 +11,17 @@ export type Project = {
 // See docs/HOME-ARTWORK-SOURCES.md for exact source fields and limitations.
 // Repeated StockKernel mock cards were layout slots, not separate projects.
 // Technology stacks, deployment status, and performance claims are not added.
+// The homepage shows the projects marked `featured`, in this order: the first
+// one large on top, the next two side by side under it. The Creation page shows all of them.
 export const projects: Project[] = [
+  {
+    slug: "tindahra",
+    title: "Tindahra",
+    tagline: "A furniture store, front to back.",
+    summary: "A furniture storefront with the workspace that runs it. Shoppers browse rooms and products, filter, save favourites, and order from a slide-out bag; staff manage the catalog and orders, edit the storefront visually, and follow the business on a dashboard. A learning project: orders and payments are simulated.",
+    featured: true,
+    highlights: ["E-commerce", "Visual site editor", "Business dashboard"],
+  },
   {
     slug: "agora",
     title: "AGORA",
@@ -25,7 +35,7 @@ export const projects: Project[] = [
     title: "Premium Coffee Experience",
     tagline: "From storefront to fulfillment.",
     summary: "A coffee storefront and order-management platform connecting online shopping with counter pickup and delivery. Product browsing, cart and Buy Now checkout, order tracking, and customer-support conversations share one workflow.",
-    featured: true,
+    featured: false, // on the Creation page only
     highlights: ["E-commerce", "Pickup & delivery", "Order management"],
   },
   {

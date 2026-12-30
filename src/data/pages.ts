@@ -54,7 +54,7 @@ export const creationPage: PageCopy = {
       ] },
       { q: "What kind of products do you build?", a: [
         "Web products and the systems behind them: point-of-sale and inventory systems, e-commerce and ordering platforms, dashboards, customer portals, and admin tools.",
-        "The three projects on this page cover retail operations, stock control, and online ordering.",
+        "The projects on this page cover furniture retail, retail operations, stock control, and online ordering.",
       ] },
       { q: "What will I find inside a case study?", a: [
         "The problem the product solves, how the system is structured, how its data is organised, every main module with its real screen, the security measures, how the work was planned, what went wrong along the way and how it was fixed, and the outcome.",
